@@ -9,7 +9,7 @@ Simulateur pédagogique de ventilation mécanique : un ventilateur réglable, un
 - En ligne : <https://fightdedem.github.io/ventisim/>. Sur téléphone ou tablette, « Ajouter à l'écran d'accueil » l'installe comme une application, utilisable ensuite hors connexion.
 - Sur un ordinateur sans connexion : télécharger le dossier et ouvrir `index.html`.
 
-Les résultats sont enregistrés sur l'appareil. La page « Suivi » permet de les exporter et de les importer ailleurs.
+Les résultats et les cas cliniques en cours sont enregistrés sur l'appareil : un cas quitté se reprend à la même étape, avec les mêmes réglages. La page « Suivi » permet de tout exporter et de l'importer ailleurs.
 
 ## Ce que contient l'application
 

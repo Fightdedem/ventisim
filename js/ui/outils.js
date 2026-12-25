@@ -76,17 +76,32 @@
   const CLE = 'ventisim.v1';
   const VIDE = () => ({ theme: 'auto', qcm: {}, cas: {}, examens: [], patients: [], calculs: { faits: 0, justes: 0 } });
   let mem;
+  const objet = (x) => !!x && typeof x === 'object' && !Array.isArray(x);
+  /** Cas commencés et non terminés. Clé à part, relue avant chaque écriture : deux onglets ouverts ne s'effacent pas l'un l'autre. */
+  const CLE_CAS = 'ventisim.encours.v1';
+  const EnCours = {
+    tous() { try { const o = JSON.parse(localStorage.getItem(CLE_CAS) || '{}'); return objet(o) ? o : {}; } catch (e) { return {}; } },
+    poser(o) { try { localStorage.setItem(CLE_CAS, JSON.stringify(o)); return true; } catch (e) { return false; } },
+    ecrire(id, x) { const o = this.tous(); o[id] = x; return this.poser(o); },
+    oter(id) { const o = this.tous(); if (id in o) { delete o[id]; this.poser(o); } },
+    /** Empreinte de la structure d'un cas : une sauvegarde n'est reprise que si les étapes n'ont pas changé. */
+    empreinte(c) { return c.etapes.map((e) => [e.type, e.incident || '', (e.propositions || []).length, ...(e.objectifs || []).map((o) => o.m)].join(',')).join(';'); },
+    valable(c, x) { return objet(x) && x.v === 1 && x.sig === this.empreinte(c) && Number.isInteger(x.i) && x.i >= 0 && x.i < c.etapes.length && Array.isArray(x.notes) && objet(x.P) && objet(x.R); },
+    lire(c) { const x = this.tous()[c.id]; return this.valable(c, x) ? x : null; },
+    /** Cas à reprendre, le plus récent d'abord. */
+    liste() { const o = this.tous(); return VS.CONTENU.cas.filter((c) => this.valable(c, o[c.id])).map((c) => ({ c, x: o[c.id] })).sort((a, b) => b.x.t - a.x.t); },
+  };
   const Store = {
     get d() { if (!mem) { try { mem = Object.assign(VIDE(), JSON.parse(localStorage.getItem(CLE) || '{}')); } catch (e) { mem = VIDE(); } } return mem; },
     sauver() { try { localStorage.setItem(CLE, JSON.stringify(this.d)); return true; } catch (e) { message('Enregistrement impossible sur cet appareil.', 'alerte'); return false; } },
-    effacer() { const t = this.d.theme; mem = VIDE(); mem.theme = t; this.sauver(); },
-    exporter() { return JSON.stringify({ application: 'ventisim', version: 1, donnees: this.d }); },
+    effacer() { const t = this.d.theme; mem = VIDE(); mem.theme = t; this.sauver(); EnCours.poser({}); },
+    exporter() { return JSON.stringify({ application: 'ventisim', version: 1, donnees: Object.assign({}, this.d, { encours: EnCours.tous() }) }); },
     importer(txt) {
       const o = JSON.parse(txt); if (o.application !== 'ventisim' || !o.donnees || typeof o.donnees !== 'object') throw new Error('Fichier non reconnu');
-      const v = VIDE(), d = o.donnees, objet = (x) => x && typeof x === 'object' && !Array.isArray(x);
+      const v = VIDE(), d = o.donnees;
       for (const k of ['qcm', 'cas', 'calculs']) if (objet(d[k])) v[k] = d[k];
       for (const k of ['examens', 'patients']) if (Array.isArray(d[k])) v[k] = d[k];
-      v.theme = this.d.theme; mem = v; this.sauver();
+      v.theme = this.d.theme; mem = v; this.sauver(); if (objet(d.encours)) EnCours.poser(d.encours);
     },
     /** Répétition espacée (boîtes de Leitner) : 1, 3, 7, 16, 35 jours. */
     noterQcm(id, note) {
@@ -110,5 +125,5 @@
   const etiq = (t, c) => h('span.etiq' + (c ? '.' + c : ''), t);
   const NIV = { 1: 'Connaissance', 2: 'Raisonnement', 3: 'Difficile' };
 
-  Object.assign(UI, { typo, h, ajouter, poser, vider, riche, enligne, nb, icone, fenetre, message, Store, noter, COURS, HORS, melanger, etiq, NIV });
+  Object.assign(UI, { typo, h, ajouter, poser, vider, riche, enligne, nb, icone, fenetre, message, Store, EnCours, noter, COURS, HORS, melanger, etiq, NIV });
 })();

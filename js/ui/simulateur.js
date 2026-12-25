@@ -45,8 +45,8 @@
   class Simulateur {
     constructor(o) {
       this.o = Object.assign({ profil: 'sdra-modere' }, o || {}); this.vitesse = 1; this.marche = true; this.min = 0; this.gazo = []; this.actif = null; this.onglet = this.o.cas ? 'gaz' : 'patient';
-      this.el = h('div.sim'); this.charger(this.o.profil, this.o.patient, this.o.reglages, this.o.incidents);
-      this._monter(); this._boucle = this._boucle.bind(this); this.raf = requestAnimationFrame(this._boucle);
+      this.el = h('div.sim'); const r = this.o.reprise; this.charger(this.o.profil, r ? r.p : this.o.patient, r ? r.s : this.o.reglages, r ? r.ev : this.o.incidents);
+      this._monter(); if (r) this._reprendre(r); this._boucle = this._boucle.bind(this); this.raf = requestAnimationFrame(this._boucle);
     }
     /** En cas clinique, aucun indice avant la première validation. */
     get discret() { return !!this.o.cas && !this.o.corrige; }
@@ -60,6 +60,17 @@
       this.e.equilibrer(); this.tModif = this.e.t; this.gazo = []; this.min = 0; this.surprise = null;
       this.e.surManoeuvre = (t, m) => this._finManoeuvre(t, m);
       if (this.ondes) { this._remplir(); this._tout(); }
+    }
+    /** Tout ce qu'il faut pour retrouver le patient plus tard : réglages, traitements, incidents, poumon recruté, gaz et mesures encore valables. */
+    instantane() {
+      const e = this.e, man = {}, ev = {}; for (const k of ['pplat', 'peptot', 'pocc', 'p01']) if (e.man[k] && e.man[k].t >= this.tModif) man[k] = e.man[k].v; for (const k of Object.keys(e.ev)) if (e.ev[k]) ev[k] = e.ev[k];
+      return JSON.parse(JSON.stringify({ p: e.p, s: e.s, ev, x: Array.from(e.x, (v) => Math.round(v * 1e4) / 1e4), g: e.g, h: e.h, stim: e.stim, pinsp: e.pinspReg, man, min: this.min, gazo: this.gazo }));
+    }
+    /** Repart d'un instantané : le calcul de départ amène à l'équilibre, on remet donc ensuite le poumon et les gaz de l'instant quitté. */
+    _reprendre(r) {
+      const e = this.e, gaz = () => { Object.assign(e.g, r.g); Object.assign(e.h, r.h); if (r.stim != null) e.stim = r.stim; };
+      e.x.set(r.x); if (r.pinsp != null) e.pinspReg = r.pinsp; gaz(); this._remplir(); gaz(); e._gazInstant(1e-6);
+      this.tModif = e.t; for (const k of Object.keys(r.man)) e.man[k] = { v: r.man[k], t: e.t }; this.min = r.min; this.gazo = r.gazo; this._tout();
     }
     /** Calcule les 12 dernières secondes pour que l'écran soit plein dès l'ouverture. */
     _remplir() { this.ondes.vider(); for (let i = 1; i <= 2400; i++) { this.e.pas(VS.DT); if (i % 3 === 0) this.ondes.ajouter(this.e); } }
@@ -87,7 +98,7 @@
       this.zVal = h('div.valeurs'); this.zAl = h('div.alarmes', { role: 'status', 'aria-live': 'polite' }); this.zReg = h('div.reglages'); this.zAct = h('div.reglage-actif', { hidden: true }); this.zOng = h('div.onglets', { role: 'tablist', 'aria-label': 'Panneaux' }); this.zPan = h('div.panneau', { role: 'tabpanel' }); this.zTete = h('div.sim-tete');
       this.zMan = h('div.manoeuvres', { role: 'group', 'aria-label': 'Manœuvres' });
       this.el.append(this.zTete, h('div.sim-grille', h('div.machine', h('div.ecran', this.zAl, h('div.ecran-corps', this.ondes.el, this.zVal)), this.zReg, this.zAct, this.zMan), h('div.cote', this.zOng, this.zPan)));
-      this._remplir(); this._tout();
+      this.el.classList.toggle('avec-peso', !!this.e.p.peso); this._remplir(); this._tout();
     }
     _tout() { this._tete(); this._reglages(); this._manoeuvres(); this._onglets(); this._valeurs(); this._alarmes(); }
     _tete() {
