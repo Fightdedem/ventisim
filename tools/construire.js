@@ -42,8 +42,9 @@ for (const { f, j } of lire('cas')) {
   const baseP = fus(prof.patient, j.patient), baseR = Object.assign(VS.reglagesDepart(j.profil), j.reglages);
   let P = baseP, Rg = baseR;
   (j.etapes || []).forEach((e, i) => { const w = `${f} étape ${i + 1}`;
+    if (e.type === 'info') { err.push(w + ' : écran sans question ; place son texte dans « contexte » de l\'étape suivante'); return; }
+    if ('contexte' in e) txt(e, 'contexte', w);
     if (e.type === 'qcm') { txt(e, 'question', w); txt(e, 'explication', w); props(e, w); }
-    else if (e.type === 'info') txt(e, 'texte', w);
     else if (e.type === 'incident') { txt(e, 'texte', w); txt(e, 'explication', w); if (!VS.INCIDENTS[e.incident]) err.push(w + ' : incident inconnu'); else (e.attendus || []).forEach((g) => { if (!VS.INCIDENTS[e.incident].resout.includes(g)) err.push(`${w} : ${g} ne résout pas ${e.incident}`); }); if (!(e.attendus || []).length) err.push(w + ' : attendus manquants'); }
     else if (e.type === 'reglage') {
       ['titre', 'consigne', 'explication'].forEach((k) => txt(e, k, w));
@@ -53,6 +54,9 @@ for (const { f, j } of lire('cas')) {
       for (const k of Object.keys(s.patient || {})) if (!TRT.includes(k)) err.push(`${w} : la solution modifie « ${k} », non accessible à l'étudiant`); else if (e.traitements && !e.traitements.includes(k)) err.push(`${w} : « ${k} » absent de traitements`);
       if (!Array.isArray(e.objectifs) || !e.objectifs.length) { err.push(w + ' : objectifs manquants'); return; }
       e.objectifs.forEach((o) => { txt(o, 'label', w); txt(o, 'pourquoi', w); });
+      if ((e.traitements || []).includes('temp') !== (e.tempCible != null)) err.push(w + ' : « temp » et « tempCible » vont ensemble');
+      if (e.tempCible != null && !(P.temp > e.tempCible)) err.push(`${w} : rien à traiter, la température de départ (${P.temp}) ne dépasse pas ${e.tempCible}`);
+      if (e.tempCible != null && 'temp' in (s.patient || {}) && s.patient.temp !== e.tempCible) err.push(`${w} : la solution met la température à ${s.patient.temp}, l'étudiant ne peut obtenir que ${e.tempCible}`);
       const av = moteur(P, Rg, inc), s0 = av.equilibrer(), r0 = VS.evaluer(s0, e.objectifs);
       const P1 = fus(P, s.patient), R1 = Object.assign({}, Rg, s.reglages);
       const ap = moteur(P1, R1, inc), s1 = ap.equilibrer(), r1 = VS.evaluer(s1, e.objectifs);

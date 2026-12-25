@@ -43,7 +43,7 @@
       "type": "reglage",
       "titre": "Préparer la première épreuve",
       "consigne": "Le patient est installé demi-assis, prévenu et d'accord. L'infirmière reste à son chevet. L'épreuve durera 30 minutes.\n\n**Règle la machine pour que cette épreuve montre s'il peut respirer sans son aide.**",
-      "traitements": ["rass", "position", "volemie"],
+      "traitements": ["rass"],
       "objectifs": [
         { "m": "ppic", "max": 13.6, "label": "Pression totale (AI + PEP) de 13 cmH2O au plus", "poids": 3, "pourquoi": "L'épreuve doit ressembler à la respiration après retrait de la sonde. Avec 22 cmH2O au total, la machine masque la charge que ses muscles et son cœur devront porter." },
         { "m": "pep", "max": 5, "label": "PEP de 5 cmH2O au plus", "poids": 2, "pourquoi": "La PEP garde les alvéoles ouvertes et soulage le ventricule gauche. Une PEP de 8 fausserait le test dans le sens du succès." },
@@ -86,18 +86,15 @@
       "explication": "C'est un **œdème pulmonaire de sevrage**. Passer de la pression positive à la respiration spontanée est une épreuve d'effort pour le cœur. Trois charges s'ajoutent : plus de retour veineux, plus de charge à éjecter, plus de travail respiratoire.\n\n**Indices à réunir :**\n- terrain : cardiopathie, bronchopneumopathie chronique obstructive (BPCO), obésité, bilan hydrique positif ;\n- clinique : hausse de la pression artérielle et du pouls, crépitants nouveaux ;\n- échographie : pressions de remplissage qui montent, fuite mitrale, lignes B nouvelles ;\n- biologie : hémoconcentration, peptides natriurétiques en hausse.\n\n**Pense aussi aux autres causes d'échec**, seules ou associées : sécrétions, bronchospasme, sonde étroite, épanchement pleural, faiblesse du diaphragme, sédation résiduelle, hypophosphatémie, anxiété. Devant un échec cardiaque, cherche enfin une ischémie et un trouble du rythme."
     },
     {
-      "type": "info",
-      "texte": "### Les deux jours suivants\n\nAprès une nuit de repos sous AI 12 et PEP 8, le furosémide est poursuivi, guidé par le poids, la créatinine et le dosage du peptide natriurétique. Le ramipril est repris à petite dose. La kinésithérapie le met au fauteuil deux fois par jour.\n\n| | Jour de l'échec | 48 heures plus tard |\n|---|---|---|\n| Poids | 88 kg | 84 kg |\n| Bilan cumulé | +7 L | +3 L |\n| Peptide natriurétique (BNP) | 1 480 ng/L | 410 ng/L |\n| Créatinine | 98 µmol/L | 107 µmol/L |\n| Crépitants | mi-hauteur | absents |\n| PAM | 99 mmHg | 73 mmHg |\n\nL'échographie montre des pressions de remplissage plus basses et une fuite mitrale minime. L'AI est descendue à 10 cmH2O. Le PaO2/FiO2 dépasse 220 mmHg."
-    },
-    {
       "type": "reglage",
+      "contexte": "### Les deux jours suivants\n\nAprès une nuit de repos sous AI 12 et PEP 8, le furosémide est poursuivi, guidé par le poids, la créatinine et le dosage du peptide natriurétique. Le ramipril est repris à petite dose. Le kinésithérapeute installe le patient au fauteuil deux fois par jour.\n\n| | Jour de l'échec | 48 heures plus tard |\n|---|---|---|\n| Poids | 88 kg | 84 kg |\n| Bilan cumulé | +7 L | +3 L |\n| Peptide natriurétique (BNP) | 1 480 ng/L | 410 ng/L |\n| Créatinine | 98 µmol/L | 107 µmol/L |\n| Crépitants | mi-hauteur | absents |\n| PAM | 99 mmHg | 73 mmHg |\n\nL'échographie montre des pressions de remplissage plus basses et une fuite mitrale minime. L'AI est descendue à 10 cmH2O. Le PaO2/FiO2 dépasse 220 mmHg.",
       "titre": "La deuxième épreuve",
       "consigne": "Le patient est éveillé et motivé. L'interne propose une épreuve avec une AI de 8 et une PEP de 5 cmH2O, « pour lui donner toutes ses chances ».\n\n**Choisis les réglages qui diront si son cœur supporte vraiment l'arrêt de la machine.**",
       "depart": {
         "patient": { "volemie": 0, "rass": 0, "aere": 0.76, "recrutable": 0.1, "raw": 5, "vdAlv": 0.2, "temp": 37 },
         "reglages": { "ai": 10, "pep": 8, "fio2": 35 }
       },
-      "traitements": ["volemie", "rass", "position"],
+      "traitements": ["rass"],
       "objectifs": [
         { "m": "pep", "max": 2, "label": "Épreuve faite sans PEP (2 cmH2O au plus)", "poids": 3, "pourquoi": "Après l'extubation, la PEP disparaît. La garder pendant le test soutient le ventricule gauche et peut cacher exactement ce que tu cherches." },
         { "m": "ppic", "max": 8.6, "label": "Pression totale (AI + PEP) de 8 cmH2O au plus", "poids": 2, "pourquoi": "Une aide faible ou nulle met à l'épreuve les muscles et le cœur. Avec 10 cmH2O ou plus au total, un succès ne prouverait pas grand-chose." },

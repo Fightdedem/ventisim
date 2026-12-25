@@ -42,7 +42,8 @@ Exactement 5 propositions, 1 à 4 justes. `niveau` : 1 (connaissance), 2 (raison
   "resume": "1 phrase pour la liste", "histoire": "texte enrichi : anamnèse, examen, imagerie, gaz du sang",
   "profil": "sdra-modere", "patient": { "taille": 170 }, "reglages": { "mode": "VAC", "vt": 600 },
   "etapes": [
-    { "type": "qcm", "question": "...", "propositions": [ { "t": "", "v": true, "e": "" } ], "explication": "..." },
+    { "type": "qcm", "contexte": "### Le lendemain\n\nCe qui a changé (facultatif)", "question": "...",
+      "propositions": [ { "t": "", "v": true, "e": "" } ], "explication": "..." },
     { "type": "reglage", "titre": "...", "consigne": "...",
       "depart": { "patient": {}, "reglages": {}, "incidents": {} },
       "traitements": ["position", "humid"],
@@ -50,15 +51,16 @@ Exactement 5 propositions, 1 à 4 justes. `niveau` : 1 (connaissance), 2 (raison
       "solution": { "reglages": { "vt": 390 }, "patient": { "position": "DV" } },
       "explication": "Raisonnement qui mène aux réglages, alternatives acceptables." },
     { "type": "incident", "texte": "Ce que constate l'équipe", "incident": "pneumothorax",
-      "attendus": ["exsuffler"], "explication": "..." },
-    { "type": "info", "texte": "Évolution" } ],
+      "attendus": ["exsuffler"], "explication": "..." } ],
   "synthese": "texte enrichi : points à retenir", "source": "Cours ..., p. ..." }
 ```
 
 - `profil` : un profil de `js/engine/patient.js` ; `patient` remplace seulement les champs cités.
+- Chaque étape demande une action : question, réglage ou incident. L'évolution du patient se raconte dans le champ facultatif
+  `contexte` (texte enrichi), affiché au-dessus de la question. Un écran d'information seul est refusé.
 - Une étape `reglage` part de `depart` (fusionné avec le patient et les réglages du cas) ; sans `depart`, elle continue l'étape précédente.
 - Règle vérifiée automatiquement : la `solution` atteint tous les objectifs, et l'état de départ en manque au moins un.
-- `traitements` autorisés : position, curare, rass, humid, norad, volemie, beta2, no, sondeID, temp.
+- `traitements` autorisés : position, curare, rass, humid, norad, volemie, beta2, no, sondeID, temp. Avec `temp`, ajouter `"tempCible": 38` dans l'étape, à côté de `traitements` : l'étudiant décide de traiter la fièvre ou non, il ne choisit pas la température. La température de départ doit dépasser `tempCible`. Si la solution traite la fièvre, elle utilise exactement cette valeur.
 
 ### Grandeurs utilisables dans `objectifs` (champ `m`)
 

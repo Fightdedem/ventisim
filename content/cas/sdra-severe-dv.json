@@ -45,6 +45,7 @@
         { "m": "shunt", "max": 24.5, "label": "Shunt réduit à moins de 25 %", "poids": 3, "pourquoi": "Sur le ventre, les régions dorsales s'ouvrent et la ventilation s'y redistribue. La perfusion, elle, change peu et reste surtout dorsale. Moins de sang traverse donc des zones sans air." },
         { "m": "dp", "max": 15.4, "label": "Pression motrice de 15 cmH2O au plus", "poids": 2, "pourquoi": "Elle était juste au-dessus de cette limite. Le retournement homogénéise un peu le poumon, et une légère baisse du volume donne de la marge." },
         { "m": "pplat", "max": 30, "label": "Plateau de 30 cmH2O au plus", "poids": 2, "pourquoi": "Il est à recontrôler après chaque retournement : le thorax antérieur est appuyé contre le lit, la paroi devient plus rigide." },
+        { "m": "paco2", "max": 60, "label": "PaCO2 de 60 mmHg au plus", "poids": 1, "pourquoi": "Réduire le volume pour baisser la pression motrice coûte cher en CO2. À 280 mL, la PaCO2 monte à 64 mmHg et le pH descend à 7,23. Si tu baisses le volume, remonte la fréquence." },
         { "m": "spo2", "min": 90, "max": 97.5, "label": "SpO2 entre 90 et 97 %", "poids": 1, "pourquoi": "Une fois la patiente sur le ventre, la FiO2 de départ devient excessive. L'amélioration doit servir à la réduire." },
         { "m": "fio2", "max": 70, "label": "FiO2 réduite à 70 % ou moins", "poids": 2, "pourquoi": "Rester à 90 % exposerait à l'hyperoxie et cacherait une aggravation. Il faut baisser par paliers en suivant la SpO2." },
         { "m": "pam", "min": 65, "label": "Pression artérielle moyenne d'au moins 65 mmHg", "poids": 1, "pourquoi": "Le débit cardiaque peut varier au retournement, selon la réserve de précharge. La pression artérielle se vérifie dans les premières minutes." }
@@ -67,7 +68,7 @@
         "patient": { "position": "DV" },
         "reglages": { "vt": 480, "fr": 20, "pep": 5, "fio2": 100 }
       },
-      "traitements": ["position", "norad", "humid"],
+      "traitements": ["position", "humid"],
       "objectifs": [
         { "m": "vtkg", "min": 4.5, "max": 7, "label": "Volume courant ramené vers 6 mL/kg de poids prédit", "poids": 3, "pourquoi": "Le décubitus ventral ne dispense pas de la ventilation protectrice. Les deux s'additionnent. À 8 mL/kg, on perd une partie du bénéfice de la séance." },
         { "m": "dp", "max": 15.4, "label": "Pression motrice de 15 cmH2O au plus", "poids": 3, "pourquoi": "Elle est à 21 cmH2O alors que le plateau n'est qu'à 26. C'est elle qui montre l'agression, pas le plateau ni les gaz." },
@@ -80,11 +81,8 @@
       "explication": "Les gaz sont beaux parce que la FiO2 est à 100 % et que le volume est trop grand. La mécanique dit le contraire : ΔP = 26 - 5 = **21 cmH2O**.\n\n**Le calcul.** Poids prédit : 45,5 + 0,91 × (168 - 152,4) = 59,7 kg. Donc 480 mL = 8 mL/kg, et 340 mL = 5,7 mL/kg.\n\n**Ce qu'on rétablit.** Les réglages d'avant l'incident : 340 mL, 28/min, PEP 12, FiO2 50 %. La pression motrice revient à 14 cmH2O.\n\n**Dans quel ordre ?** Baisser d'abord le volume et remonter la fréquence, remettre la PEP, puis diminuer la FiO2 en suivant la SpO2.\n\n**Alternatives acceptables.** PEP de 10 à 14 cmH2O et FiO2 de 50 à 60 %, avec un VT de 340 à 360 mL à 25 à 32/min. Plus le volume est petit, plus la fréquence doit monter pour garder la PaCO2 sous 55 mmHg : au moins 28/min à 320 mL, 30/min à 300 mL.\n\n**Remettre la patiente sur le dos ?** Non. Elle est stable, l'obstruction est levée, et une séance écourtée perd de son intérêt.\n\n**La leçon.** Après chaque incident, relire tous les réglages modifiés dans l'urgence."
     },
     {
-      "type": "info",
-      "texte": "### Les deux jours suivants\n\nLa première séance a duré 17 heures. Peau intacte, œdème modéré du visage.\n\n**Jour 2**, quatre heures après le retour sur le dos : PaO2 84 mmHg avec une FiO2 de 65 % et une PEP de 12 cmH2O, soit un PaO2/FiO2 à 129 mmHg. L'équipe a fait une deuxième séance de 16 heures.\n\n**Jour 3**, quatre heures après le retour sur le dos :\n\n| Donnée | Valeur |\n|---|---|\n| FiO2 | 50 % |\n| PEP | 10 cmH2O |\n| PaO2 | 80 mmHg |\n| PaO2/FiO2 | 160 mmHg |\n| Plateau / PEP totale | 21 / 10,5 cmH2O |\n| Pression motrice | 10,5 cmH2O |\n| Noradrénaline | 0,1 µg/kg/min |"
-    },
-    {
       "type": "qcm",
+      "contexte": "### Les deux jours suivants\n\nLa première séance a duré 17 heures. Peau intacte, œdème modéré du visage.\n\n**Jour 2**, quatre heures après le retour sur le dos : PaO2 84 mmHg avec une FiO2 de 65 % et une PEP de 12 cmH2O, soit un PaO2/FiO2 à 129 mmHg. L'équipe a fait une deuxième séance de 16 heures.\n\n**Jour 3**, quatre heures après le retour sur le dos :\n\n| Donnée | Valeur |\n|---|---|\n| FiO2 | 50 % |\n| PEP | 10 cmH2O |\n| PaO2 | 80 mmHg |\n| PaO2/FiO2 | 160 mmHg |\n| Plateau / PEP totale | 21 / 10,5 cmH2O |\n| Pression motrice | 10,5 cmH2O |\n| Noradrénaline | 0,1 µg/kg/min |",
       "question": "Faut-il programmer une troisième séance ? Quelles sont les propositions exactes ?",
       "propositions": [
         { "t": "Les critères d'arrêt des séances sont réunis au jour 3.", "v": true, "e": "Sur le dos : PaO2/FiO2 à 160 mmHg (plus de 150), FiO2 à 50 % (moins de 60 %) et PEP à 10 cmH2O (10 au plus). Les trois conditions doivent être présentes en même temps." },

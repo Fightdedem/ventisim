@@ -71,13 +71,10 @@
       "explication": "L'échec de la VNI se juge sur une tendance, pas sur un seul chiffre. Regarde la conscience, la fréquence, le tirage, l'oxygénation, le pH et l'état circulatoire. La réévaluation a lieu dans la première heure, puis régulièrement.\n\nLe danger principal est le retard d'intubation. Dans l'étude du score HACOR, parmi les patients en échec avec un score élevé à une heure, la mortalité hospitalière était plus basse chez ceux intubés dans les 12 heures que chez ceux intubés plus tard. C'est une association observée, pas une preuve de cause.\n\nD'autres situations imposent d'emblée l'intubation : arrêt respiratoire, coma, vomissements répétés, état de choc qui s'aggrave."
     },
     {
-      "type": "info",
-      "texte": "### Deux heures plus tard\n\nLa patiente a uriné 1,3 L. Elle parle en phrases, n'a plus de tirage et les crépitants ne dépassent plus les bases. La PA est à 110/65 mmHg (PAM 80 mmHg) sous dérivés nitrés à faible dose.\n\nElle est transférée des urgences vers l'unité de soins continus. Pour le trajet, l'AI a été montée à 18 cmH2O et la FiO2 à 100 % « par sécurité ». La PEP a été descendue à 5 cmH2O pour limiter les fuites.\n\nÀ l'arrivée, elle se plaint d'avoir le ventre gonflé et l'air fuit au masque. Le volume courant est proche de 700 mL et la SpO2 affiche 100 %. Les gaz du sang montrent pH 7,50, PaCO2 28 mmHg, PaO2 244 mmHg."
-    },
-    {
       "type": "reglage",
+      "contexte": "### Deux heures plus tard\n\nLa patiente a uriné 1,3 L. Elle parle en phrases, n'a plus de tirage et les crépitants ne dépassent plus les bases. La PA est à 110/65 mmHg (PAM 80 mmHg) sous dérivés nitrés à faible dose.\n\nElle est transférée des urgences vers l'unité de soins continus. Pour le trajet, l'AI a été montée à 18 cmH2O et la FiO2 à 100 % « par sécurité ». La PEP a été descendue à 5 cmH2O pour limiter les fuites.\n\nÀ l'arrivée, elle se plaint d'avoir le ventre gonflé et l'air fuit au masque. Le volume courant est proche de 700 mL et la SpO2 affiche 100 %. Les gaz du sang montrent pH 7,50, PaCO2 28 mmHg, PaO2 244 mmHg.",
       "titre": "Après le transfert",
-      "consigne": "La patiente va mieux, mais son ventre est distendu et les fuites la gênent. Le traitement de la cause continue.\n\nAdapte la ventilation à son état actuel.",
+      "consigne": "Le traitement de la cause continue.\n\nAdapte la ventilation à son état actuel.",
       "depart": {
         "patient": { "rass": 0, "aere": 0.5, "recrutable": 0.32, "volemie": 1, "temp": 37, "vdAlv": 0.27, "raw": 7, "hco3": 24, "forceMusc": 45 },
         "reglages": { "ai": 18, "pep": 5, "fio2": 100 }

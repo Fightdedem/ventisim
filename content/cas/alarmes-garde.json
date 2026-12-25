@@ -70,19 +70,16 @@
       "explication": "Une patiente ventilée qui fait une chute de PAM a trois familles de causes : le cœur et les vaisseaux (médicament, hémorragie, embolie), le thorax sous pression (pneumothorax, gaz piégé) et l'hypoxie. Une pause inspiratoire de quelques secondes oriente : **un plateau qui monte en même temps que la PAM chute désigne le thorax** jusqu'à preuve du contraire.\n\nLe patient ventilé tolère beaucoup moins bien un pneumothorax compressif que celui qui respire seul. Dans la revue déjà citée, le rapport de cotes ajusté pour l'hypotension était de 12,6 sous ventilation assistée, par rapport à la respiration spontanée.\n\nLa procédure à risque récente est un indice majeur. Après chaque voie sous-clavière ou jugulaire chez un patient ventilé, regarde les deux plèvres à l'échographie, puis note le plateau."
     },
     {
-      "type": "info",
-      "texte": "### 5 h 30\n\nUn drain est en place à droite, il bulle encore un peu. La radiographie montre un poumon droit revenu à la paroi, des atélectasies des deux bases et une sonde bien placée. L'électroencéphalogramme ne montre pas de crise. La PAM est à 84 mmHg sous la même dose de noradrénaline.\n\n### Tes notes de la nuit\n| | Repère | Bouchon | Sonde trop basse | Pneumothorax |\n|---|---|---|---|---|\n| Crête | 23 | 42 (seuil) | 28 | 32 |\n| Plateau | 15 | 12 | 19 | 24 |\n| Écart | 8 | 30 | 9 | 8 |\n| Volume expiré | 350 | 270 | 350 | 350 |\n| EtCO2 | 32 | 52 | 32 | 34 |\n| SpO2 | 98 | 97 | 81 | 86 |\n| PAM | 84 | 87 | 85 | 40 |\n\n### Un ventilateur bricolé\nPendant ces heures, chacun a tourné un bouton : FiO2 à 100 %, PEP à 0, volume courant à 450 mL, fréquence à 24/min, seuil de pression maximale à 80 cmH2O. Personne n'a remis les réglages en place.\n\nGaz du sang : pH 7,60 ; PaCO2 21 mmHg ; PaO2 382 mmHg."
-    },
-    {
       "type": "reglage",
+      "contexte": "### 5 h 30\n\nUn drain est en place à droite, il bulle encore un peu. La radiographie montre un poumon droit revenu à la paroi, des atélectasies des deux bases et une sonde bien placée. L'électroencéphalogramme ne montre pas de crise. La PAM est à 84 mmHg sous la même dose de noradrénaline.\n\n### Tes notes de la nuit\n| | Repère | Bouchon | Sonde trop basse | Pneumothorax |\n|---|---|---|---|---|\n| Crête | 23 | 42 (seuil) | 28 | 32 |\n| Plateau | 15 | 12 | 19 | 24 |\n| Écart | 8 | 30 | 9 | 8 |\n| Volume expiré | 350 | 270 | 350 | 350 |\n| EtCO2 | 32 | 52 | 32 | 34 |\n| SpO2 | 98 | 97 | 81 | 86 |\n| PAM | 84 | 87 | 85 | 40 |\n\n### Un ventilateur bricolé\nPendant ces heures, chacun a tourné un bouton : FiO2 à 100 %, PEP à 0, volume courant à 450 mL, fréquence à 24/min, seuil de pression maximale à 80 cmH2O. Personne n'a remis les réglages en place.\n\nGaz du sang : pH 7,60 ; PaCO2 21 mmHg ; PaO2 382 mmHg.",
       "titre": "Après la tempête : reprendre la main",
-      "consigne": "La patiente est stable, en coma profond, sans effort respiratoire. Le drain thoracique droit bulle un peu. L'humidificateur chauffant que tu avais demandé vient d'arriver.\n\nLe ventilateur est resté dans l'état où la crise l'a laissé. Adapte la ventilation pour les heures qui viennent.",
+      "consigne": "La patiente est stable, en coma profond, sans effort respiratoire. L'humidificateur chauffant que tu avais demandé vient d'arriver.\n\nAdapte la ventilation pour les heures qui viennent.",
       "depart": {
         "patient": { "aere": 0.62, "recrutable": 0.24, "vdAlv": 0.17 },
         "reglages": { "fio2": 100, "pep": 0, "vt": 450, "fr": 24, "pmax": 80 },
         "incidents": {}
       },
-      "traitements": ["humid", "position", "norad", "volemie"],
+      "traitements": ["humid"],
       "objectifs": [
         { "m": "paco2", "min": 34, "max": 46, "label": "PaCO2 entre 34 et 46 mmHg", "poids": 3, "pourquoi": "Une hypocapnie profonde resserre les artères du cerveau et favorise les crises : l'hyperventilation sert d'ailleurs à les provoquer pendant un électroencéphalogramme. Chez une patiente en état de mal, il faut l'éviter." },
         { "m": "vtkg", "min": 5.5, "max": 8.2, "label": "Volume courant entre 6 et 8 mL/kg de poids prédit", "poids": 3, "pourquoi": "Le poumon droit vient d'être écrasé puis réexpansé, et les bases sont mal aérées. Un grand volume le surdistend et entretient la fuite d'air." },
