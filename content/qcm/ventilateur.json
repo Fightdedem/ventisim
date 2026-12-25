@@ -1,0 +1,420 @@
+[
+  {
+    "id": "ventilateur-01",
+    "cours": "ventilateur",
+    "theme": "Pression positive et pression négative",
+    "niveau": 1,
+    "question": "On compare la ventilation en pression positive à la ventilation en pression négative de type poumon d'acier, chez un patient passif. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "En pression positive, la pression pleurale diminue pendant l'insufflation.",
+        "v": false,
+        "e": "Chez un patient passif, le poumon qui se gonfle repousse la paroi : la pression pleurale augmente. Le retour veineux diminue, ce qui explique une partie des effets hémodynamiques de la ventilation."
+      },
+      {
+        "t": "Dans un poumon d'acier, la dépression est appliquée autour du thorax, alors que la bouche reste à la pression atmosphérique.",
+        "v": true,
+        "e": "Le corps est enfermé dans le caisson, seule la tête en sort. La dépression tire la paroi thoracique vers l'extérieur. La pression alvéolaire devient inférieure à la pression atmosphérique et l'air entre dans le poumon."
+      },
+      {
+        "t": "En pression positive, le gaz entre parce que la pression à l'ouverture des voies aériennes dépasse la pression alvéolaire.",
+        "v": true,
+        "e": "C'est le principe de tous les ventilateurs de réanimation actuels : créer un gradient de pression entre la machine et les alvéoles. L'expiration reste passive."
+      },
+      {
+        "t": "La ventilation en pression négative met à l'abri des lésions de surdistension.",
+        "v": false,
+        "e": "Ce qui distend le poumon est la différence entre pression alvéolaire et pression pleurale. Un très grand volume obtenu par pression négative lèse le poumon autant qu'en pression positive."
+      },
+      {
+        "t": "Dans les deux techniques, le volume insufflé dépend de l'augmentation de la pression transpulmonaire.",
+        "v": true,
+        "e": "En pression positive, on augmente la pression alvéolaire. En pression négative, on abaisse la pression pleurale. Le poumon, lui, ne « voit » que la différence entre les deux."
+      }
+    ],
+    "explication": "Avant 1952, la ventilation prolongée se faisait surtout en pression négative. L'épidémie de poliomyélite de Copenhague a imposé la ventilation manuelle en pression positive par trachéotomie, assurée jour et nuit par des étudiants, puis les premiers ventilateurs. Les deux techniques gonflent le poumon par le même mécanisme, une hausse de la pression transpulmonaire. Elles diffèrent par la pression intrathoracique. Elle monte en pression positive, ce qui freine le retour veineux. Elle baisse en pression négative, mais le bénéfice circulatoire n'est net que si la dépression s'applique au thorax seul (cuirasse). Le poumon d'acier abaisse la pression autour de tout le corps, sauf la tête : chez l'animal, son effet sur le débit cardiaque est proche de celui de la pression positive.",
+    "exemple": "Patient passif en pression positive : pression alvéolaire de fin d'inspiration +15 cmH2O, pression pleurale +5, soit une pression transpulmonaire de 10 cmH2O. En pression négative, pression alvéolaire 0 et pression pleurale −10 donnent la même pression transpulmonaire de 10 cmH2O.",
+    "source": "Cours Le ventilateur et son circuit, p. 3-6 ; effets circulatoires du poumon d'acier, DOI 10.1164/ajrccm/146.3.677",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-02",
+    "cours": "ventilateur",
+    "theme": "Pression de travail et turbine",
+    "niveau": 1,
+    "question": "À propos de la source d'énergie pneumatique d'un ventilateur, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression de travail est la réserve de pression interne qui permet de vaincre l'impédance du système respiratoire.",
+        "v": true,
+        "e": "Elle doit être supérieure à la somme des pressions résistive, élastique et expiratoire. Si elle est insuffisante, le débit s'effondre quand l'effort ou l'impédance augmentent."
+      },
+      {
+        "t": "Un ventilateur à turbine peut délivrer de l'air sans réseau d'air comprimé.",
+        "v": true,
+        "e": "La turbine aspire l'air ambiant et le met sous pression. C'est ce qui rend ces machines utiles pour le transport, les urgences, les unités sans air mural et les situations de catastrophe."
+      },
+      {
+        "t": "Un ventilateur à turbine délivre une FiO2 de 100 % sans source d'oxygène.",
+        "v": false,
+        "e": "La turbine n'apporte que de l'air ambiant à 21 %. L'enrichissement demande une source d'oxygène, à haute pression (prise murale, bouteille) ou à basse pression (concentrateur) selon l'appareil."
+      },
+      {
+        "t": "Un ventilateur conventionnel tire sa pression de travail de la détente des gaz muraux, air et oxygène.",
+        "v": true,
+        "e": "Les gaz arrivent à haute pression et sont détendus dans la machine. Une panne du réseau supprime donc sa source d'énergie pneumatique."
+      },
+      {
+        "t": "Un ventilateur à turbine dépend d'une alimentation électrique, secteur ou batterie.",
+        "v": true,
+        "e": "Sans électricité, la turbine s'arrête et la pression de travail disparaît. L'autonomie de la batterie se vérifie avant tout transport, au même titre que la réserve d'oxygène."
+      }
+    ],
+    "explication": "Tout ventilateur a besoin d'une réserve de pression. Elle vient des gaz muraux détendus, d'une turbine ou, plus rarement, d'un piston. Le choix entre ces solutions change la dépendance de la machine : réseau de gaz pour l'une, électricité pour l'autre, et oxygène dans tous les cas où la FiO2 dépasse 21 %. Un ventilateur conventionnel de réanimation a lui aussi besoin d'électricité, pour ses valves et son électronique. Les performances des ventilateurs à turbine récents se comparent à celles des ventilateurs conventionnels.",
+    "exemple": "Avant un transport avec un ventilateur à turbine : ventilation minute 10 L/min, FiO2 60 %. Débit d'oxygène nécessaire = 10 × (0,60 − 0,21) / 0,79 = 4,9 L/min. Une bouteille contenant 1 000 L donne une autonomie théorique d'environ 200 minutes. C'est un maximum : le débit continu propre à la machine, les fuites et une hausse de la ventilation minute la raccourcissent. On prévoit donc une large réserve.",
+    "source": "Cours Le ventilateur et son circuit, p. 19-22, 41-42",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-03",
+    "cours": "ventilateur",
+    "theme": "Valves et phases du cycle",
+    "niveau": 1,
+    "question": "À propos des valves inspiratoire et expiratoire d'un ventilateur, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Pendant l'insufflation, la valve inspiratoire est ouverte et la valve expiratoire est fermée.",
+        "v": true,
+        "e": "Le gaz est ainsi dirigé vers le patient. Si la valve expiratoire fuit, une partie du volume s'échappe directement et le patient est sous-ventilé."
+      },
+      {
+        "t": "Pendant l'expiration, la valve expiratoire met toujours le patient à la pression atmosphérique, quelle que soit la PEP.",
+        "v": false,
+        "e": "La valve expiratoire est régulée. Elle laisse sortir le gaz tant que la pression du circuit dépasse la PEP réglée, puis elle s'oppose à la sortie pour maintenir cette pression."
+      },
+      {
+        "t": "Une valve proportionnelle ne connaît que deux positions, ouverte ou fermée.",
+        "v": false,
+        "e": "Son ouverture varie de façon continue, ce qui permet de moduler le débit à chaque instant. Une valve à deux positions est une valve tout ou rien."
+      },
+      {
+        "t": "L'ouverture de la valve inspiratoire est corrigée en permanence à partir des mesures de débit et de pression.",
+        "v": true,
+        "e": "Le microprocesseur compare la mesure à la consigne et modifie le courant de la bobine qui déplace la valve. Cette boucle d'asservissement permet de réguler soit un débit, soit une pression."
+      },
+      {
+        "t": "Pendant une pause de fin d'inspiration, la valve expiratoire s'ouvre pour permettre la mesure de la pression.",
+        "v": false,
+        "e": "Les deux valves sont fermées. Le débit devient nul et la pression s'équilibre entre le circuit et les alvéoles : c'est la condition pour lire le plateau."
+      }
+    ],
+    "explication": "Trois combinaisons suffisent à décrire le cycle. Inspiration : valve inspiratoire ouverte, valve expiratoire fermée. Expiration : l'inverse, avec une valve expiratoire qui régule la PEP. Occlusion : les deux valves fermées. En pratique, beaucoup de machines laissent passer un petit débit continu pendant l'expiration pour le déclenchement en débit. Dans certains modes en pression, la valve expiratoire peut aussi s'entrouvrir pendant l'insufflation pour que le patient respire librement.",
+    "exemple": "Patient passif, pause inspiratoire : la pression descend sans se stabiliser de 28 à 22 cmH2O en deux secondes. Une petite baisse au début de la pause, de 1 à 2 cmH2O, est normale : le gaz se redistribue et les tissus se relâchent. Une chute ample et continue fait chercher une fuite : ballonnet dégonflé, raccord mal serré ou valve non étanche. Si le patient n'est pas passif, un effort inspiratoire peut aussi creuser la courbe. Dans les deux cas, le plateau n'est pas interprétable.",
+    "source": "Cours Le ventilateur et son circuit, p. 13-14, 23, 25-27 ; baisse normale de la pression pendant la pause, DOI 10.1007/s00134-002-1568-z",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-04",
+    "cours": "ventilateur",
+    "theme": "Lecture des occlusions",
+    "niveau": 3,
+    "question": "Volume contrôlé, patient passif, débit constant de 60 L/min, volume courant 350 mL, PEP réglée 12 cmH2O. La pression de crête est de 49 cmH2O. La pause inspiratoire donne un plateau de 28 cmH2O et la pause expiratoire une PEP totale de 14 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La résistance inspiratoire est d'environ 21 cmH2O/L/s.",
+        "v": true,
+        "e": "Résistance = (crête − plateau) / débit = (49 − 28) / 1 L/s = 21. C'est plus que les 10 à 15 habituels chez un patient intubé : on cherche une sonde étroite ou encombrée, ou un bronchospasme."
+      },
+      {
+        "t": "La pression de crête de 49 cmH2O prouve une surdistension alvéolaire.",
+        "v": false,
+        "e": "La crête additionne la pression résistive (ici 21 cmH2O) et la pression alvéolaire. La pression alvéolaire de fin d'inspiration est estimée par le plateau, soit 28 cmH2O."
+      },
+      {
+        "t": "La compliance statique est de 25 mL/cmH2O.",
+        "v": true,
+        "e": "Compliance = 350 / (28 − 14) = 25 mL/cmH2O. Cette valeur basse évoque un poumon aéré réduit."
+      },
+      {
+        "t": "Régler le débit à 30 L/min ferait baisser la crête vers 38 ou 39 cmH2O, sans changement notable du plateau.",
+        "v": true,
+        "e": "La pression résistive est à peu près proportionnelle au débit : 21 × 0,5 = 10,5 cmH2O, donc une crête proche de 38,5. Le plateau dépend du volume et de la compliance. Le temps inspiratoire double, ce qui raccourcit l'expiration."
+      },
+      {
+        "t": "La pression motrice est de 16 cmH2O.",
+        "v": false,
+        "e": "16 est obtenu avec la PEP réglée. Avec la PEP totale mesurée, la pression motrice est de 28 − 14 = 14 cmH2O. La différence correspond à la PEP intrinsèque de 2 cmH2O."
+      }
+    ],
+    "explication": "Les deux occlusions décomposent la pression. L'écart entre crête et plateau traduit les résistances. L'écart entre plateau et PEP totale traduit l'élastance. L'écart entre PEP totale et PEP réglée est la PEP intrinsèque. Devant une alarme de pression haute, une pause inspiratoire oriente donc le diagnostic : résistances si le plateau est stable, compliance ou hyperinflation si le plateau monte avec la crête. La pause expiratoire sépare ces deux dernières causes, car l'hyperinflation élève la PEP totale.",
+    "exemple": "Même patient deux heures plus tard : crête 62, plateau 28. L'écart passe de 21 à 34 cmH2O pour le même débit : la résistance a augmenté. On aspire la sonde et on cherche un bouchon ou un bronchospasme. Si l'on avait trouvé crête 62 et plateau 41, on aurait cherché un pneumothorax, une intubation sélective ou une atélectasie, et mesuré de nouveau la PEP totale.",
+    "source": "Cours Le ventilateur et son circuit, p. 25-28",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-05",
+    "cours": "ventilateur",
+    "theme": "Déclenchement",
+    "niveau": 2,
+    "question": "À propos du déclenchement de l'insufflation par le patient, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le réglage le plus sensible possible du trigger est toujours le meilleur.",
+        "v": false,
+        "e": "Un trigger trop sensible expose aux autodéclenchements par une fuite, de l'eau dans le circuit ou les oscillations cardiaques. On règle le trigger le plus sensible qui ne provoque pas d'autodéclenchement."
+      },
+      {
+        "t": "Le délai de déclenchement sépare le début de l'effort du patient du début de la pressurisation.",
+        "v": true,
+        "e": "Pendant ce délai, le patient tire sur un circuit qui ne répond pas encore. S'y ajoute le délai de pressurisation, jusqu'au retour de la pression au niveau de départ."
+      },
+      {
+        "t": "Une PEP intrinsèque ne gêne pas le déclenchement en pression ou en débit si le ventilateur est performant.",
+        "v": false,
+        "e": "Le patient doit d'abord annuler la PEP intrinsèque avant que la pression ou le débit changent dans le circuit. L'effort peut alors être inefficace, quelle que soit la qualité du trigger. Seul un déclenchement par l'activité électrique du diaphragme évite cet obstacle."
+      },
+      {
+        "t": "L'aire de la dépression initiale sur la courbe de pression dépend du délai de déclenchement et de la vitesse de pressurisation.",
+        "v": true,
+        "e": "Plus la machine tarde à détecter l'effort puis à fournir du débit, plus cette aire est grande. Elle représente un travail que le patient fait seul."
+      },
+      {
+        "t": "Déclenchement, régulation, cyclage et niveau de pression expiratoire sont les quatre éléments qui décrivent un cycle.",
+        "v": true,
+        "e": "Ces quatre piliers permettent de décrire tous les modes et de comparer les machines. Une asynchronie correspond en général à un défaut de l'un d'eux."
+      }
+    ],
+    "explication": "Un bon déclenchement est rapide et peu coûteux. Sur banc d'essai, le délai total entre le début de l'effort et le retour de la pression au niveau de départ est inférieur à 100 millisecondes pour la plupart des ventilateurs récents. Au lit du malade, l'obstacle principal est rarement la machine. C'est la PEP intrinsèque du patient obstructif. On la réduit en allongeant l'expiration et en diminuant l'assistance. Une PEP externe modérée ne vide pas le poumon, mais elle compense une partie de l'effort à fournir avant le déclenchement.",
+    "exemple": "BPCO avec une PEP intrinsèque de 8 cmH2O au-dessus d'une PEP réglée à 0, trigger en pression à −2 cmH2O. L'effort nécessaire pour déclencher est de 8 + 2 = 10 cmH2O. En réglant une PEP externe à 6 cmH2O, l'effort nécessaire tombe à environ 4 cmH2O si l'hyperinflation n'augmente pas. Cette condition demande une limitation du débit expiratoire et une PEP externe nettement inférieure à la PEP intrinsèque. Dans une étude chez des patients atteints de BPCO, l'hyperinflation s'aggravait au-delà de 85 % de la PEP intrinsèque.",
+    "source": "Cours Le ventilateur et son circuit, p. 30-31 ; PEP externe et PEP intrinsèque dans la BPCO, DOI 10.1164/ajrccm/147.1.5",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-06",
+    "cours": "ventilateur",
+    "theme": "Volume réellement délivré",
+    "niveau": 3,
+    "question": "SDRA en volume contrôlé, sans compensation de circuit. Volume réglé 350 mL. La compliance du circuit est de 2 mL/cmH2O et la pression dans le circuit augmente de 30 cmH2O au-dessus de la PEP pendant l'insufflation. Le poids prédit est de 58 kg. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le volume expiré mesuré par un capteur situé près de la valve expiratoire révèle cette perte.",
+        "v": false,
+        "e": "Le gaz comprimé dans le circuit revient lui aussi vers la valve expiratoire pendant l'expiration. Le capteur mesure la somme des deux et affiche environ 350 mL. Seul un capteur placé à la pièce en Y mesurerait le volume du patient."
+      },
+      {
+        "t": "Le patient reçoit environ 290 mL.",
+        "v": true,
+        "e": "Volume comprimé = 2 × 30 = 60 mL. Volume reçu = 350 − 60 = 290 mL, soit 5,0 mL/kg au lieu des 6,0 mL/kg prescrits."
+      },
+      {
+        "t": "Un circuit plus compliant réduirait l'erreur.",
+        "v": false,
+        "e": "Plus le circuit est distensible, plus il retient de gaz à chaque insufflation. Des tuyaux longs, souples ou une grande chambre d'humidification augmentent le volume comprimé."
+      },
+      {
+        "t": "À volume réglé égal, l'erreur est plus grande quand la compliance du patient est basse.",
+        "v": true,
+        "e": "Une compliance basse ou des résistances hautes font monter la pression dans le circuit. Le volume comprimé, proportionnel à cette pression, augmente. L'erreur touche donc surtout les patients les plus graves."
+      },
+      {
+        "t": "Avec une compensation automatique, on peut changer de circuit sans refaire le test du ventilateur.",
+        "v": false,
+        "e": "La compensation utilise la compliance du circuit mesurée pendant l'autotest. Si l'on change de circuit ou de système d'humidification, la valeur enregistrée n'est plus la bonne et le volume délivré devient faux."
+      }
+    ],
+    "explication": "Une partie du volume réglé ne quitte jamais le circuit. Elle vaut compliance du circuit × hausse de pression. Les ventilateurs récents ajoutent ce volume automatiquement, mais la correction est imparfaite. Une étude sur banc a trouvé des écarts de −13 % à +32 % pour 300 mL demandés, soit une erreur courante de 1 à 2 mL/kg. L'humidité et la température du gaz modifient aussi le volume réel. Dans le SDRA, l'autotest fait donc partie de la ventilation protectrice.",
+    "exemple": "Exemple du cours : circuit à 2 mL/cmH2O et pression de crête à 50 cmH2O, sans PEP. Volume comprimé = 100 mL. Pour 400 mL délivrés par la machine, le patient en reçoit 300. Le volume expiré affiché reste 300 + 100 = 400 mL.",
+    "source": "Cours Le ventilateur et son circuit, p. 32-33",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-07",
+    "cours": "ventilateur",
+    "theme": "Pressurisation en aide inspiratoire",
+    "niveau": 2,
+    "question": "À propos de la phase de pressurisation en mode de pression, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "L'aire sous la courbe de pression pendant les 300 premières millisecondes évalue la capacité de pressurisation.",
+        "v": true,
+        "e": "Elle combine le délai de réponse et la vitesse de montée en pression. Plus elle est grande, plus la machine prend tôt en charge le travail du patient."
+      },
+      {
+        "t": "Une aire nulle ou négative lors d'un effort intense indique que l'assistance arrive trop tard.",
+        "v": true,
+        "e": "La dépression créée par l'effort annule ou dépasse la pression positive fournie pendant ces 300 millisecondes. Le patient a assuré seul le début de l'inspiration, comme avec certaines machines anciennes."
+      },
+      {
+        "t": "En aide inspiratoire, le débit délivré est constant et fixé par le soignant.",
+        "v": false,
+        "e": "C'est la pression qui est fixée. Le débit est décélérant et varie à chaque cycle selon l'effort, la compliance et les résistances. Le débit constant se règle en volume contrôlé."
+      },
+      {
+        "t": "Les performances doivent être évaluées avec plusieurs niveaux d'effort.",
+        "v": true,
+        "e": "Un appareil peut être correct pour un effort faible et insuffisant quand la demande augmente. Les bancs d'essai testent donc des efforts faibles, modérés et intenses."
+      },
+      {
+        "t": "Chez un patient dyspnéique, une pente de pressurisation lente est à préférer.",
+        "v": false,
+        "e": "Une montée lente prolonge la phase où le patient tire seul et augmente son travail. On choisit une pente rapide, en vérifiant l'absence de pic de pression en début d'insufflation et de fuite au masque. Le réglage le plus rapide n'est pas toujours le mieux toléré : on ajuste au confort du patient."
+      }
+    ],
+    "explication": "En mode de pression, la qualité de l'assistance se joue dans les premières fractions de seconde. Le ventilateur doit fournir un débit très élevé, très tôt, pour atteindre la pression réglée malgré l'effort. Le soignant agit sur trois réglages : le niveau d'aide, la pente et le trigger. L'aspect de la courbe guide le réglage : une montée lente ou creusée par l'effort au début de l'insufflation indique une assistance insuffisante ou trop tardive.",
+    "exemple": "Patient en aide inspiratoire de 12 cmH2O, fréquence 34, tirage. La courbe de pression monte lentement et n'atteint le palier qu'en fin d'inspiration. La pente est réglée à 0,4 seconde. En la passant à 0,1 seconde, le palier est atteint en début d'inspiration et l'effort diminue, sans modifier le niveau d'aide.",
+    "source": "Cours Le ventilateur et son circuit, p. 30, 34, 37-38 ; pente et confort en aide inspiratoire, DOI 10.1183/09031936.01.00083901",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-08",
+    "cours": "ventilateur",
+    "theme": "Cyclage en aide inspiratoire",
+    "niveau": 2,
+    "question": "À propos du passage de l'inspiration à l'expiration en aide inspiratoire, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Dans un poumon peu compliant, un seuil de cyclage à 45 % évite l'arrêt prématuré de l'insufflation.",
+        "v": false,
+        "e": "Quand la compliance est basse, le débit décroît très vite. Un seuil élevé est atteint tôt et coupe l'insufflation alors que le patient inspire encore, ce qui favorise les doubles déclenchements. Un seuil bas convient mieux."
+      },
+      {
+        "t": "L'insufflation s'arrête quand le débit atteint un pourcentage réglé du débit de pointe.",
+        "v": true,
+        "e": "C'est le seuil de cyclage, appelé aussi trigger expiratoire ou sensibilité expiratoire. Il est souvent réglé à 25 % par défaut et se modifie selon la mécanique du patient."
+      },
+      {
+        "t": "Chez un patient atteint de BPCO, un seuil à 5 % expose à une insufflation trop longue et à des efforts inefficaces.",
+        "v": true,
+        "e": "Les résistances élevées ralentissent la décroissance du débit. Le seuil est atteint tard, après la fin de l'effort. Le temps expiratoire diminue, l'hyperinflation augmente et les efforts suivants ne déclenchent plus."
+      },
+      {
+        "t": "En ventilation non invasive, une fuite autour du masque peut empêcher le débit de descendre jusqu'au seuil.",
+        "v": true,
+        "e": "Le ventilateur ajoute du débit pour maintenir la pression malgré la fuite. Le débit reste au-dessus du seuil et l'insufflation se prolonge. Il faut réduire la fuite, utiliser un algorithme dédié ou limiter le temps inspiratoire maximal."
+      },
+      {
+        "t": "Augmenter le seuil chez un patient atteint de BPCO raccourcit l'insufflation et laisse plus de temps pour expirer.",
+        "v": true,
+        "e": "Passer par exemple de 25 à 40 ou 45 % arrête l'insufflation plus tôt, plus près de la fin de l'effort. Le volume courant et la PEP intrinsèque diminuent souvent."
+      }
+    ],
+    "explication": "Le seuil de cyclage se règle selon la constante de temps du patient. Patient obstructif : débit qui décroît lentement, seuil haut. Patient restrictif : débit qui décroît vite, seuil bas. Le but est de faire coïncider la fin de l'insufflation avec la fin de l'effort. Un cyclage tardif crée de l'hyperinflation, un cyclage précoce crée des doubles déclenchements.",
+    "exemple": "Débit de pointe de 60 L/min. Avec un seuil à 5 %, l'insufflation s'arrête à 3 L/min. À 25 %, elle s'arrête à 15 L/min. À 45 %, elle s'arrête à 27 L/min. Sur le tracé du cours, le passage de 5 à 45 % réduit nettement la durée de l'insufflation.",
+    "source": "Cours Le ventilateur et son circuit, p. 16, 35",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-09",
+    "cours": "ventilateur",
+    "theme": "Expiration et piégeage",
+    "niveau": 2,
+    "question": "À propos de l'expiration d'un patient passif et du volume piégé, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Il faut environ trois constantes de temps pour vider 95 % du volume courant.",
+        "v": true,
+        "e": "La vidange est exponentielle. La constante de temps est le produit de la résistance par la compliance. Il reste 37 % du volume après une constante de temps, et 5 % après trois."
+      },
+      {
+        "t": "La valeur de PEP affichée en continu suffit à dépister une PEP intrinsèque.",
+        "v": false,
+        "e": "Cette valeur est mesurée dans le circuit, valve expiratoire ouverte. Elle correspond à la PEP réglée. La PEP totale se mesure pendant une occlusion de fin d'expiration."
+      },
+      {
+        "t": "À volume courant constant, augmenter la fréquence d'un patient obstructif augmente le volume piégé.",
+        "v": true,
+        "e": "Le temps expiratoire se raccourcit plus que le temps inspiratoire. Le volume non expiré s'accumule sur quelques cycles, jusqu'à un nouvel équilibre à un volume pulmonaire plus élevé."
+      },
+      {
+        "t": "Le volume piégé dépend seulement du patient et non du ventilateur.",
+        "v": false,
+        "e": "La valve et le filtre expiratoires ajoutent une résistance. Sur banc d'essai, la part du volume encore présente après 0,7 seconde d'expiration varie nettement d'une machine à l'autre. Un filtre saturé d'eau produit le même effet."
+      },
+      {
+        "t": "Sans PEP externe, le volume pulmonaire de fin d'inspiration, compté au-dessus du volume de relaxation, est la somme du volume piégé et du volume courant.",
+        "v": true,
+        "e": "C'est la raison pour laquelle le piégeage expose au barotrauma et au collapsus circulatoire. Le même volume courant est insufflé à partir d'un niveau de départ plus élevé."
+      }
+    ],
+    "explication": "L'expiration est la phase oubliée du cycle, parce qu'elle est passive et peu réglable. Trois éléments la déterminent : la constante de temps du patient, la résistance de la partie expiratoire du circuit et le temps disponible. Le signe à chercher est un débit expiratoire qui n'est pas revenu à zéro au début de l'insufflation suivante. La réponse la plus efficace est de réduire la ventilation minute, d'abord par la fréquence.",
+    "exemple": "Résistance expiratoire 20 cmH2O/L/s, compliance 60 mL/cmH2O : constante de temps = 20 × 0,06 = 1,2 seconde. Temps inspiratoire 0,8 seconde. À 15 par minute, l'expiration dure 3,2 secondes et il reste 7 % du volume. À 25 par minute, elle dure 1,6 seconde et il en reste 26 %.",
+    "source": "Cours Le ventilateur et son circuit, p. 36",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-10",
+    "cours": "ventilateur",
+    "theme": "Mesure du volume pulmonaire",
+    "niveau": 3,
+    "question": "Certains ventilateurs mesurent le volume pulmonaire de fin d'expiration par lavage de l'azote. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La mesure se fait sans déconnecter le patient, en modifiant la FiO2 d'environ 10 points.",
+        "v": true,
+        "e": "Le changement de FiO2 modifie la concentration alvéolaire d'azote sur une vingtaine de cycles. On fait une première mesure pendant le lavage de l'azote, puis une seconde quand l'azote revient, au retour à la FiO2 initiale."
+      },
+      {
+        "t": "Le gaz traceur est de l'hélium ajouté au mélange inspiré.",
+        "v": false,
+        "e": "Le traceur est l'azote déjà présent dans le mélange air et oxygène. Il n'est pratiquement pas absorbé par le sang. Le ventilateur le déduit des concentrations d'oxygène et de CO2."
+      },
+      {
+        "t": "Si 120 mL d'azote sont éliminés quand la fraction alvéolaire d'azote passe de 0,50 à 0,40, le volume pulmonaire est d'environ 1 200 mL.",
+        "v": true,
+        "e": "Volume = variation du volume de traceur / variation de sa concentration = 120 / 0,10 = 1 200 mL."
+      },
+      {
+        "t": "Chez un patient ventilé avec une FiO2 de 100 %, on commence par augmenter la FiO2.",
+        "v": false,
+        "e": "La FiO2 ne peut pas dépasser 100 %. On la baisse de 10 points, ce qui fait entrer de l'azote dans le poumon. Le calcul est le même, avec un signe opposé."
+      },
+      {
+        "t": "Une augmentation de ce volume après une hausse de PEP prouve un recrutement.",
+        "v": false,
+        "e": "Une PEP plus haute gonfle aussi davantage les alvéoles déjà ouvertes. Il faut retirer cette part, estimée par compliance × hausse de PEP. Seul l'excédent est attribuable au recrutement."
+      }
+    ],
+    "explication": "Le principe est une dilution : on connaît le volume de traceur déplacé et sa variation de concentration, on en déduit le volume où il se distribue. Sous PEP, la valeur mesurée est le volume pulmonaire de fin d'expiration, et non la capacité résiduelle fonctionnelle au sens strict. Cette mesure permet d'estimer le recrutement et de calculer le strain, c'est-à-dire la déformation du poumon (volume courant rapporté à son volume de départ). Elle demande un patient stable et un circuit sans fuite.",
+    "exemple": "SDRA, compliance 35 mL/cmH2O. La PEP passe de 5 à 15 cmH2O et le volume de fin d'expiration de 900 à 1 500 mL, soit +600 mL. Le gonflement attendu sans recrutement est de 35 × 10 = 350 mL. Le volume recruté est donc proche de 250 mL.",
+    "source": "Cours Le ventilateur et son circuit, p. 76-77",
+    "horsCours": false
+  },
+  {
+    "id": "ventilateur-11",
+    "cours": "ventilateur",
+    "theme": "Modes proportionnels",
+    "niveau": 2,
+    "question": "À propos des modes proportionnels comparés à l'aide inspiratoire, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "En aide inspiratoire, la pression délivrée augmente quand le patient fait un effort plus grand.",
+        "v": false,
+        "e": "La pression d'aide est constante. Un effort plus grand augmente le débit et le volume courant, mais pas l'assistance. La part prise en charge par la machine diminue donc quand l'effort augmente."
+      },
+      {
+        "t": "En ventilation assistée proportionnelle, la pression délivrée augmente avec l'effort instantané du patient.",
+        "v": true,
+        "e": "Le ventilateur amplifie l'effort. Le patient garde le contrôle du volume courant, de la durée de l'inspiration et de la fréquence."
+      },
+      {
+        "t": "Le mode NAVA (assistance ventilatoire à commande neurale) estime l'effort à partir du débit et du volume mesurés dans le circuit.",
+        "v": false,
+        "e": "NAVA utilise l'activité électrique du diaphragme, captée par des électrodes placées sur une sonde gastrique. Le calcul à partir du débit et du volume est celui de la ventilation assistée proportionnelle."
+      },
+      {
+        "t": "Ces modes conviennent à un patient profondément sédaté ou curarisé.",
+        "v": false,
+        "e": "Sans effort, il n'y a rien à amplifier : l'assistance est nulle. Ces modes demandent une commande respiratoire présente et une ventilation de secours en cas d'apnée."
+      },
+      {
+        "t": "La ventilation assistée proportionnelle a besoin d'une estimation de la compliance et des résistances du patient.",
+        "v": true,
+        "e": "Le ventilateur applique l'équation du mouvement pour déduire l'effort à partir du débit et du volume. Une mauvaise estimation, par exemple en cas de fuite ou de PEP intrinsèque élevée, fausse l'assistance."
+      }
+    ],
+    "explication": "Trois comportements s'opposent quand l'effort augmente. En aide inspiratoire, l'assistance est constante. En mode proportionnel, elle augmente. En mode à volume imposé, elle diminue, car plus le patient inspire, moins la machine a besoin de pression pour délivrer le volume. Les modes proportionnels améliorent la synchronisation, mais ils supposent un patient capable de réguler sa propre ventilation.",
+    "exemple": "Ventilation assistée proportionnelle avec 60 % de prise en charge. Si l'inspiration demande 15 cmH2O au total, le ventilateur en fournit 9 et le patient 6. Si la demande double à 30 cmH2O, le ventilateur en fournit 18 et le patient 12 : la répartition est conservée.",
+    "source": "Cours Le ventilateur et son circuit, p. 54-56, 59-61",
+    "horsCours": false
+  }
+]

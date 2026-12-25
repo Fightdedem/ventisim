@@ -1,0 +1,98 @@
+{
+  "id": "sdra-initial",
+  "ordre": 1,
+  "titre": "Pneumonie grave : les premiers réglages",
+  "theme": "SDRA",
+  "niveau": 1,
+  "horsCours": false,
+  "duree": 15,
+  "resume": "Une femme de 58 ans vient d'être intubée pour une pneumonie bilatérale. Les réglages de départ posent problème.",
+  "histoire": "**Une femme de 58 ans** (163 cm, 88 kg) est intubée depuis deux heures pour une détresse respiratoire. Tu prends la garde.\n\n### Antécédents\nHypertension artérielle traitée. Obésité modérée. Pas de tabac, pas de maladie respiratoire.\n\n### Histoire\nFièvre, toux et crachats purulents depuis quatre jours. Aux urgences : 36 cycles/min, SpO2 82 % sous masque à haute concentration. L'antigène urinaire du pneumocoque est positif. Antibiotiques débutés, puis intubation.\n\n### Examen\n38,4 °C. Pression artérielle moyenne autour de 80 mmHg sous noradrénaline 0,1 µg/kg/min. Crépitants dans les deux champs pulmonaires. Pas d'œdème des jambes, pas de turgescence jugulaire. Patiente sédatée et curarisée (score de sédation RASS à -5).\n\n### Imagerie\n- Radiographie : opacités alvéolaires bilatérales, prédominant aux bases, sans épanchement notable. Sonde bien placée.\n- Échocardiographie : fraction d'éjection du ventricule gauche à 60 %, pressions de remplissage non élevées.\n\n### Ventilateur (réglé à l'arrivée)\n| Réglage | Valeur |\n|---|---|\n| Mode | volume assisté contrôlé (VAC), débit 60 L/min |\n| Volume courant | 530 mL, calculé sur 6 mL/kg de poids mesuré |\n| Fréquence | 18/min |\n| PEP | 5 cmH2O |\n| FiO2 | 90 % |\n\nPressions mesurées : pic 39, plateau 24, PEP totale 5 cmH2O.\n\n### Gaz du sang artériel\npH 7,43 ; PaCO2 35 mmHg ; PaO2 108 mmHg ; SaO2 98 % ; PaO2/FiO2 environ 120 mmHg.",
+  "profil": "sdra-modere",
+  "patient": { "nom": "Femme de 58 ans", "sexe": "F", "age": 58, "taille": 163, "poids": 88, "norad": 0.1, "vasoplegie": 0.3, "temp": 38.4, "atcd": { "hta": true } },
+  "reglages": { "mode": "VAC", "vt": 530, "fr": 18, "pep": 5, "fio2": 90, "debit": 60 },
+  "etapes": [
+    {
+      "type": "qcm",
+      "question": "Tu veux d'abord poser un diagnostic. Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "Les critères de Berlin d'un syndrome de détresse respiratoire aiguë (SDRA) sont réunis.", "v": true, "e": "Tout y est : un facteur de risque (pneumonie), un début de moins d'une semaine, des opacités bilatérales non expliquées par un épanchement, une PEP d'au moins 5 cmH2O et un PaO2/FiO2 inférieur à 300 mmHg. L'échocardiographie n'oriente pas vers une cause cardiaque." },
+        { "t": "Le SDRA est modéré à ce moment-là.", "v": true, "e": "PaO2/FiO2 = 108 / 0,90 = 120 mmHg. La forme modérée va de 100 à 200 mmHg. On serait en forme sévère à 100 mmHg ou moins." },
+        { "t": "Il faut mesurer la pression artérielle pulmonaire d'occlusion pour affirmer le diagnostic.", "v": false, "e": "Ce critère appartenait à la définition de 1994. Berlin l'a supprimé, car un SDRA et une pression d'occlusion élevée peuvent coexister, et la mesure est peu reproductible." },
+        { "t": "Son hypertension artérielle suffit à écarter le SDRA au profit d'un œdème cardiogénique.", "v": false, "e": "Un antécédent cardiovasculaire n'exclut rien. Le SDRA est écarté seulement si l'insuffisance cardiaque ou la surcharge explique à elle seule le tableau. Ici, la fonction gauche est normale et la pneumonie est documentée." },
+        { "t": "Le classement de gravité est définitif, puisqu'il est fait juste après l'intubation.", "v": false, "e": "C'est l'inverse. La gravité change dans les premières heures, et le classement refait à 24 heures sépare mieux la mortalité que le classement initial. Il faut réévaluer au moins une fois par jour." }
+      ],
+      "explication": "Reconnaître le SDRA est la première étape du traitement. Il n'existe pas de test : il faut chercher les critères un par un, puis les rassembler. Dans l'étude LUNG SAFE, seul un tiers environ des SDRA étaient reconnus dès que les critères étaient réunis, et 60 % au cours du séjour.\n\nIci, le SDRA est **modéré**, avec un PaO2/FiO2 à 120 mmHg sous une PEP de 5 cmH2O seulement. Le chiffre dépend des réglages : il faudra le recalculer après optimisation."
+    },
+    {
+      "type": "qcm",
+      "question": "Tu regardes maintenant le ventilateur. Que penses-tu des réglages de départ ? Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "Le volume courant réel est proche de 9,6 mL/kg de poids prédit.", "v": true, "e": "Poids prédit = 45,5 + 0,91 × (163 - 152,4) = 55,1 kg. Donc 530 / 55,1 = 9,6 mL/kg. Le calcul sur les 88 kg mesurés a donné un volume supérieur de 60 % à la cible." },
+        { "t": "Le plateau à 24 cmH2O suffit à garantir une ventilation protectrice.", "v": false, "e": "Rester sous 30 cmH2O est nécessaire, mais pas suffisant. Des zones peuvent être surdistendues alors que le plateau est acceptable. Il faut aussi regarder le volume par kilo de poids prédit et la pression motrice." },
+        { "t": "La pression motrice est trop élevée.", "v": true, "e": "ΔP = plateau - PEP totale = 24 - 5 = 19 cmH2O. Le seuil à ne pas atteindre est 15. Cette valeur dit que le volume est trop grand pour la petite partie du poumon encore aérée." },
+        { "t": "Il existe une marge pour baisser la FiO2.", "v": true, "e": "La PaO2 est à 108 mmHg et la SpO2 à 98 %. Une SpO2 entre 90 et 95 % environ suffit. La marge sera encore plus grande si la PEP rouvre du poumon." },
+        { "t": "Le pic à 39 cmH2O est la valeur à corriger en priorité pour éviter la surdistension.", "v": false, "e": "Le pic contient la pression perdue dans la sonde et les bronches : ici 39 - 24 = 15 cmH2O pour un débit de 1 L/s. Les alvéoles ne voient pas cette part. C'est le plateau, donc la pression motrice, qui renseigne sur elles." }
+      ],
+      "explication": "Trois erreurs s'ajoutent. **Le volume** est calculé sur le poids mesuré, alors que la taille du poumon dépend du sexe et de la taille, pas de la masse grasse. **La PEP** est au minimum dans un SDRA modéré. **La FiO2** compense une oxygénation qu'on n'a pas encore cherché à améliorer.\n\nLe piège est que rien n'alarme : le plateau est à 24 cmH2O et les gaz sont presque normaux. C'est la pression motrice à 19 cmH2O qui révèle l'agression."
+    },
+    {
+      "type": "reglage",
+      "titre": "Reprends les réglages",
+      "consigne": "La patiente est toujours sédatée et curarisée. **Adapte la ventilation à sa situation.** Vérifie ton résultat avec une pause inspiratoire, une pause expiratoire et des gaz du sang après 30 minutes, puis valide.\n\nDans cette étape, seuls les réglages du ventilateur sont modifiables.",
+      "traitements": [],
+      "objectifs": [
+        { "m": "vtkg", "min": 5, "max": 7, "label": "Volume courant proche de 6 mL/kg de poids prédit (entre 5 et 7)", "poids": 3, "pourquoi": "Passer de 12 à 6 mL/kg de poids prédit améliore la survie dans le SDRA. Le poids prédit reflète la taille normale des poumons, le poids mesuré non." },
+        { "m": "dp", "max": 14.9, "label": "Pression motrice inférieure à 15 cmH2O", "poids": 3, "pourquoi": "La pression motrice rapporte le volume insufflé au poumon encore aéré. Au-delà de 15 cmH2O, la mortalité est plus élevée dans les grandes cohortes. C'est une association : ce seuil n'a pas été validé par un essai, et il complète la limite de plateau sans la remplacer." },
+        { "m": "pplat", "max": 30, "label": "Plateau de 30 cmH2O au plus", "poids": 2, "pourquoi": "Limiter le plateau à 30 cmH2O, avec un volume courant de 6 mL/kg, est une recommandation forte : elle repose sur des essais et réduit la mortalité. Il faut la vérifier chaque fois que tu montes la PEP." },
+        { "m": "pep", "min": 8, "max": 18, "label": "PEP relevée, entre 8 et 18 cmH2O", "poids": 2, "pourquoi": "Avec un petit volume courant et une PEP à 5, les bases se referment à chaque expiration. Une PEP plus haute garde ce poumon ouvert. À partir de 20, le plateau dépasse 30 cmH2O chez cette patiente et la gêne circulatoire augmente." },
+        { "m": "fio2", "max": 70, "label": "FiO2 ramenée à 70 % ou moins", "poids": 1, "pourquoi": "Une FiO2 haute sans nécessité expose à l'hyperoxie. Elle masque aussi une aggravation." },
+        { "m": "spo2", "min": 90, "max": 97.4, "label": "SpO2 entre 90 et 97 %", "poids": 2, "pourquoi": "Sous 90 %, on est sur la pente raide de la courbe de dissociation. Au-dessus de 97 %, la PaO2 peut être très haute sans que la SpO2 le montre." },
+        { "m": "paco2", "max": 60, "label": "PaCO2 de 60 mmHg au plus", "poids": 2, "pourquoi": "Une hypercapnie modérée est acceptée. On vise autour de 50 mmHg ; jusqu'à 60, c'est tolérable sur ces premiers réglages, le temps d'ajuster. Mais réduire le volume sans augmenter la fréquence divise par deux la ventilation alvéolaire : la PaCO2 dépasse 70 mmHg et le pH descend à 7,20." },
+        { "m": "fr", "max": 35, "label": "Fréquence de 35/min au plus", "poids": 1, "pourquoi": "C'est le maximum prévu par le protocole de référence à 6 mL/kg. Chaque cycle apporte de l'énergie au poumon, et un temps expiratoire trop court crée une PEP intrinsèque. Ici, 26 à 30/min suffisent." }
+      ],
+      "solution": { "reglages": { "vt": 330, "fr": 26, "pep": 10, "fio2": 60 } },
+      "explication": "**1. Le volume.** Poids prédit : 45,5 + 0,91 × (163 - 152,4) = 55,1 kg. À 6 mL/kg : **330 mL**.\n\n**2. La fréquence.** L'espace mort des voies aériennes et du circuit reste le même à chaque cycle, environ 140 mL ici. Au départ, le volume utile était de (530 - 140) × 18 = 7 L/min. Avec 330 mL à 18/min, il ne reste que (330 - 140) × 18 = 3,4 L/min : la PaCO2 monterait autour de 70 mmHg. À 26/min, on revient à près de 5 L/min et la PaCO2 se stabilise vers 50 mmHg. C'est acceptable.\n\n**3. La PEP.** 10 cmH2O pour une FiO2 de 60 % correspond aux tables PEP/FiO2 usuelles. Le poumon s'ouvre un peu, la compliance monte et la pression motrice tombe vers 11 à 12 cmH2O.\n\n**4. La FiO2.** On la baisse en dernier, une fois la PEP réglée, en suivant la SpO2.\n\n**Alternatives acceptables.** Volume de 300 à 380 mL avec une fréquence de 26 à 30/min, PEP de 8 à 14 cmH2O, FiO2 de 50 à 60 % (70 % si la PEP reste entre 8 et 10). Plus le volume est petit, plus la fréquence doit être haute : avec 280 mL, il faut au moins 30/min. Une PEP de 16 à 18 cmH2O est défendable si le plateau reste sous 30 (28 avec 330 mL) et si la pression artérielle tient.\n\n**Pourquoi pas garder 530 mL et monter seulement la PEP ?** La pression motrice resterait vers 16 à 17 cmH2O et le plateau approcherait 30. La PEP ne compense pas un volume trop grand.\n\n**Pourquoi pas garder la PEP à 5 ?** Les chiffres paraîtraient corrects, mais le petit volume favorise le dérecrutement. Il faut lui associer une PEP suffisante."
+    },
+    {
+      "type": "qcm",
+      "question": "Une heure plus tard, tu contrôles la mécanique : pic 37, plateau 22, PEP réglée 10, PEP totale 10,5 cmH2O, volume courant 330 mL. Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "La pression motrice est proche de 11,5 cmH2O.", "v": true, "e": "ΔP = plateau - PEP **totale** = 22 - 10,5 = 11,5 cmH2O. Avec la PEP réglée, on trouverait 12. L'écart est faible ici, mais il devient grand quand il existe une PEP intrinsèque." },
+        { "t": "Le plateau se lit au sommet de la courbe de pression, en fin d'insufflation.", "v": false, "e": "Le sommet est la pression de pic. Le plateau se lit pendant une pause inspiratoire, quand le débit est revenu à zéro. Il n'y a alors plus de pression perdue dans les résistances." },
+        { "t": "La compliance, vers 29 mL/cmH2O, traduit surtout la petite taille du poumon aéré.", "v": true, "e": "Crs = 330 / 11,5 = 29 mL/cmH2O. Dans le SDRA, la compliance suit la quantité de poumon encore aérée. Le poumon est surtout petit, plus que raide de façon uniforme." },
+        { "t": "Il faut encore réduire le volume pour obtenir la pression motrice la plus basse possible.", "v": false, "e": "L'objectif est de rester sous 15, pas de viser le minimum. Sous 10 à 12 cmH2O, aucun gain n'est démontré. Il faudrait en plus augmenter la fréquence, qui a son propre coût." },
+        { "t": "Si la patiente faisait des efforts inspiratoires, ces mesures seraient beaucoup moins fiables.", "v": true, "e": "Ces calculs supposent une ventilation passive. Un effort ajoute une pression musculaire que le manomètre ne voit pas. Le poumon peut alors être plus distendu que ne le dit le plateau." }
+      ],
+      "explication": "Deux pauses suffisent pour contrôler une ventilation protectrice chez un patient passif.\n\n- **Pause inspiratoire** : débit nul, on lit le plateau. Objectif : 30 cmH2O au plus.\n- **Pause expiratoire** : débit nul, on lit la PEP totale.\n- **Différence** : la pression motrice. Objectif : moins de 15 cmH2O.\n\nElles sont à refaire après chaque changement de volume, de PEP ou de position."
+    },
+    {
+      "type": "info",
+      "texte": "### Douze heures plus tard\n\nLa fièvre est montée à 39,2 °C. Les réglages de l'équipe n'ont pas changé : volume courant 330 mL, 26/min, PEP 10 cmH2O, FiO2 60 %. Le circuit comporte toujours un filtre échangeur de chaleur et d'humidité.\n\nPlateau 22 cmH2O, pression motrice 11,5 cmH2O. Pas de PEP intrinsèque notable.\n\n**Gaz du sang** : pH 7,26 ; PaCO2 58 mmHg ; PaO2 93 mmHg ; SaO2 94 %.\n\nLa mécanique est stable, l'oxygénation aussi. Le problème est l'élimination du CO2 : la fièvre augmente sa production, et l'espace mort alvéolaire a augmenté."
+    },
+    {
+      "type": "reglage",
+      "titre": "La PaCO2 monte",
+      "consigne": "**Corrige l'acidose hypercapnique sans perdre la protection pulmonaire.** Tu peux modifier le ventilateur, l'humidification et la température (onglet Traitements). Vérifie les gaz après 30 minutes, puis valide.",
+      "depart": {
+        "patient": { "temp": 39.2, "vdAlv": 0.38 },
+        "reglages": { "vt": 330, "fr": 26, "pep": 10, "fio2": 60 }
+      },
+      "traitements": ["humid", "temp"],
+      "objectifs": [
+        { "m": "paco2", "max": 52, "label": "PaCO2 ramenée autour de 50 mmHg ou moins", "poids": 3, "pourquoi": "Le texte des recommandations françaises juge une PaCO2 sous 50 mmHg en général acceptable. C'est un repère d'experts, pas une cible démontrée par un essai. Le pH revient alors à 7,30 ou plus. À partir de 48 mmHg, le cœur pulmonaire aigu est plus fréquent. Revenir à 40 mmHg n'est pas nécessaire." },
+        { "m": "vtkg", "min": 5, "max": 7, "label": "Volume courant maintenu entre 5 et 7 mL/kg de poids prédit", "poids": 3, "pourquoi": "Augmenter le volume est la solution la plus tentante et la plus rapide. Elle corrige les gaz au prix de la protection pulmonaire." },
+        { "m": "dp", "max": 14.9, "label": "Pression motrice inférieure à 15 cmH2O", "poids": 2, "pourquoi": "Tout changement de volume ou de PEP doit être vérifié sur ce critère." },
+        { "m": "fr", "max": 30, "label": "Fréquence de 30/min au plus", "poids": 2, "pourquoi": "Chaque cycle apporte de l'énergie au poumon. Le texte des recommandations françaises propose 25 à 30/min. Au-delà, le gain sur le CO2 diminue et la PEP intrinsèque apparaît." }
+      ],
+      "solution": { "patient": { "humid": "HC" } },
+      "explication": "**Le raisonnement.** La PaCO2 dépend de la production de CO2 et de la ventilation **alvéolaire** : (VT - espace mort) × fréquence. On cherche le levier le moins coûteux.\n\n**1. Réduire l'espace mort.** Le filtre échangeur est placé entre le raccord en Y et la sonde. Avec ses raccords, il représente 80 mL dans ce modèle, ventilés pour rien à chaque cycle. Rapporté à 330 mL, c'est presque un quart du volume. L'humidificateur chauffant se place sur la branche inspiratoire : il ne reste que les raccords, environ 25 mL. Il remplace le filtre, il ne s'y ajoute pas. La PaCO2 passe de 58 à environ 45 mmHg sans toucher ni au volume ni à la fréquence.\n\n**2. Réduire la production.** Traiter la fièvre réduit la production de CO2 et la consommation d'oxygène. Dans ce modèle, revenir à 37,5 °C suffit pour passer juste sous 50 mmHg. C'est un bon complément, mais l'effet est moins immédiat au lit du malade.\n\n**3. Augmenter la fréquence.** Passer à 30/min ramène aussi la PaCO2 à 50 mmHg. C'est acceptable, mais la puissance mécanique augmente. Mieux vaut le faire après avoir changé l'humidification.\n\n**Ce qu'il ne faut pas faire.** Monter le volume à 450 mL normalise la PaCO2, mais à 8,2 mL/kg de poids prédit. La pression motrice remonte alors à près de 15 cmH2O. Même une hausse plus modeste passe après les leviers précédents : les experts français la réservent à une hypercapnie marquée qui persiste malgré la réduction de l'espace mort et la hausse de la fréquence."
+    },
+    {
+      "type": "info",
+      "texte": "### Vingt-quatre heures après l'intubation\n\nLa PaCO2 est à 45 mmHg avec un pH à 7,35. La ventilation reste protectrice. Mais le PaO2/FiO2 est à 144 mmHg malgré une PEP à 10 cmH2O.\n\nC'est le moment de refaire le classement. Le SDRA est toujours modéré, et il reste **sous 150 mmHg malgré une ventilation optimisée**. À ce niveau, le décubitus ventral est recommandé, par séances d'au moins 16 heures. Les curares gardent leur place, pour 48 heures au plus en général. C'est l'objet d'un autre cas, consacré au SDRA sévère."
+    }
+  ],
+  "synthese": "- **Reconnaître** : facteur de risque, moins d'une semaine, opacités bilatérales, PEP d'au moins 5 cmH2O, PaO2/FiO2 de 300 mmHg ou moins, pas d'explication purement cardiaque.\n- **Calculer le poids prédit** à partir du sexe et de la taille mesurée : 45,5 (femme) ou 50 (homme) + 0,91 × (taille en cm - 152,4). Viser 6 mL/kg.\n- **Compenser** la baisse du volume par la fréquence, en acceptant une hypercapnie modérée.\n- **Un plateau sous 30 cmH2O ne suffit pas.** Mesurer la pression motrice (plateau - PEP totale) et la garder sous 15 cmH2O.\n- **Régler la PEP avant de baisser la FiO2**, puis viser une SpO2 entre 90 et 95 % environ.\n- **Devant une hypercapnie**, passer d'abord à l'humidificateur chauffant, ajuster ensuite la fréquence (30/min au plus si possible). Augmenter le volume courant vient en dernier.\n- **Réévaluer** gravité et réglages au moins toutes les 24 heures.",
+  "source": "Cours Définition du SDRA, p. 10-16, 38-42 ; Cours VT et FR dans le SDRA, p. 4-8, 14-17, 28-31, 37 ; Cours Déterminants du VILI, p. 11-12, 22-23, 35-36, 42-45 ; Cours Échanges gazeux, p. 27-29. Compléments vérifiés sur PubMed : recommandations françaises, Papazian et al., Ann Intensive Care 2019;9:69 (doi 10.1186/s13613-019-0540-9) ; LUNG SAFE, Bellani et al., JAMA 2016;315:788-800 (doi 10.1001/jama.2016.0291) ; pression motrice, Amato et al., N Engl J Med 2015;372:747-755 (doi 10.1056/NEJMsa1410639) ; cœur pulmonaire aigu, Mekontso Dessap et al., Intensive Care Med 2016;42:862-870 (doi 10.1007/s00134-015-4141-2) ; filtre et humidificateur chauffant, Morán et al., Intensive Care Med 2006;32:524-531 (doi 10.1007/s00134-006-0073-1)"
+}

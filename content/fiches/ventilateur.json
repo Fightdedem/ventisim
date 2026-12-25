@@ -1,0 +1,151 @@
+{
+  "id": "ventilateur",
+  "titre": "Le ventilateur et son circuit",
+  "resume": "Comprendre comment la machine fabrique un cycle : source de pression, valves, déclenchement, régulation, cyclage, expiration. Ces principes suffisent à lire les courbes et à résoudre la plupart des pannes et des asynchronies.",
+  "horsCours": false,
+  "source": "Cours Le ventilateur et son circuit (79 diapositives) ; compléments : effets circulatoires du poumon d'acier, DOI 10.1164/ajrccm/146.3.677 ; pression pendant la pause, DOI 10.1007/s00134-002-1568-z",
+  "essentiel": [
+    "Un ventilateur en pression positive crée un gradient entre le circuit et les alvéoles. L'expiration est passive.",
+    "La pression de travail est la réserve interne de pression. Elle vient des gaz muraux détendus, d'une turbine ou d'un piston.",
+    "Une turbine se passe d'air mural, mais elle a besoin d'électricité et d'une source d'oxygène dès que la FiO2 dépasse 21 %.",
+    "Inspiration : valve inspiratoire ouverte, valve expiratoire fermée. Expiration : l'inverse. Occlusion : les deux valves fermées.",
+    "Les deux occlusions donnent le plateau et la PEP totale, donc la compliance, les résistances et la PEP intrinsèque.",
+    "Un cycle se décrit par quatre piliers : déclenchement, régulation, cyclage, niveau d'expiration.",
+    "Une partie du volume réglé reste comprimée dans le circuit. L'autotest est nécessaire pour que la compensation soit juste.",
+    "En aide inspiratoire, la pression d'assistance est constante. Dans les modes proportionnels, elle augmente avec l'effort."
+  ],
+  "sections": [
+    {
+      "titre": "De la pression négative à la pression positive",
+      "texte": "Dans un poumon d'acier, une dépression autour du thorax tire la paroi vers l'extérieur. En pression positive, le ventilateur pousse le gaz dans les voies aériennes. Le poumon se gonfle dans les deux cas parce que la **pression transpulmonaire** augmente.\n\nLa différence est intrathoracique. En pression positive, la pression pleurale monte chez le patient passif, ce qui freine le retour veineux. Une dépression appliquée au thorax seul (cuirasse) ménage la circulation. Le poumon d'acier abaisse la pression autour de tout le corps, sauf la tête : chez l'animal, son effet sur le débit cardiaque est proche de celui de la pression positive.\n\nL'épidémie de poliomyélite de Copenhague (1952) a imposé la pression positive, d'abord manuelle. Les générations suivantes de ventilateurs ont apporté le trigger et la PEP, puis les microprocesseurs et l'aide inspiratoire, puis les écrans et les valves électromagnétiques rapides."
+    },
+    {
+      "titre": "D'où vient la pression ?",
+      "texte": "| Source | Avantage | Dépendance |\n|---|---|---|\n| Gaz muraux (air et oxygène) | Pression élevée et stable | Réseau de gaz médicaux, et électricité pour les valves et l'électronique |\n| Turbine | Fonctionne avec l'air ambiant, utile pour le transport | Électricité, et oxygène si FiO2 > 21 % |\n| Piston | Volume précis | Électricité, montage devenu rare en réanimation |\n\nLa pression de travail doit dépasser la somme de la pression résistive, de la pression élastique et de la PEP. Une réserve insuffisante se traduit par une pression qui n'atteint pas la consigne quand le patient fait un effort intense.\n\nLes valves sont **asservies** : un microprocesseur compare en permanence le débit ou la pression mesurés à la consigne, puis corrige l'ouverture. La même machine peut ainsi réguler un volume ou une pression."
+    },
+    {
+      "titre": "Les valves et les occlusions",
+      "texte": "- **Insufflation** : valve inspiratoire ouverte, valve expiratoire fermée.\n- **Expiration** : valve inspiratoire fermée, valve expiratoire ouverte et régulée pour maintenir la PEP.\n- **Pause** : les deux valves fermées, débit nul, pression équilibrée avec les alvéoles.\n\n### Lire une alarme de pression haute\n- La crête monte et le plateau ne change pas : problème de **résistance** (sonde, bouchon, bronchospasme).\n- La crête et le plateau montent ensemble, PEP totale inchangée : problème de **compliance** (pneumothorax, intubation sélective, atélectasie, œdème).\n- La crête, le plateau et la PEP totale montent ensemble : **hyperinflation** par expiration trop courte.\n- La pression descend sans se stabiliser pendant la pause : **fuite** ou effort du patient, la mesure n'est pas valable. Une baisse de 1 à 2 cmH2O au début de la pause est normale."
+    },
+    {
+      "titre": "Les quatre piliers d'un cycle",
+      "texte": "| Pilier | Question | Défaut fréquent |\n|---|---|---|\n| Déclenchement | Qui lance le cycle, et en combien de temps ? | Efforts inefficaces, autodéclenchement |\n| Régulation | Que maintient la machine, un débit ou une pression ? | Assistance trop lente |\n| Cyclage | Quand s'arrête l'insufflation ? | Cyclage tardif ou prématuré |\n| Niveau d'expiration | À quelle pression, et avec quelle vidange ? | Piégeage, PEP intrinsèque |\n\nEn aide inspiratoire, le **cyclage** se règle en pourcentage du débit de pointe. Le patient obstructif a besoin d'un seuil plus élevé (environ 35 à 45 %). Le patient à compliance basse a besoin d'un seuil plus bas.\n\nEn ventilation non invasive, la fuite retarde le cyclage et provoque des autodéclenchements. Il faut un mode qui compense les fuites. L'enjeu est clinique : dans l'essai de 1995 chez 85 patients atteints de BPCO décompensée, la ventilation non invasive a réduit l'intubation (26 % contre 74 %) et la mortalité hospitalière (9 % contre 29 %)."
+    },
+    {
+      "titre": "Volume réglé, volume reçu",
+      "texte": "Le circuit se distend et comprime du gaz pendant l'insufflation. Ce volume vaut compliance du circuit × hausse de pression. Il est d'autant plus grand que la pression est élevée, donc chez les patients les plus graves.\n\nExemple : circuit à 2 mL/cmH2O, hausse de pression de 30 cmH2O, 60 mL n'arrivent pas au patient. Un volume réglé à 350 mL devient 290 mL.\n\nLe volume expiré affiché ne révèle pas toujours l'erreur, car le gaz comprimé ressort par la valve expiratoire. Les ventilateurs récents compensent, à condition que l'autotest ait été fait avec le circuit réellement utilisé. Même alors, une erreur de 1 à 2 mL/kg est possible."
+    },
+    {
+      "titre": "Explorer le poumon avec le ventilateur",
+      "texte": "- **Occlusions** : plateau, PEP totale, dépression d'occlusion, P0.1 (chute de pression pendant les 100 premières millisecondes d'un effort sur valve fermée).\n- **Courbe pression-volume** à débit lent : recherche d'un recrutement et d'une surdistension. Plusieurs courbes à partir de PEP différentes permettent d'estimer le volume recruté.\n- **Volume pulmonaire de fin d'expiration** : lavage de l'azote par un changement de FiO2 de 10 points. Volume = volume d'azote déplacé / variation de sa concentration.\n- **Pression œsophagienne** : certains ventilateurs ont une entrée dédiée.\n\nUne hausse du volume pulmonaire après une augmentation de PEP n'est pas toujours un recrutement. On retire d'abord la part due au simple gonflement, égale à compliance × hausse de PEP."
+    },
+    {
+      "titre": "Modes proportionnels et boucles fermées",
+      "texte": "Quand l'effort du patient augmente :\n- en **aide inspiratoire**, l'assistance reste constante ;\n- en **mode proportionnel**, l'assistance augmente ;\n- en **volume imposé**, l'assistance diminue.\n\nLa ventilation assistée proportionnelle calcule l'effort à partir du débit, du volume, de la compliance et des résistances. NAVA (assistance ventilatoire à commande neurale) utilise l'activité électrique du diaphragme, captée par les électrodes d'une sonde gastrique. Ces deux modes demandent une commande respiratoire présente.\n\nLes boucles fermées adaptent elles-mêmes l'assistance, par exemple pour conduire le sevrage ou choisir le couple volume et fréquence. Elles réduisent le nombre de réglages manuels, mais le clinicien garde la responsabilité des objectifs et des alarmes."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Résistance inspiratoire",
+      "formule": "R = (Ppic − Pplat) / débit",
+      "unite": "cmH2O/L/s (débit en L/s)",
+      "repere": "10 à 15 chez un patient intubé"
+    },
+    {
+      "nom": "Compliance statique",
+      "formule": "Crs = VT / (Pplat − PEPtot)",
+      "unite": "mL/cmH2O",
+      "repere": "Environ 50 à 60 à poumons sains sous ventilation"
+    },
+    {
+      "nom": "Volume comprimé dans le circuit",
+      "formule": "Vcomp = compliance du circuit × hausse de pression",
+      "unite": "mL",
+      "repere": "60 mL pour 2 mL/cmH2O et 30 cmH2O"
+    },
+    {
+      "nom": "Constante de temps expiratoire",
+      "formule": "τ = R × C",
+      "unite": "s (C en L/cmH2O)",
+      "repere": "3 τ pour vider 95 % du volume"
+    },
+    {
+      "nom": "Débit d'arrêt en aide inspiratoire",
+      "formule": "Débit d'arrêt = seuil de cyclage × débit de pointe",
+      "unite": "L/min",
+      "repere": "25 % de 60 L/min = 15 L/min"
+    },
+    {
+      "nom": "Volume pulmonaire de fin d'expiration",
+      "formule": "VPEE = volume d'azote déplacé / variation de la fraction d'azote",
+      "unite": "mL",
+      "repere": "120 mL / 0,10 = 1 200 mL"
+    },
+    {
+      "nom": "Débit d'oxygène nécessaire",
+      "formule": "Débit O2 = VE × (FiO2 − 0,21) / 0,79",
+      "unite": "L/min",
+      "repere": "10 L/min à 60 % : 4,9 L/min, hors fuites et débit continu de la machine"
+    }
+  ],
+  "pieges": [
+    "Croire qu'un ventilateur à turbine peut enrichir l'air sans source d'oxygène.",
+    "Lire une pression de crête élevée comme une surdistension. Il faut une pause inspiratoire.",
+    "Penser que la PEP affichée est la PEP totale. Il faut une pause expiratoire.",
+    "Changer de circuit ou de système d'humidification sans refaire l'autotest.",
+    "Régler le trigger au plus sensible malgré une fuite ou de l'eau dans le circuit.",
+    "Garder le même seuil de cyclage pour un patient obstructif et pour un patient restrictif.",
+    "Utiliser un mode proportionnel chez un patient sans effort inspiratoire."
+  ],
+  "essais": [
+    {
+      "titre": "Une sonde trop étroite",
+      "consigne": "Poumon sain, sonde de 6 mm, débit de 60 L/min : la crête dépasse 40 cmH2O. Fais une pause inspiratoire : le plateau est à environ 13 cmH2O, donc le poumon n'est pas en cause. Baisse le débit à 30 L/min : la crête descend vers 23 et le plateau ne change pas. Reviens à 60 L/min avec une sonde de 7,5 mm : la crête est d'environ 26 cmH2O.",
+      "profil": "sain",
+      "patient": {
+        "sondeID": 6
+      },
+      "reglages": {
+        "mode": "VAC",
+        "vt": 500,
+        "fr": 14,
+        "pep": 5,
+        "fio2": 40,
+        "debit": 60,
+        "pmax": 60
+      }
+    },
+    {
+      "titre": "L'expiration trop courte",
+      "consigne": "BPCO à une fréquence de 14. Fais une pause expiratoire : la PEP intrinsèque est d'environ 4 cmH2O alors que la PEP affichée est de 5. Monte la fréquence à 20 : la PEP intrinsèque dépasse 6 cmH2O. Descends à 10 : elle passe sous 3 cmH2O, mais la PaCO2 augmente. Regarde à chaque étape si le débit expiratoire revient à zéro avant le cycle suivant.",
+      "profil": "bpco",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 500,
+        "fr": 14,
+        "pep": 5,
+        "fio2": 35,
+        "debit": 70,
+        "pmax": 70
+      }
+    },
+    {
+      "titre": "Le seuil de cyclage chez le patient obstructif",
+      "consigne": "BPCO éveillé en aide inspiratoire, seuil de cyclage à 5 %. Compare la fréquence du ventilateur (environ 9) à la fréquence des efforts du patient (environ 19) : près d'un effort sur deux est inefficace. Passe le seuil à 35 % : l'insufflation se raccourcit, les deux fréquences se rejoignent et l'index d'asynchronie devient nul.",
+      "profil": "bpco",
+      "patient": {
+        "curare": false,
+        "rass": -1,
+        "humid": "HC"
+      },
+      "reglages": {
+        "mode": "AI",
+        "ai": 14,
+        "pep": 5,
+        "fio2": 35,
+        "cyclage": 5
+      }
+    }
+  ]
+}

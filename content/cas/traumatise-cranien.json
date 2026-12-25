@@ -1,0 +1,131 @@
+{
+  "id": "traumatise-cranien",
+  "ordre": 12,
+  "titre": "Traumatisme crânien grave : ventiler sans nuire au cerveau",
+  "theme": "Situations particulières",
+  "niveau": 2,
+  "horsCours": true,
+  "duree": 20,
+  "resume": "Un homme de 34 ans a une pression intracrânienne à 34 mmHg : le ventilateur fait partie du problème et de la solution.",
+  "histoire": "**Un homme de 34 ans, 178 cm, 74 kg**, sans antécédent, a chuté à grande vitesse en scooter, sans casque attaché.\n\n### Prise en charge initiale\nScore de Glasgow à 6 sur les lieux, pupilles égales et réactives. Intubation sans hypotension ni désaturation. Sédation par midazolam et sufentanil.\n\n### Imagerie\n- Scanner cérébral : contusions bifrontales, hémorragie sous-arachnoïdienne traumatique, citernes de la base comprimées, pas d'hématome à évacuer.\n- Scanner du rachis, du thorax et de l'abdomen : pas de lésion instable, petites atélectasies des bases.\n\n### Arrivée en réanimation\nUn capteur de pression intracrânienne (PIC) est posé. Le patient revient du scanner, encore couché à plat.\n- Sédation profonde (RASS -5), sans curare. Pupilles égales.\n- Pression artérielle 115/64 mmHg, soit une pression artérielle moyenne (PAM) de 81 mmHg, pouls 84/min, sans catécholamine. Température 38,4 °C.\n- **PIC 34 mmHg**.\n\n### Ventilateur\nVolume assisté contrôlé, volume courant 450 mL, fréquence 15/min, PEP 5 cmH2O, FiO2 40 %, débit 60 L/min. Pression de plateau 13 cmH2O, SpO2 98 %, EtCO2 48 mmHg.\n\n### Gaz du sang\n| pH | PaCO2 | PaO2 | HCO3⁻ |\n|---|---|---|---|\n| 7,29 | 53 mmHg | 120 mmHg | 25 mmol/L |",
+  "profil": "htic",
+  "patient": {
+    "nom": "Patient de 34 ans",
+    "sexe": "H",
+    "age": 34,
+    "taille": 178,
+    "poids": 74,
+    "curare": false,
+    "rass": -5,
+    "position": "DD",
+    "pic0": 18,
+    "aere": 0.84,
+    "recrutable": 0.1,
+    "temp": 38.4,
+    "volemie": -0.5,
+    "norad": 0
+  },
+  "reglages": { "mode": "VAC", "vt": 450, "fr": 15, "pep": 5, "fio2": 40, "debit": 60 },
+  "etapes": [
+    {
+      "type": "qcm",
+      "question": "Tu analyses la situation avant d'agir. Quelles propositions sont exactes ?",
+      "propositions": [
+        { "t": "La pression de perfusion cérébrale est de 47 mmHg, donc trop basse", "v": true, "e": "PPC = PAM − PIC = 81 − 34 = 47 mmHg. L'objectif habituel est de 60 à 70 mmHg. Une PAM normale ne garantit pas une bonne perfusion quand la PIC est haute." },
+        { "t": "La PaCO2 à 53 mmHg contribue à la hausse de la PIC", "v": true, "e": "Le CO2 dilate les artères cérébrales. Le volume de sang dans le crâne augmente, et dans une boîte fermée déjà pleine, la pression monte vite." },
+        { "t": "Le volume courant de 450 mL est trop élevé et explique la PIC", "v": false, "e": "Le poids prédit est de 50 + 0,91 × (178 − 152,4) = 73 kg, soit 6,2 mL/kg. Ce volume est protecteur. Le problème est la ventilation alvéolaire insuffisante : la fréquence de 15/min est trop basse pour ce volume." },
+        { "t": "La position à plat gêne le drainage veineux du cerveau", "v": true, "e": "Tête surélevée et dans l'axe, les veines jugulaires se vident mieux et la PIC baisse. Ce geste simple ne coûte rien, sous réserve d'un rachis stable et d'une PAM correcte." },
+        { "t": "La PEP à 5 cmH2O est la principale responsable et doit être supprimée", "v": false, "e": "Une PEP de 5 cmH2O se transmet très peu au crâne quand le patient est normovolémique. La supprimer favorise les atélectasies et l'hypoxémie, qui sont dangereuses pour le cerveau." }
+      ],
+      "explication": "Le crâne est une boîte rigide qui contient du cerveau, du sang et du liquide céphalorachidien. Quand l'œdème a épuisé les réserves, une petite hausse du volume sanguin fait grimper la PIC.\n\nIci, quatre facteurs corrigeables s'ajoutent : hypercapnie, position à plat, fièvre et PAM trop basse pour cette PIC. Les corriger est la première étape, avant tout traitement plus agressif.\n\nPour que le calcul de la PPC ait un sens, les deux pressions doivent être mesurées avec un zéro de référence au même niveau, celui du conduit auditif externe. Si le capteur artériel reste au niveau du cœur chez un patient demi-assis, la PPC est surestimée."
+    },
+    {
+      "type": "reglage",
+      "titre": "Une PIC à 34 mmHg",
+      "consigne": "Le rachis est stable. Le bloc n'a pas d'indication chirurgicale à ce stade.\n\nAdapte la ventilation et les mesures associées pour protéger le cerveau.",
+      "traitements": ["position", "temp", "norad", "volemie", "humid"],
+      "objectifs": [
+        { "m": "paco2", "min": 34, "max": 42, "label": "PaCO2 entre 34 et 42 mmHg", "poids": 3, "pourquoi": "Plus haut, les artères cérébrales se dilatent et la PIC monte. Plus bas, elles se resserrent et le débit sanguin cérébral chute, avec un risque d'ischémie." },
+        { "m": "pic", "max": 22, "label": "PIC ≤ 22 mmHg", "poids": 2, "pourquoi": "C'est le seuil de traitement retenu par les recommandations nord-américaines. Au-delà, la mortalité augmente." },
+        { "m": "ppc", "min": 60, "max": 82, "label": "PPC entre 60 et environ 80 mmHg", "poids": 2, "pourquoi": "Sous 60 mmHg, le cerveau risque l'ischémie. Chercher beaucoup plus haut à coups de vasopresseur et de remplissage expose à des complications pulmonaires, sans bénéfice démontré." },
+        { "m": "vtkg", "min": 5.5, "max": 8.2, "label": "Volume courant entre 5,5 et 8 mL/kg de poids prédit", "poids": 1, "pourquoi": "Un traumatisé crânien développe souvent des lésions pulmonaires. On corrige la PaCO2 surtout par la fréquence, pas avec un très grand volume." },
+        { "m": "pao2", "min": 80, "max": 135, "label": "PaO2 entre 80 et environ 130 mmHg", "poids": 1, "pourquoi": "L'hypoxémie aggrave les lésions cérébrales. L'hyperoxie est aussi associée à de moins bons résultats. Le consensus européen vise 80 à 120 mmHg." }
+      ],
+      "solution": { "reglages": { "fr": 19 }, "patient": { "position": "proclive", "temp": 37, "norad": 0.1 } },
+      "explication": "**1. Corriger la PaCO2.** À volume courant et espace mort constants, PaCO2 et fréquence varient en sens inverse. Pour passer de 53 à 38 mmHg : 15 × 53 / 38 = 21/min. Si tu ramènes aussi la température à 37 °C, la production de CO2 baisse d'environ 13 % et 18 à 19/min suffisent.\n\n**2. Relever la tête à 30 degrés.** Le drainage veineux s'améliore. Dans la simulation, ce geste seul fait gagner environ 3 mmHg de PIC.\n\n**3. Traiter la fièvre.** Elle augmente la consommation d'oxygène du cerveau, la production de CO2 et la PIC.\n\n**4. Remonter la PAM.** Avec une PIC revenue autour de 18 mmHg, une PAM de 80 à 90 mmHg donne une PPC de 60 à 70 mmHg. La noradrénaline à petite dose y arrive. Un remplissage prudent est une option si le patient est hypovolémique.\n\n**Pièges.** Monter la noradrénaline sans toucher à la ventilation corrige le chiffre de PPC, mais laisse la PIC à 34 mmHg. À l'inverse, une fréquence de 26/min fait baisser la PIC vers 13 mmHg, au prix d'une PaCO2 à 27 mmHg et d'une vasoconstriction cérébrale.\n\n**Alternative.** Remplacer le filtre échangeur par un humidificateur chauffant retire de l'espace mort : une fréquence de 17/min suffit alors, même sans changer la température."
+    },
+    {
+      "type": "qcm",
+      "question": "La PIC est revenue à 18 mmHg. Un collègue propose de descendre la PaCO2 à 27 mmHg et de la garder ainsi plusieurs jours, « pour avoir une marge ». Que lui réponds-tu ?",
+      "propositions": [
+        { "t": "La baisse de la PIC serait obtenue au prix d'une baisse du débit sanguin cérébral", "v": true, "e": "L'hypocapnie resserre les artérioles cérébrales. Il y a moins de sang dans le crâne, donc moins de pression, mais aussi moins d'oxygène apporté à des zones déjà fragiles." },
+        { "t": "L'effet s'épuise en quelques heures à quelques jours", "v": true, "e": "Le liquide céphalorachidien élimine du bicarbonate et son pH se normalise malgré l'hypocapnie. Les artères retrouvent alors leur calibre." },
+        { "t": "Le retour brutal à une PaCO2 normale risque de faire rebondir la PIC", "v": true, "e": "Après adaptation, une PaCO2 normale est perçue comme une hypercapnie. Les artères se dilatent et la PIC remonte. Il faut donc remonter la PaCO2 lentement." },
+        { "t": "Un essai randomisé a montré qu'une hyperventilation prolongée améliore le pronostic neurologique", "v": false, "e": "C'est l'inverse. Dans l'essai publié en 1991, l'évolution à 3 et 6 mois était moins bonne chez les patients hyperventilés à titre préventif avec un score moteur de 4 ou 5. La différence n'était plus significative à 12 mois." },
+        { "t": "L'alcalose facilite la libération de l'oxygène dans le cerveau", "v": false, "e": "Elle augmente au contraire l'affinité de l'hémoglobine pour l'oxygène. La courbe se déplace vers la gauche et l'oxygène est moins bien libéré dans les tissus." }
+      ],
+      "explication": "Le CO2 est le levier le plus rapide sur le débit sanguin cérébral. Une baisse de 1 mmHg de PaCO2 le réduit d'environ 3 %. C'est utile quelques minutes pour franchir un cap, dangereux si cela dure.\n\nEn routine, vise une PaCO2 normale, plutôt dans le bas de la normale si la PIC reste haute. Le consensus européen de 2020 retient 35 à 45 mmHg en l'absence d'hypertension intracrânienne. L'algorithme international de 2019 n'admet une hypocapnie légère (32 à 35 mmHg) qu'en deuxième ligne, et déconseille de descendre sous 30 mmHg de façon habituelle.\n\nSurveille l'EtCO2 en continu, mais vérifie-la avec des gaz du sang : l'écart entre les deux grandit si l'espace mort augmente."
+    },
+    {
+      "type": "info",
+      "texte": "### Troisième jour\n\nLa PIC est restée sous 20 mmHg. Depuis ce matin, la SpO2 baisse et les sécrétions sont purulentes. La radiographie montre des opacités des deux bases. C'est une pneumopathie, fréquente après un coma et une intubation en urgence. Elle est traitée par antibiotiques.\n\nL'équipe a monté la FiO2 à 70 % sans toucher à la PEP, « parce que la PEP fait monter la PIC ». La PaO2 reste à 73 mmHg pour une PaCO2 à 38 mmHg. La PAM est à 87 mmHg sous noradrénaline 0,1 µg/kg/min, la PIC à 19 mmHg."
+    },
+    {
+      "type": "reglage",
+      "titre": "Hypoxémie et PIC surveillée",
+      "consigne": "Le patient est demi-assis, profondément sédaté. Le rapport PaO2/FiO2 est proche de 100. L'échographie montre une condensation des deux bases, sans épanchement.\n\nAdapte la prise en charge ventilatoire. La PIC et la PPC sont affichées en continu.",
+      "depart": {
+        "patient": { "position": "proclive", "pic0": 18, "aere": 0.35, "recrutable": 0.44, "vdAlv": 0.18, "raw": 5, "temp": 37.4, "volemie": 0, "norad": 0.1 },
+        "reglages": { "fr": 21, "pep": 5, "fio2": 70 }
+      },
+      "traitements": ["position", "norad", "volemie", "humid", "no"],
+      "objectifs": [
+        { "m": "pao2", "min": 80, "max": 130, "label": "PaO2 entre 80 et environ 120 mmHg", "poids": 2, "pourquoi": "Un cerveau lésé supporte mal l'hypoxémie. La cible est plus haute que dans un SDRA isolé (55 à 80 mmHg)." },
+        { "m": "fio2", "max": 65, "label": "FiO2 ≤ 65 %", "poids": 2, "pourquoi": "Monter la FiO2 ne traite pas le shunt et favorise les atélectasies. Si le poumon est recrutable, la PEP permet de la réduire." },
+        { "m": "pic", "max": 22, "label": "PIC ≤ 22 mmHg", "poids": 2, "pourquoi": "La hausse de PEP doit être testée sous contrôle de la PIC. Si la PIC monte franchement, on revient en arrière." },
+        { "m": "ppc", "min": 60, "max": 85, "label": "PPC ≥ 60 mmHg", "poids": 2, "pourquoi": "Le principal danger de la PEP pour le cerveau est la baisse de la PAM par diminution du retour veineux. On la compense par la volémie ou la noradrénaline." },
+        { "m": "paco2", "min": 34, "max": 42, "label": "PaCO2 entre 34 et 42 mmHg", "poids": 2, "pourquoi": "L'hypercapnie permissive, acceptée dans le SDRA, ne l'est pas quand la PIC est à la limite." },
+        { "m": "pplat", "max": 28, "label": "Pression de plateau ≤ 28 cmH2O", "poids": 1, "pourquoi": "La ventilation protectrice s'applique aussi au cérébrolésé qui développe une atteinte pulmonaire." }
+      ],
+      "solution": { "reglages": { "pep": 12, "fio2": 60 }, "patient": { "norad": 0.15 } },
+      "explication": "**La PEP n'est pas interdite.** Elle agit sur la PIC par deux voies : gêne au retour veineux cérébral et baisse de la PAM. Quand la PIC est déjà plus haute que la pression pleurale transmise, la première voie compte peu. La deuxième se corrige.\n\n**Ce que montre la simulation.** De 5 à 12 cmH2O de PEP, la part de poumon aéré passe de 44 à 63 %, la compliance de 41 à 48 mL/cmH2O et la pression motrice de 11 à 9 cmH2O. La PIC ne gagne qu'environ 1 mmHg. La PAM baisse de quelques mmHg, d'où la petite hausse de noradrénaline.\n\n**La méthode au lit du patient.** Monte par paliers de 2 à 3 cmH2O. À chaque palier, regarde la PAM, la PIC, la PPC, la SpO2 et la pression de plateau. Si le poumon se recrute, la PaCO2 peut même baisser. S'il se distend, elle monte et la PIC avec.\n\n**Pièges.** Une FiO2 à 100 % sans PEP remonte la PaO2 vers 100 mmHg, mais laisse le shunt à 26 %. Une PEP à 18 cmH2O fait passer la PPC sous 60 mmHg. Le décubitus ventral améliore beaucoup l'oxygène, mais il fait monter la PIC à 25 mmHg dans ce modèle : il se discute au cas par cas si l'hypoxémie devient réfractaire. Baisser le volume courant sans augmenter la fréquence fait remonter la PaCO2 et la PIC."
+    },
+    {
+      "type": "qcm",
+      "question": "Cinquième jour, 4 h du matin. Le poumon va mieux. La PIC passe brutalement à 38 mmHg et la pupille droite devient large et aréactive. La PaCO2 est à 40 mmHg. Que fais-tu dans les premières minutes ?",
+      "propositions": [
+        { "t": "Une hyperventilation brève, PaCO2 visée entre 30 et 35 mmHg, le temps de mettre en place un traitement définitif", "v": true, "e": "Devant des signes d'engagement, la baisse rapide du volume sanguin cérébral peut sauver du tissu. C'est un pont de courte durée, pas un traitement de fond." },
+        { "t": "Une osmothérapie par mannitol ou sérum salé hypertonique", "v": true, "e": "Elle attire l'eau hors du cerveau en quelques minutes. Elle s'associe à l'approfondissement de la sédation et à la correction de la PAM." },
+        { "t": "Une remise à plat pour augmenter le débit sanguin vers le cerveau", "v": false, "e": "À plat, le drainage veineux se fait moins bien et la PIC monte. Garde la tête surélevée et dans l'axe, et corrige la PAM si besoin." },
+        { "t": "Une PaCO2 abaissée sous 25 mmHg et maintenue 24 heures", "v": false, "e": "Une hypocapnie profonde et prolongée expose à l'ischémie, puis à un rebond de PIC au moment de l'arrêt." },
+        { "t": "Un scanner cérébral et un appel au neurochirurgien en urgence", "v": true, "e": "Une contusion qui s'étend, un hématome ou une hydrocéphalie peuvent être opérables. L'hyperventilation sert à gagner ce temps." }
+      ],
+      "explication": "Une pupille dilatée et aréactive avec une PIC à 38 mmHg évoque un engagement temporal. Chaque minute compte.\n\nLe plan se déroule en parallèle : vérifier la sonde et la ventilation, garder la tête à 30 degrés dans l'axe, approfondir la sédation, donner l'osmothérapie, remonter la PAM, hyperventiler brièvement, et partir au scanner avec le neurochirurgien prévenu.\n\nCherche aussi une cause simple : toux, asynchronie, crise convulsive, hypoxie, hypercapnie, compression du cou par le cordon de la sonde."
+    },
+    {
+      "type": "reglage",
+      "titre": "Engagement : gagner du temps",
+      "consigne": "L'osmothérapie est en cours et le scanner est prêt dans dix minutes. Le patient est profondément sédaté.\n\nRègle le ventilateur et l'hémodynamique pour cette période de sauvetage.",
+      "depart": {
+        "patient": { "position": "proclive", "pic0": 34, "aere": 0.6, "recrutable": 0.26, "vdAlv": 0.14, "raw": 4.5, "temp": 37, "volemie": 0, "norad": 0.1 },
+        "reglages": { "fr": 18, "pep": 8, "fio2": 50 }
+      },
+      "traitements": ["position", "norad", "volemie", "humid"],
+      "objectifs": [
+        { "m": "paco2", "min": 29, "max": 35, "label": "PaCO2 entre 30 et 35 mmHg environ", "poids": 3, "pourquoi": "C'est la zone de compromis pour un sauvetage bref : la PIC baisse nettement, sans la vasoconstriction majeure d'une hypocapnie profonde." },
+        { "m": "pic", "max": 32, "label": "PIC en nette baisse, ≤ 32 mmHg", "poids": 2, "pourquoi": "La ventilation seule ne normalise pas la PIC. Elle doit toutefois la faire baisser vite, en attendant l'effet de l'osmothérapie et la chirurgie." },
+        { "m": "ppc", "min": 60, "max": 90, "label": "PPC ≥ 60 mmHg", "poids": 3, "pourquoi": "L'hypocapnie réduit déjà le débit cérébral. Y ajouter une perfusion basse, c'est risquer l'ischémie. Il faut remonter la PAM en même temps." },
+        { "m": "pao2", "min": 80, "label": "PaO2 ≥ 80 mmHg", "poids": 1, "pourquoi": "L'hypoxémie dilate les artères cérébrales et aggrave les lésions. La PEP utile au poumon doit être conservée." },
+        { "m": "pplat", "max": 28, "label": "Pression de plateau ≤ 28 cmH2O", "poids": 1, "pourquoi": "L'hyperventilation s'obtient par la fréquence, sans imposer un volume dangereux au poumon." }
+      ],
+      "solution": { "reglages": { "fr": 23 }, "patient": { "norad": 0.2 } },
+      "explication": "**Le calcul.** Il faut passer de 40 à environ 32 mmHg : 18 × 40 / 32 = 22 à 23/min. La réponse est rapide : la PaCO2 change en quelques minutes, et les artères cérébrales avec elle.\n\n**L'effet attendu.** La PIC baisse de 38 à 29 mmHg environ. C'est insuffisant pour guérir, mais utile pour atteindre le scanner. La PPC ne dépasse 60 mmHg que si la PAM remonte : 94 − 29 = 65 mmHg avec un peu plus de noradrénaline.\n\n**Alternative.** Un volume courant de 520 mL (7 mL/kg) à la même fréquence donne le même résultat, avec une pression de plateau de 18 cmH2O.\n\n**Pièges.** À 30/min, la PIC descend encore, mais la PaCO2 tombe à 24 mmHg : la baisse de pression se paie en débit sanguin. Supprimer la PEP fait perdre de l'oxygène pour un gain de PIC minime. Monter la noradrénaline seule améliore la PPC, mais ne traite pas l'engagement.\n\n**Et après ?** Note l'heure de début. Dès que le traitement définitif agit, remonte la PaCO2 par paliers sur plusieurs heures en surveillant la PIC."
+    },
+    {
+      "type": "info",
+      "texte": "### Évolution\n\nLe scanner montre une contusion temporale droite qui a doublé de volume, avec déviation de la ligne médiane. Le patient est opéré dans l'heure : évacuation de la contusion et volet décompressif.\n\nAu retour, la PIC est à 14 mmHg et les pupilles sont de nouveau égales. La PaCO2 est ramenée à 37 mmHg en six heures, sans rebond. Le sevrage de la sédation commence quatre jours plus tard."
+    }
+  ],
+  "synthese": "- **PPC = PAM − PIC**. Vise une PIC sous 22 mmHg et une PPC de 60 à 70 mmHg, avec un zéro commun au niveau du conduit auditif externe.\n- La **PaCO2** règle le calibre des artères cérébrales. Trop haute, la PIC monte. Trop basse, le cerveau s'ischémie. En routine : 35 à 45 mmHg, plutôt dans le bas de la normale si la PIC est haute.\n- L'**hyperventilation** (30 à 35 mmHg) est un sauvetage bref devant un engagement, jamais une prévention.\n- Tête surélevée à **30 degrés** et dans l'axe, normothermie, sédation adaptée : ces mesures simples passent en premier.\n- La **PEP** n'est pas contre-indiquée. Monte-la par paliers en surveillant PAM, PIC et PPC, et corrige l'hypovolémie.\n- Vise une **PaO2** de 80 à 120 mmHg : ni hypoxémie, ni hyperoxie.\n- Corrige la PaCO2 d'abord par la **fréquence**, avec un volume courant protecteur.",
+  "source": "Consensus européen, Robba et al., Intensive Care Med 2020;46:2397-2410 (doi 10.1007/s00134-020-06283-0). Algorithme SIBICC, Hawryluk et al., Intensive Care Med 2019;45:1783-1794 (doi 10.1007/s00134-019-05805-9). Recommandations nord-américaines, 4e édition, Carney et al., Neurosurgery 2017;80:6-15 (doi 10.1227/NEU.0000000000001432). Hyperventilation prolongée, Muizelaar et al., J Neurosurg 1991;75:731-739 (doi 10.3171/jns.1991.75.5.0731)."
+}

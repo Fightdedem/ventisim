@@ -1,0 +1,153 @@
+{
+  "id": "bases-physio",
+  "titre": "Bases physiologiques de la ventilation en pression positive",
+  "resume": "Lire les courbes de pression, de débit et de volume, puis en tirer compliance, résistance, PEP totale et pression motrice. Cette fiche donne la méthode, les formules et les erreurs à éviter au lit du malade.",
+  "horsCours": false,
+  "source": "Cours Bases physiologiques (36 diapositives)",
+  "essentiel": [
+    "L’équation du mouvement explique toutes les courbes : Paw = pression résistive + pression élastique + PEP totale. Un effort inspiratoire du patient creuse la Paw.",
+    "Un pic élevé avec un plateau stable est un problème de résistance. Un pic et un plateau qui montent ensemble traduisent un problème de compliance ou de PEP totale.",
+    "La PEP intrinsèque est invisible sur la courbe de pression. Un débit expiratoire qui n’est pas revenu à zéro la fait suspecter, une occlusion télé-expiratoire chez un patient passif la chiffre.",
+    "Compliance et pression motrice se calculent avec la PEP totale, jamais avec la PEP réglée quand il existe une PEP intrinsèque.",
+    "Chez l’obstructif, la ventilation minute est le premier déterminant de l’hyperinflation. On baisse d’abord la FR ou le VT, puis on raccourcit le temps inspiratoire.",
+    "Dans le SDRA, la compliance basse reflète surtout un poumon aéré de petite taille. Les zones encore ouvertes ont une élasticité proche de la normale.",
+    "À volume et débit égaux, la pression transpulmonaire est la même en ventilation contrôlée, assistée ou spontanée. Une Paw basse ne protège pas un patient qui fait de grands efforts.",
+    "Le modèle à un compartiment est utile mais limité : il ignore l’hétérogénéité du poumon, ne sépare pas le poumon de la paroi et suppose un patient passif."
+  ],
+  "sections": [
+    {
+      "titre": "Les trois signaux et leurs erreurs",
+      "texte": "Le ventilateur mesure la **pression des voies aériennes** (Paw, zéro à la pression atmosphérique) et le **débit** (positif vers le patient). Le **volume** est calculé par intégration du débit.\n\nAvant d’interpréter une valeur, cherche ce qui peut la fausser :\n- une fuite, cause la plus fréquente : le volume expiré est inférieur au volume insufflé ;\n- un capteur mal calibré ou encombré par l’eau ;\n- la compression des gaz dans le circuit, si le test initial n’a pas été fait ;\n- un effort du patient, qui rend plateau, PEP totale et compliance ininterprétables."
+    },
+    {
+      "titre": "L’équation du mouvement",
+      "texte": "Le système respiratoire est assimilé à un tube (résistance) relié à un ballon (élastance). Chez un patient passif :\n\n**Paw = (débit × R) + (VT / Crs) + PEP totale**\n\n- Pendant l’insufflation à débit constant, le premier terme est fixe et le deuxième augmente avec le volume.\n- Pendant une pause, le débit est nul et le terme résistif disparaît : on lit le **plateau**, proche de la pression alvéolaire moyenne de fin d’inspiration.\n- La pression musculaire s’ajoute à l’équation dès que le patient participe. Sa convention de signe varie selon les ouvrages. Dans tous les cas, un effort inspiratoire abaisse la Paw mesurée et un effort expiratoire l’élève.\n\n| Pic | Plateau | Orientation |\n|---|---|---|\n| Augmente | Stable | Sonde coudée ou bouchée, sécrétions, bronchospasme, débit réglé plus élevé |\n| Augmente | Augmente | Pneumothorax, intubation sélective, atélectasie, œdème, abdomen tendu, PEP intrinsèque |\n| Baisse | Baisse ou stable | Fuite, déconnexion, effort inspiratoire du patient |"
+    },
+    {
+      "titre": "Compliance, poumon et paroi",
+      "texte": "La compliance est la pente de la courbe pression-volume entre la PEP totale et le plateau : **Crs = VT / (plateau − PEP totale)**. On attend plus de 50 mL/cmH2O chez l’adulte intubé au poumon sain.\n\nElle dépend de la taille du patient, du volume de poumon aéré, de la paroi thoracique et de l’abdomen, et des réglages (VT et PEP) choisis pour la mesurer.\n\nPoumon et paroi sont en série : **les élastances s’additionnent**, et pour les compliances ce sont les inverses. À la capacité résiduelle fonctionnelle, la pression du système est nulle parce que le poumon et la paroi tirent en sens opposé avec la même force.\n\nDans le SDRA, la compliance suit la quantité de poumon encore aéré. C’est l’idée du « baby lung » : un petit poumon, plus qu’un poumon rigide."
+    },
+    {
+      "titre": "Résistances",
+      "texte": "En volume contrôlé à débit constant, **R = (pic − plateau) / débit**, avec le débit en L/s. À 60 L/min, soit 1 L/s, la différence entre pic et plateau donne directement la résistance. La valeur attendue est inférieure à 10 cmH2O/(L/s).\n\nLa sonde d’intubation compte beaucoup. L’écoulement y est turbulent : la chute de pression augmente plus vite que le débit. À 60 L/min, elle passe d’environ 5 cmH2O pour une sonde de 8 mm à près de 10 cmH2O pour une sonde de 7 mm."
+    },
+    {
+      "titre": "Constante de temps et PEP intrinsèque",
+      "texte": "La constante de temps **τ = R × Crs** fixe la vitesse de vidange. Après 1 τ, 63 % du volume est expiré. Après 3 τ, 95 %.\n\n| Profil | R (cmH2O/(L/s)) | Crs (mL/cmH2O) | τ | Durée pour expirer 95 % |\n|---|---|---|---|---|\n| SDRA | 12 | 25 | 0,3 s | 0,9 s |\n| Poumon sain intubé | 10 | 60 | 0,6 s | 1,8 s |\n| Obstructif | 20 | 60 | 1,2 s | 3,6 s |\n\nSi le temps expiratoire est trop court, du gaz reste piégé et la pression alvéolaire dépasse la PEP réglée : c’est la **PEP intrinsèque**. Ses conséquences sont la surdistension, le barotraumatisme, la baisse du retour veineux et l’augmentation du travail pour déclencher le ventilateur.\n\nEn cas de **limitation du débit expiratoire**, les bronches se collabent. Le débit montre un pic bref, une cassure, puis une décroissance très lente. Baisser la PEP sur un cycle n’augmente alors pas le débit expiratoire, et la vidange est plus lente que ne le prévoit le calcul de τ.\n\n### Réduire l’hyperinflation, dans l’ordre d’efficacité\n- Baisser la ventilation minute : FR d’abord, puis VT, en tolérant une hypercapnie si rien ne la contre-indique.\n- Raccourcir le temps inspiratoire : débit élevé et constant, pas de pause prolongée.\n- Traiter la cause : bronchodilatateurs, aspiration, sonde de calibre suffisant.\n- En urgence devant une hypotension : déconnecter brièvement le patient."
+    },
+    {
+      "titre": "Pression motrice",
+      "texte": "La **pression motrice** est l’augmentation de pression alvéolaire due au volume courant : ΔP = plateau − PEP totale = VT / Crs. Elle rapporte donc le VT à la taille du poumon aéré.\n\nDans une analyse groupée d’essais du SDRA, une ΔP supérieure à 14 cmH2O était associée à une surmortalité, même quand le plateau restait inférieur à 30 cmH2O. À l’inverse, un plateau d’au moins 30 cmH2O avec une ΔP ≤ 14 n’était pas associé à une surmortalité. Il s’agit d’une association : aucun essai n’a encore démontré qu’une stratégie fondée sur ce seuil réduit la mortalité."
+    },
+    {
+      "titre": "La démarche au lit du malade",
+      "texte": "- Vérifier que le patient est passif et que le circuit ne fuit pas.\n- Choisir un volume contrôlé à débit constant et noter le débit en L/s.\n- Regarder si le débit expiratoire revient à zéro.\n- Faire une occlusion télé-expiratoire : PEP totale.\n- Faire une occlusion télé-inspiratoire : plateau.\n- Calculer ΔP, Crs, R et τ, puis conclure : obstructif, restrictif ou mixte.\n\n**Exemple.** Pic 34, plateau 16, PEP totale 11, PEP réglée 0, débit 1 L/s, VT 300 mL. ΔP = 5 cmH2O, Crs = 60 mL/cmH2O, R = 18 cmH2O/(L/s). Le profil est obstructif avec hyperinflation. En oubliant la PEP totale, on aurait calculé une compliance de 19 et conclu à tort à un poumon rigide."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Équation du mouvement (patient passif)",
+      "formule": "Paw = débit × R + VT / Crs + PEPtot",
+      "unite": "cmH2O",
+      "repere": "Débit en L/s, volume en L si l’élastance est en cmH2O/L"
+    },
+    {
+      "nom": "Pression de plateau",
+      "formule": "Pplat = VT / Crs + PEPtot",
+      "unite": "cmH2O",
+      "repere": "Repère habituel dans le SDRA : ne pas dépasser 30"
+    },
+    {
+      "nom": "Pression motrice",
+      "formule": "ΔP = Pplat − PEPtot = VT / Crs",
+      "unite": "cmH2O",
+      "repere": "Repère discuté : environ 14 à 15"
+    },
+    {
+      "nom": "Compliance du système respiratoire",
+      "formule": "Crs = VT / (Pplat − PEPtot)",
+      "unite": "mL/cmH2O",
+      "repere": "> 50 chez l’adulte intubé au poumon sain"
+    },
+    {
+      "nom": "Relation poumon et paroi",
+      "formule": "Ers = EL + Ecw ; 1/Crs = 1/CL + 1/Ccw",
+      "unite": "cmH2O/L",
+      "repere": "Les élastances s’additionnent"
+    },
+    {
+      "nom": "Résistance",
+      "formule": "R = (Ppic − Pplat) / débit",
+      "unite": "cmH2O/(L/s)",
+      "repere": "< 10 chez l’adulte intubé"
+    },
+    {
+      "nom": "PEP intrinsèque",
+      "formule": "PEPi = PEPtot − PEP réglée",
+      "unite": "cmH2O",
+      "repere": "Proche de 0 en l’absence d’hyperinflation"
+    },
+    {
+      "nom": "Constante de temps",
+      "formule": "τ = R × Crs",
+      "unite": "s",
+      "repere": "Crs en L/cmH2O ; 3 τ = 95 % du volume expiré"
+    }
+  ],
+  "pieges": [
+    "Calculer la compliance d’un obstructif avec la PEP réglée : on prend un poumon distendu pour un poumon rigide.",
+    "S’inquiéter d’un pic élevé après avoir augmenté le débit inspiratoire. Le pic monte par la résistance, mais le temps expiratoire s’allonge et l’hyperinflation diminue.",
+    "Croire qu’un débit expiratoire nul exclut toute PEP intrinsèque : si des bronches sont totalement fermées, du gaz peut rester piégé sans débit visible.",
+    "Mesurer une PEP totale ou un plateau chez un patient qui fait des efforts : la valeur n’est pas interprétable.",
+    "Oublier de convertir le débit en L/s. À 30 L/min (0,5 L/s), un écart de 10 cmH2O correspond à une résistance de 20, pas de 10.",
+    "Interpréter une compliance basse comme une maladie du poumon sans avoir pensé à la paroi thoracique et à l’abdomen."
+  ],
+  "essais": [
+    {
+      "titre": "Voir naître la PEP intrinsèque",
+      "consigne": "Départ : BPCO, VT 500 mL, FR 14/min, débit 70 L/min. Mesure la PEP totale par une occlusion télé-expiratoire (environ 9 cmH2O). Passe la FR à 20/min : la PEP totale monte vers 12 et la pression artérielle moyenne baisse un peu. Garde FR 20/min et réduis le débit à 40 L/min : le pic chute d’environ 51 à 36 cmH2O, mais la PEP totale augmente encore, vers 13. Un pic plus bas n’est donc pas un poumon mieux protégé. Termine à FR 10/min : la PEP totale redescend vers 8, au prix d’une PaCO2 plus élevée.",
+      "profil": "bpco",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 500,
+        "fr": 14,
+        "pep": 5,
+        "fio2": 35,
+        "debit": 70,
+        "pmax": 80
+      }
+    },
+    {
+      "titre": "Tester l’effet de la PEP chez l’obstructif",
+      "consigne": "Départ : BPCO, FR 20/min, PEP 0. Mesure la PEP totale (environ 12 cmH2O). Règle la PEP à 5 : la PEP totale ne change pas, seule la PEP intrinsèque diminue. Règle ensuite la PEP à 8 puis à 12 : la PEP totale monte vers 14 puis un peu plus de 17, et le plateau suit. La PEP réglée est alors trop haute pour ce patient.",
+      "profil": "bpco",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 500,
+        "fr": 20,
+        "pep": 0,
+        "fio2": 35,
+        "debit": 70,
+        "pmax": 80
+      }
+    },
+    {
+      "titre": "Séparer pic et plateau",
+      "consigne": "Départ : poumon sain, sonde de 8 mm, débit 60 L/min. Note le pic (environ 24 cmH2O) et le plateau (environ 13). Remplace la sonde par une sonde de 6,5 mm : le pic monte vers 34 et la résistance passe d’environ 10 à 21 cmH2O/(L/s). Le plateau et la compliance ne bougent pas.",
+      "profil": "sain",
+      "patient": {
+        "sondeID": 8
+      },
+      "reglages": {
+        "mode": "VAC",
+        "vt": 500,
+        "fr": 14,
+        "pep": 5,
+        "fio2": 40,
+        "debit": 60
+      }
+    }
+  ]
+}

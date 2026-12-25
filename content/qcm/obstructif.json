@@ -1,0 +1,420 @@
+[
+  {
+    "id": "obstructif-01",
+    "cours": "obstructif",
+    "theme": "Hyperinflation dynamique",
+    "niveau": 1,
+    "question": "Un patient obstructif est ventilé en volume contrôlé, passif. Quels éléments augmentent son hyperinflation dynamique ?",
+    "propositions": [
+      {
+        "t": "Une constante de temps expiratoire longue",
+        "v": true,
+        "e": "La constante de temps est le produit de la résistance par la compliance. Plus elle est longue, plus la vidange est lente et plus il reste de gaz piégé au début du cycle suivant."
+      },
+      {
+        "t": "Une ventilation minute élevée",
+        "v": true,
+        "e": "C’est le déterminant réglable le plus puissant. Augmenter le volume courant ou la fréquence augmente le gaz à expirer ou réduit le temps disponible pour le faire."
+      },
+      {
+        "t": "Un débit d’insufflation plus élevé, à volume courant et fréquence constants",
+        "v": false,
+        "e": "C’est l’inverse. Un débit plus élevé raccourcit l’insufflation, donc allonge un peu l’expiration. Le gain reste modeste si la fréquence ne change pas."
+      },
+      {
+        "t": "Une perte du recul élastique liée à l’emphysème",
+        "v": true,
+        "e": "Un poumon très compliant se vide lentement car la pression motrice expiratoire est faible. L’emphysème allonge donc la constante de temps et favorise le collapsus des petites bronches à l’expiration."
+      },
+      {
+        "t": "Une sonde d’intubation de petit calibre",
+        "v": true,
+        "e": "La sonde ajoute sa résistance à celle des bronches pendant l’expiration. Une sonde trop fine ralentit la vidange et majore le piégeage."
+      }
+    ],
+    "explication": "L’hyperinflation dynamique apparaît quand le temps expiratoire ne suffit pas à vider le poumon. Trois groupes de facteurs s’additionnent : la quantité de gaz à expirer (volume courant), le temps disponible (fréquence, débit d’insufflation, pause) et la vitesse de vidange (résistance, compliance, limitation du débit expiratoire). La ventilation minute est le levier principal du clinicien. Le traitement bronchodilatateur agit sur la vitesse de vidange.",
+    "exemple": "Résistance expiratoire 20 cmH2O/L/s et compliance 80 mL/cmH2O : la constante de temps vaut 20 × 0,080 = 1,6 s. Il faut environ 3 constantes de temps, soit 4,8 s, pour expirer 95 % du volume courant. Avec une fréquence de 20/min, le cycle entier ne dure que 3 s.",
+    "source": "Hors cours. Effets du mode ventilatoire sur l’hyperinflation dans l’obstruction sévère, Am Rev Respir Dis 1987;136:872-879, DOI 10.1164/ajrccm/136.4.872",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-02",
+    "cours": "obstructif",
+    "theme": "Temps expiratoire",
+    "niveau": 3,
+    "question": "Patient obstructif passif en volume contrôlé : volume courant 480 mL, débit constant 60 L/min, fréquence 20/min, pas de pause. Sa constante de temps expiratoire est de 1,2 s. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Passer d’un rapport I/E de 1/5 à 1/7 en augmentant seulement le débit suffit à corriger le piégeage",
+        "v": false,
+        "e": "Le rapport change beaucoup, mais le temps expiratoire ne gagne que 0,12 s. C’est la durée absolue de l’expiration, exprimée en constantes de temps, qui compte."
+      },
+      {
+        "t": "Le temps expiratoire initial est d’environ 2,5 s",
+        "v": true,
+        "e": "Le temps d’insufflation vaut 0,48 L divisé par 1 L/s, soit 0,48 s. Le cycle dure 60/20 = 3 s. Il reste 2,52 s pour expirer."
+      },
+      {
+        "t": "Le temps expiratoire initial permet une vidange complète",
+        "v": false,
+        "e": "2,52 s ne représentent que 2,1 constantes de temps. Dans un modèle à un seul compartiment, il reste environ 12 % du volume à expirer, et davantage si le débit expiratoire est limité."
+      },
+      {
+        "t": "Augmenter le débit à 80 L/min allonge l’expiration d’environ 0,1 s",
+        "v": true,
+        "e": "Le temps d’insufflation passe de 0,48 à 0,36 s. L’expiration gagne 0,12 s, pour un cycle toujours égal à 3 s."
+      },
+      {
+        "t": "Abaisser la fréquence à 12/min allonge l’expiration de 2 s",
+        "v": true,
+        "e": "Le cycle passe de 3 à 5 s. L’insufflation dure toujours 0,48 s, donc l’expiration passe de 2,52 à 4,52 s."
+      }
+    ],
+    "explication": "Pour allonger l’expiration, baisser la fréquence est bien plus efficace qu’augmenter le débit. L’augmentation du débit garde un intérêt d’appoint et élève la pression de pointe sans élever la pression alvéolaire. Le rapport I/E est trompeur : il peut paraître excellent alors que le temps expiratoire reste insuffisant. Raisonne en secondes et en constantes de temps, puis vérifie le résultat sur la courbe de débit et sur la PEP totale.",
+    "exemple": "Fréquence 20, débit 60 L/min : expiration 2,52 s. Fréquence 20, débit 80 L/min : 2,64 s. Fréquence 12, débit 60 L/min : 4,52 s, soit 3,8 constantes de temps. Le volume résiduel théorique passe de 12 % à environ 2 %.",
+    "source": "Hors cours. Ventilation mécanique de l’asthme grave, Chest 2015;147:1671-1680, DOI 10.1378/chest.14-1733",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-03",
+    "cours": "obstructif",
+    "theme": "Mesure de la PEP intrinsèque",
+    "niveau": 1,
+    "question": "À propos de la PEP intrinsèque chez un patient intubé, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La PEP totale se lit au cours d’une pause télé-expiratoire chez un patient passif",
+        "v": true,
+        "e": "Quand les valves sont fermées et le débit nul, la pression des voies aériennes s’équilibre avec la pression alvéolaire moyenne. La PEP intrinsèque est la PEP totale moins la PEP réglée."
+      },
+      {
+        "t": "La PEP affichée en continu par le ventilateur renseigne sur le piégeage",
+        "v": false,
+        "e": "Tant que la valve expiratoire est ouverte, le ventilateur mesure la pression du circuit, donc la PEP réglée. Le piégeage reste invisible sans occlusion."
+      },
+      {
+        "t": "Un débit expiratoire non nul au début de l’insufflation suivante témoigne d’une vidange incomplète",
+        "v": true,
+        "e": "Si du gaz sort encore en fin d’expiration, la pression alvéolaire dépasse la PEP réglée. Ce signe fait le diagnostic mais ne donne pas la valeur de la PEP intrinsèque."
+      },
+      {
+        "t": "Dans l’asthme aigu grave, une PEP intrinsèque mesurée basse exclut une hyperinflation sévère",
+        "v": false,
+        "e": "Des bronches totalement fermées en fin d’expiration isolent des territoires très distendus que l’occlusion ne voit pas. Une pression de plateau élevée doit alors alerter."
+      },
+      {
+        "t": "Une contraction des muscles abdominaux pendant l’occlusion surestime la valeur mesurée",
+        "v": true,
+        "e": "L’expiration active augmente la pression alvéolaire sans lien avec un gaz piégé. La mesure n’est fiable que chez un patient relâché, ou corrigée par la pression gastrique."
+      }
+    ],
+    "explication": "La PEP intrinsèque se cherche, elle ne s’affiche pas. Regarde d’abord la courbe de débit expiratoire, puis fais une pause télé-expiratoire de quelques secondes chez un patient passif. La mesure donne une moyenne des territoires encore reliés aux voies aériennes. Dans l’asthme très sévère, la pression de plateau reflète mieux la distension.",
+    "exemple": "PEP réglée 5 cmH2O, pression en fin de pause expiratoire 12 cmH2O : la PEP intrinsèque est de 7 cmH2O. La pression motrice se calcule avec 12, et non avec 5.",
+    "source": "Hors cours. Mécanique respiratoire du patient ventilé, Respir Care 2014;59:1773-1794, DOI 10.4187/respcare.03410 ; PEP intrinsèque sous-estimée dans l’asthme grave, Crit Care Med 1996;24:541-546, DOI 10.1097/00003246-199603000-00028",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-04",
+    "cours": "obstructif",
+    "theme": "PEP externe et BPCO",
+    "niveau": 2,
+    "question": "Un patient atteint de BPCO, intubé, a une PEP intrinsèque de 10 cmH2O avec limitation du débit expiratoire. On discute une PEP externe. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Une PEP externe nettement inférieure à la PEP intrinsèque n’augmente habituellement pas le volume pulmonaire",
+        "v": true,
+        "e": "Quand le débit expiratoire est limité, la pression en aval du segment collabé ne modifie pas le débit tant qu’elle reste sous la pression critique. C’est l’image de la cascade."
+      },
+      {
+        "t": "En ventilation assistée, elle réduit l’effort nécessaire pour déclencher le ventilateur",
+        "v": true,
+        "e": "Le patient doit d’abord annuler sa PEP intrinsèque avant d’agir sur le trigger. La PEP externe réduit l’écart de pression à vaincre et donc le travail inspiratoire."
+      },
+      {
+        "t": "Elle accélère la vidange pulmonaire et remplace la baisse de la fréquence respiratoire",
+        "v": false,
+        "e": "Elle n’augmente pas le débit expiratoire dans la situation habituelle. Le traitement du piégeage reste la baisse de la ventilation minute et la bronchodilatation."
+      },
+      {
+        "t": "Un repère prudent est de ne pas dépasser 80 à 85 % de la PEP intrinsèque",
+        "v": true,
+        "e": "Dans une étude physiologique chez neuf patients BPCO passifs, l’hyperinflation s’aggravait au-delà d’environ 85 % de la PEP intrinsèque. Ce repère ne dispense pas de contrôler la réponse au lit du malade."
+      },
+      {
+        "t": "Une hausse de la pression de plateau après l’augmentation de PEP, à volume courant constant, doit faire revenir en arrière",
+        "v": true,
+        "e": "À volume courant constant, le plateau monte parce que le volume de fin d’expiration a augmenté. La PEP externe a alors dépassé la pression critique et aggrave la distension."
+      }
+    ],
+    "explication": "La PEP externe ne traite pas le piégeage. Elle compense la charge que la PEP intrinsèque impose aux muscles inspiratoires, ce qui sert surtout en ventilation assistée. Chez un patient passif, son intérêt est plus limité et la réponse varie d’un malade à l’autre. Procède par paliers de 2 cmH2O et suis la pression de plateau, la PEP totale et la pression artérielle.",
+    "exemple": "Simulateur, profil BPCO, fréquence 20/min, volume courant 500 mL. PEP 0 : PEP totale 11,6 cmH2O. PEP 4 : PEP totale toujours 11,6 et plateau inchangé à 19. PEP 12 : PEP totale 17,6 et plateau à 26 cmH2O.",
+    "source": "Hors cours. Effets physiologiques de la PEP dans la BPCO ventilée, Am Rev Respir Dis 1993;147:5-13, DOI 10.1164/ajrccm/147.1.5 ; réponses paradoxales à la PEP, Crit Care Med 2005;33:1519-1528, DOI 10.1097/01.ccm.0000168044.98844.30",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-05",
+    "cours": "obstructif",
+    "theme": "Réglages dans l’asthme aigu grave",
+    "niveau": 2,
+    "question": "Une femme de 29 ans, 166 cm (poids prédit 58 kg), vient d’être intubée pour un asthme aigu grave. Elle est profondément sédatée. Quels réglages initiaux sont adaptés ?",
+    "propositions": [
+      {
+        "t": "Une PEP de 10 cmH2O pour maintenir les bronches ouvertes",
+        "v": false,
+        "e": "Les recommandations françaises proposent une PEP basse, au plus 5 cmH2O, à la phase initiale. Une PEP élevée ajoute un risque de distension chez une patiente passive."
+      },
+      {
+        "t": "Un volume courant de 6 à 8 mL/kg de poids prédit, soit environ 350 à 460 mL",
+        "v": true,
+        "e": "Limiter le volume courant réduit le gaz à expirer et la pression de plateau. 6 × 58 = 348 mL et 8 × 58 = 464 mL."
+      },
+      {
+        "t": "Une ventilation minute augmentée jusqu’à obtenir une PaCO2 de 40 mmHg dans l’heure",
+        "v": false,
+        "e": "Normaliser la PaCO2 impose une ventilation minute élevée, qui aggrave le piégeage et expose au collapsus et au pneumothorax. On accepte une hypercapnie en l’absence de contre-indication."
+      },
+      {
+        "t": "Une fréquence basse, de l’ordre de 8 à 12/min",
+        "v": true,
+        "e": "C’est le moyen le plus efficace d’allonger l’expiration. Le chiffre exact s’ajuste ensuite sur la pression de plateau, la courbe de débit et le pH."
+      },
+      {
+        "t": "Un débit d’insufflation constant de 60 à 80 L/min",
+        "v": true,
+        "e": "Un débit élevé raccourcit l’insufflation. La pression de pointe augmente, mais elle est surtout résistive et ne reflète pas la distension alvéolaire."
+      }
+    ],
+    "explication": "La priorité est d’éviter la distension, pas de corriger la PaCO2. On associe un petit volume courant, une fréquence basse, un débit élevé et une PEP basse, avec une sédation profonde au début. L’objectif de sécurité est une pression de plateau inférieure à 30 cmH2O. L’humidificateur chauffant est préférable au filtre échangeur, car il réduit l’espace mort. Les bronchodilatateurs inhalés et les corticoïdes restent le traitement de fond de la crise.",
+    "exemple": "Volume courant 420 mL, fréquence 10/min, débit 80 L/min : l’insufflation dure environ 0,32 s pour un cycle de 6 s. Il reste près de 5,7 s pour expirer.",
+    "source": "Hors cours. Recommandations SFMU/SRLF/GFRUP sur l’exacerbation sévère d’asthme, Ann Intensive Care 2019;9:115, DOI 10.1186/s13613-019-0584-x",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-06",
+    "cours": "obstructif",
+    "theme": "Pression de pointe et pression de plateau",
+    "niveau": 3,
+    "question": "Asthme aigu grave, patiente passive, débit constant 60 L/min. Volume courant 420 mL, pression de pointe 62 cmH2O, plateau 22, PEP réglée 0, PEP totale 10 cmH2O. L’alarme de pression haute était à 40 cmH2O et interrompait chaque insufflation : elle vient d’être relevée pour faire ces mesures. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La résistance inspiratoire est d’environ 40 cmH2O/L/s",
+        "v": true,
+        "e": "Elle vaut (pression de pointe − plateau) / débit, soit (62 − 22) / 1 L/s = 40 cmH2O/L/s. Une valeur habituelle chez un adulte intubé est de l’ordre de 10 à 15."
+      },
+      {
+        "t": "La compliance du système respiratoire est de 19 mL/cmH2O",
+        "v": false,
+        "e": "Ce calcul oublie la PEP intrinsèque. La pression motrice est 22 − 10 = 12 cmH2O, et la compliance vaut 420 / 12 = 35 mL/cmH2O."
+      },
+      {
+        "t": "Il faut baisser le débit à 30 L/min pour ramener la pression de pointe sous 40 cmH2O",
+        "v": false,
+        "e": "Le temps d’insufflation doublerait et l’expiration serait raccourcie, ce qui majore le piégeage. On ne traite pas la pression de pointe mais la distension."
+      },
+      {
+        "t": "Le seuil d’alarme doit rester au-dessus de la pression de pointe, en surveillant le plateau",
+        "v": true,
+        "e": "Avec un seuil à 40 cmH2O, l’insufflation est interrompue et la patiente ne reçoit qu’une partie du volume courant. Le relèvement n’est acceptable que si le plateau reste bas et contrôlé."
+      },
+      {
+        "t": "Les alvéoles sont exposées à 62 cmH2O en fin d’insufflation",
+        "v": false,
+        "e": "Une grande partie de cette pression est dissipée dans la sonde et les bronches. La pression alvéolaire moyenne est mieux estimée par le plateau, ici 22 cmH2O."
+      }
+    ],
+    "explication": "Un grand écart entre pointe et plateau traduit une résistance élevée. Dans l’asthme, une pression de pointe de 60 cmH2O peut coexister avec un plateau acceptable. La décision se fonde sur le plateau, la PEP totale et l’état hémodynamique. Pense à utiliser la PEP totale dans tout calcul de pression motrice chez l’obstructif.",
+    "exemple": "Vérification : 62 = part résistive 40 + part élastique 12 + PEP totale 10. L’erreur qui consiste à prendre une PEP de 0 donnerait une pression motrice de 22 cmH2O et ferait croire à un poumon rigide.",
+    "source": "Hors cours. Ventilation mécanique de l’asthme grave, Chest 2015;147:1671-1680, DOI 10.1378/chest.14-1733 ; Respir Care 2014;59:1773-1794, DOI 10.4187/respcare.03410",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-07",
+    "cours": "obstructif",
+    "theme": "Collapsus et déventilation",
+    "niveau": 2,
+    "question": "Dix minutes après l’intubation d’un patient BPCO ventilé au ballon à un rythme rapide, la pression artérielle chute à 60/35 mmHg. Le thorax est distendu, les deux champs pulmonaires sont ventilés faiblement et de façon symétrique. Quelles mesures sont adaptées en premier ?",
+    "propositions": [
+      {
+        "t": "Augmenter la PEP à 10 cmH2O pour lever l’obstruction",
+        "v": false,
+        "e": "Ajouter une pression intrathoracique chez un patient distendu réduit encore le retour veineux. Le collapsus peut s’aggraver jusqu’à l’arrêt circulatoire."
+      },
+      {
+        "t": "Injecter un bolus de propofol pour adapter le patient",
+        "v": false,
+        "e": "Le propofol est vasodilatateur et déprime la circulation. Il aggraverait un collapsus déjà présent. L’adaptation se discute après restauration de la pression artérielle."
+      },
+      {
+        "t": "Déconnecter la sonde et laisser expirer quelques dizaines de secondes sous surveillance",
+        "v": true,
+        "e": "La déconnexion laisse sortir le gaz piégé, la pression intrathoracique baisse et le retour veineux remonte. Une amélioration rapide de la pression artérielle a une valeur diagnostique."
+      },
+      {
+        "t": "Accélérer la ventilation au ballon pour corriger l’hypercapnie",
+        "v": false,
+        "e": "Augmenter la fréquence réduit le temps expiratoire et aggrave la cause du collapsus. Il faut au contraire ventiler lentement, avec de petits volumes."
+      },
+      {
+        "t": "Attendre la radiographie de thorax avant toute action",
+        "v": false,
+        "e": "Le patient est en pré-arrêt et le geste utile est immédiat et sans matériel. L’imagerie, ou mieux l’échographie au lit, vient ensuite si la pression ne remonte pas."
+      }
+    ],
+    "explication": "Un collapsus après intubation d’un obstructif évoque d’abord une hyperinflation dynamique. La déconnexion est à la fois un test et un traitement. On garde la main sur le pouls et on surveille la SpO2, puis on reprend à basse fréquence. Si la pression ne remonte pas en moins d’une minute environ, cherche un pneumothorax compressif, une hypovolémie démasquée, un effet des hypnotiques ou une autre cause de choc. Le remplissage vasculaire est souvent utile en parallèle.",
+    "exemple": "Pression artérielle 60/35 mmHg. Après 30 s de déconnexion, un long souffle expiratoire est perçu et la pression remonte à 95/55 mmHg. On reprend avec 420 mL, 10/min, PEP basse, puis on mesure la PEP totale.",
+    "source": "Hors cours. Ventilation mécanique de l’asthme grave, Chest 2015;147:1671-1680, DOI 10.1378/chest.14-1733 ; Am Rev Respir Dis 1987;136:872-879, DOI 10.1164/ajrccm/136.4.872",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-08",
+    "cours": "obstructif",
+    "theme": "VNI et maladie obstructive",
+    "niveau": 1,
+    "question": "À propos de la ventilation non invasive (VNI) et de l’oxygénation dans les maladies obstructives décompensées, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Un pH inférieur à 7,25 contre-indique la VNI chez un patient BPCO",
+        "v": false,
+        "e": "Un pH très bas augmente le risque d’échec, mais n’interdit pas un essai. Il impose un lieu de surveillance où l’intubation est immédiatement possible."
+      },
+      {
+        "t": "Dans la décompensation de BPCO, une VNI à deux niveaux de pression est recommandée si le pH est ≤ 7,35 avec hypercapnie malgré un traitement optimal",
+        "v": true,
+        "e": "C’est l’indication la mieux démontrée de la VNI, avec moins d’intubations et une mortalité plus faible. L’aide inspiratoire décharge les muscles et la PEP compense une partie de la PEP intrinsèque."
+      },
+      {
+        "t": "La VNI est recommandée chez le patient BPCO hypercapnique dont le pH est normal, pour prévenir l’acidose",
+        "v": false,
+        "e": "Les recommandations européennes et américaines suggèrent de ne pas l’utiliser en l’absence d’acidose. L’oxygène titré et le traitement médical suffisent dans cette situation."
+      },
+      {
+        "t": "Les données sont aussi solides dans l’asthme aigu grave que dans la BPCO",
+        "v": false,
+        "e": "Les essais dans l’asthme sont petits. Les experts français n’ont pas pu recommander la VNI dans l’asthme aigu grave. Si elle est tentée, elle ne doit pas retarder l’intubation."
+      },
+      {
+        "t": "Une cible de SpO2 de 88 à 92 % est adaptée à la décompensation de BPCO",
+        "v": true,
+        "e": "Un excès d’oxygène aggrave l’hypercapnie, par altération des rapports ventilation-perfusion, effet Haldane et baisse de la commande chez certains patients. Cette cible limite ce risque."
+      }
+    ],
+    "explication": "Dans la BPCO décompensée, la VNI s’adresse à l’acidose respiratoire. L’efficacité se juge tôt : pH, PaCO2, fréquence respiratoire et conscience après 1 à 2 heures de VNI bien conduite. L’absence d’amélioration fait revoir le masque, les fuites, les réglages, puis discuter l’intubation. Dans l’asthme, la place de la VNI n’est pas établie.",
+    "exemple": "BPCO, pH 7,29, PaCO2 68 mmHg, 28/min. VNI avec aide 12 et PEP 5 cmH2O. À 1 h 30 : pH 7,34, PaCO2 60 mmHg, 22/min. L’évolution est favorable et la VNI est poursuivie par séances.",
+    "source": "Hors cours. Recommandations ERS/ATS sur la VNI, Eur Respir J 2017;50:1602426, DOI 10.1183/13993003.02426-2016 ; recommandations SFMU/SRLF asthme 2019, DOI 10.1186/s13613-019-0584-x ; BTS oxygène 2017, DOI 10.1136/thoraxjnl-2016-209729",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-09",
+    "cours": "obstructif",
+    "theme": "Hypercapnie permissive",
+    "niveau": 2,
+    "question": "Asthme aigu grave ventilé avec une fréquence de 10/min. Plateau 26 cmH2O, pH 7,22, PaCO2 65 mmHg, hémodynamique stable. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "On peut poursuivre la même stratégie, car cette acidose respiratoire est généralement tolérée",
+        "v": true,
+        "e": "Un pH de l’ordre de 7,20 est le plus souvent accepté si le patient est sédaté, oxygéné et stable. La distension est plus dangereuse que cette hypercapnie."
+      },
+      {
+        "t": "Une hypertension intracrânienne associée changerait la décision",
+        "v": true,
+        "e": "L’hypercapnie dilate les vaisseaux cérébraux, augmente le volume sanguin cérébral et la pression intracrânienne. L’œdème cérébral et le traumatisme crânien sont des contre-indications classiques."
+      },
+      {
+        "t": "L’hypercapnie diminue la postcharge du ventricule droit",
+        "v": false,
+        "e": "L’acidose hypercapnique favorise la vasoconstriction pulmonaire et augmente la postcharge droite. Une insuffisance ventriculaire droite limite donc la tolérance."
+      },
+      {
+        "t": "Le bicarbonate de sodium doit être perfusé systématiquement sous 7,30",
+        "v": false,
+        "e": "Aucun bénéfice clinique n’est démontré et le bicarbonate produit du CO2 à éliminer. Il se discute au cas par cas dans les acidoses extrêmes."
+      },
+      {
+        "t": "Remplacer le filtre échangeur par un humidificateur chauffant peut abaisser la PaCO2 sans modifier les réglages",
+        "v": true,
+        "e": "Le filtre ajoute plusieurs dizaines de millilitres d’espace mort instrumental. Le supprimer augmente la ventilation alvéolaire à volume courant constant."
+      }
+    ],
+    "explication": "L’hypercapnie permissive est la conséquence acceptée d’une ventilation qui protège de la distension. On fixe une limite de pH, souvent autour de 7,20, plutôt qu’une limite de PaCO2. Avant d’augmenter la fréquence, réduis l’espace mort, la fièvre et l’activité musculaire, et traite le bronchospasme. Si l’acidose reste menaçante malgré ces mesures, une épuration extracorporelle se discute avec un centre expert.",
+    "exemple": "Volume courant 420 mL, filtre échangeur de 80 mL. On déduit aussi environ 130 mL d’espace mort du patient, anatomique et alvéolaire. Le retrait du filtre fait passer le volume utile de 210 à près de 290 mL par cycle, à distension identique.",
+    "source": "Hors cours. Recommandations SFMU/SRLF/GFRUP asthme 2019, Ann Intensive Care 2019;9:115, DOI 10.1186/s13613-019-0584-x",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-10",
+    "cours": "obstructif",
+    "theme": "Alcalose post-hypercapnique",
+    "niveau": 3,
+    "question": "Un patient BPCO a une PaCO2 habituelle de 62 mmHg et des bicarbonates de 34 mmol/L. Il est intubé avec un pH à 7,22 et une PaCO2 à 90 mmHg. Une heure plus tard, la PaCO2 est à 40 mmHg et les bicarbonates sont à 34 mmol/L. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Une PaCO2 à 40 mmHg était le bon objectif pour ce patient",
+        "v": false,
+        "e": "L’objectif est le pH, pas une PaCO2 normale. Il faut viser progressivement sa PaCO2 habituelle, ici proche de 60 mmHg, avec un pH autour de 7,35 à 7,40."
+      },
+      {
+        "t": "Le pH attendu est proche de 7,54",
+        "v": true,
+        "e": "pH = 6,1 + log(34 / (0,0307 × 40)) = 7,54. Les bicarbonates, retenus par le rein depuis des mois, ne s’éliminent pas en une heure."
+      },
+      {
+        "t": "Il faut augmenter encore la ventilation minute pour éliminer le CO2 résiduel",
+        "v": false,
+        "e": "Il faut au contraire réduire la ventilation minute, en baissant d’abord la fréquence. Cela corrige l’alcalose et réduit aussi le piégeage."
+      },
+      {
+        "t": "L’alcalose facilite la libération de l’oxygène aux tissus",
+        "v": false,
+        "e": "L’alcalose déplace la courbe de dissociation vers la gauche. L’hémoglobine retient davantage l’oxygène et la libération tissulaire est moins bonne."
+      },
+      {
+        "t": "Cette alcalose peut déprimer la commande ventilatoire et gêner le sevrage",
+        "v": true,
+        "e": "La baisse des ions H+ diminue la stimulation des centres respiratoires et favorise apnées et hypoventilation. Dans une étude rétrospective, elle était associée à une dépendance ventilatoire plus fréquente."
+      }
+    ],
+    "explication": "Chez un hypercapnique chronique, normaliser la PaCO2 crée une alcalose métabolique démasquée. Ses effets possibles sont une hypokaliémie, des arythmies, des convulsions, une vasoconstriction cérébrale et un retard de sevrage. Les bicarbonates d’entrée renseignent sur la PaCO2 habituelle. La correction passe par une ventilation minute plus basse, puis par la correction des déficits en chlore, en potassium et en volume.",
+    "exemple": "Avec les mêmes bicarbonates à 34 mmol/L, une PaCO2 de 62 mmHg donne un pH de 7,35. À 90 mmHg, avec 37 mmol/L, on retrouve le pH d’entrée de 7,22 à 7,23.",
+    "source": "Hors cours. Alcalose post-hypercapnique et dépendance ventilatoire, COPD 2009;6:437-440, DOI 10.3109/15412550903341448 ; recommandations BTS/ICS sur l’insuffisance respiratoire hypercapnique, Thorax 2016;71(Suppl 2):ii1-35, DOI 10.1136/thoraxjnl-2015-208209",
+    "horsCours": true
+  },
+  {
+    "id": "obstructif-11",
+    "cours": "obstructif",
+    "theme": "Surveillance de l’hyperinflation",
+    "niveau": 2,
+    "question": "Asthme aigu grave, patient passif, volume courant et PEP constants. La fréquence passe de 18 à 12/min. Le plateau baisse de 26 à 23 cmH2O et la pression de pointe reste à 66 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La baisse du plateau traduit une diminution du volume de fin d’expiration",
+        "v": true,
+        "e": "À volume courant et compliance constants, le plateau ne dépend plus que de la PEP totale. Sa baisse signifie que du gaz piégé a été expiré."
+      },
+      {
+        "t": "La stabilité de la pression de pointe prouve que la manœuvre a échoué",
+        "v": false,
+        "e": "La pression de pointe dépend surtout de la résistance et du débit. Elle suit mal les variations d’hyperinflation, comme l’ont montré les mesures faites chez des asthmatiques."
+      },
+      {
+        "t": "Augmenter le volume courant améliorerait la vidange",
+        "v": false,
+        "e": "Un volume courant plus grand augmente le gaz à expirer et le volume de fin d’insufflation. La distension augmenterait, malgré un débit expiratoire initial plus élevé."
+      },
+      {
+        "t": "Chaque seconde d’expiration ajoutée ensuite apporte un bénéfice plus faible",
+        "v": true,
+        "e": "Le débit expiratoire décroît au cours de l’expiration. À très basse fréquence, le débit de fin d’expiration est minime et le gain supplémentaire devient faible."
+      },
+      {
+        "t": "Prolonger une curarisation continue avec des corticoïdes expose à une faiblesse musculaire acquise",
+        "v": true,
+        "e": "Dans une cohorte d’asthmatiques ventilés sous corticoïdes, la faiblesse touchait surtout ceux qui étaient curarisés plus de 24 h. Le curare se réserve aux formes les plus graves et s’arrête tôt."
+      }
+    ],
+    "explication": "À volume courant et PEP fixes, le plateau est le témoin le plus simple de l’hyperinflation. On le suit après chaque changement de fréquence, de PEP ou après une nébulisation. La pression de pointe surveille plutôt la résistance. L’essentiel du bénéfice est obtenu en passant d’une fréquence élevée à 10 ou 12/min. Descendre encore coûte de la ventilation alvéolaire pour un gain modeste.",
+    "exemple": "Étude chez 12 asthmatiques ventilés : de 18 à 12/min, le plateau baisse d’environ 2 cmH2O pour 1,7 s d’expiration en plus. De 12 à 6/min, il baisse encore d’environ 2 cmH2O, mais il faut 5 s de plus. La pression de pointe n’a pas changé.",
+    "source": "Hors cours. Allongement du temps expiratoire dans l’asthme grave, Crit Care Med 2004;32:1542-1545, DOI 10.1097/01.ccm.0000130993.43076.20 ; faiblesse musculaire après curares, Am J Respir Crit Care Med 1996;153:1686-1690, DOI 10.1164/ajrccm.153.5.8630621",
+    "horsCours": true
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "id": "vili-01",
+    "cours": "vili",
+    "theme": "Mécanismes",
+    "niveau": 1,
+    "question": "À propos des mécanismes des lésions pulmonaires induites par la ventilation (VILI), quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le biotrauma désigne une infection pulmonaire favorisée par la sonde d'intubation.",
+        "v": false,
+        "e": "Le biotrauma est la réponse inflammatoire déclenchée par l'agression mécanique du poumon : libération de médiateurs, augmentation de la perméabilité, œdème. L'infection liée à la sonde est la pneumonie acquise sous ventilation, une complication différente."
+      },
+      {
+        "t": "Les lésions résultent de l'interaction entre les contraintes délivrées par le ventilateur et l'état du parenchyme.",
+        "v": true,
+        "e": "Le même réglage peut être anodin pour un poumon sain et lésionnel pour un poumon de SDRA, dont le volume aéré est petit et mal réparti. Il faut donc raisonner sur le couple réglage et poumon."
+      },
+      {
+        "t": "En décubitus dorsal, les régions postérieures sont les plus exposées à l'atélectrauma.",
+        "v": true,
+        "e": "Le poids du poumon œdémateux comprime les zones dépendantes. Ces unités se ferment en fin d'expiration et peuvent se rouvrir à l'insufflation suivante, ce qui crée des forces de cisaillement répétées."
+      },
+      {
+        "t": "Un poumon sain au départ est à l'abri des VILI, même avec de très grands volumes courants.",
+        "v": false,
+        "e": "Chez l'animal à poumons sains, quelques minutes de ventilation à très grand volume suffisent à créer un œdème de perméabilité. Un poumon sain tolère mieux la ventilation, mais il reste vulnérable."
+      },
+      {
+        "t": "En décubitus dorsal, les régions antérieures sont les plus exposées à la surdistension en fin d'inspiration.",
+        "v": true,
+        "e": "Les zones non dépendantes restent aérées et compliantes : elles reçoivent l'essentiel du volume courant. La contrainte y est maximale en fin d'insufflation."
+      }
+    ],
+    "explication": "Quatre mécanismes s'additionnent : le volotrauma ou barotrauma (trop de distension), l'atélectrauma (ouverture et fermeture répétées), l'excès de stress et de strain, puis le biotrauma, qui est la conséquence inflammatoire des trois premiers. Les régions antérieures et postérieures ont des besoins opposés. En avant, il faut limiter la distension de fin d'inspiration. En arrière, il faut limiter la fermeture de fin d'expiration. Tout réglage est donc un compromis entre ces deux objectifs.",
+    "exemple": "Dans un SDRA où seule la moitié antérieure du poumon est aérée, un volume courant de 420 mL se répartit dans cette moitié. Ces alvéoles reçoivent alors à peu près ce qu'elles recevraient avec 840 mL dans un poumon entièrement aéré.",
+    "source": "Cours Déterminants du VILI, p. 3, 18-19",
+    "horsCours": false
+  },
+  {
+    "id": "vili-02",
+    "cours": "vili",
+    "theme": "Baby lung",
+    "niveau": 1,
+    "question": "Le poumon d'un patient atteint de SDRA est décrit comme un « baby lung ». Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La baisse de compliance du système respiratoire reflète surtout la réduction du volume de poumon aéré.",
+        "v": true,
+        "e": "La compliance est à peu près proportionnelle au pourcentage de poumon encore aéré. Peu d'unités ouvertes accueillent peu de volume pour une pression donnée, même si chacune a des propriétés élastiques proches de la normale."
+      },
+      {
+        "t": "Au scanner, l'atteinte est homogène : toutes les régions ont la même densité.",
+        "v": false,
+        "e": "L'histogramme de densité montre au contraire deux populations : des zones proches de la normale et des zones sans air. La radiographie, qui superpose les plans, donne une fausse impression d'atteinte uniforme."
+      },
+      {
+        "t": "Le poumon restant est uniformément rigide, ce qui justifie de l'insuffler avec un grand volume.",
+        "v": false,
+        "e": "Le poumon de SDRA est surtout petit. L'insuffler avec un grand volume concentre la déformation sur les unités encore ouvertes, ce qui est précisément le mécanisme du volotrauma."
+      },
+      {
+        "t": "Une région dont la densité est proche de 0 unité Hounsfield n'est plus aérée.",
+        "v": true,
+        "e": "Une densité proche de celle de l'eau traduit un tissu rempli de liquide ou collabé. La limite usuelle du compartiment non aéré est de −100 unités Hounsfield. Le poumon normalement aéré se situe entre −900 et −500."
+      },
+      {
+        "t": "Une compliance de 25 mL/cmH2O signe à elle seule une anomalie de la paroi thoracique.",
+        "v": false,
+        "e": "La compliance du système respiratoire additionne les effets du poumon et de la paroi. Dans le SDRA, la cause habituelle est la perte de poumon aéré. Pour attribuer l'anomalie à la paroi, il faut une mesure de pression œsophagienne."
+      }
+    ],
+    "explication": "La compliance statique se lit comme une mesure indirecte de la taille du poumon aéré. Ce poumon est petit et inhomogène, et non pas globalement rigide. Cette idée change la prescription : le volume courant doit être adapté à un petit poumon, et la pression motrice (volume courant divisé par la compliance) devient un indicateur de la déformation imposée.",
+    "exemple": "Ordre de grandeur : un adulte ventilé a une compliance d'environ 60 mL/cmH2O à poumons sains. Une compliance à 25 suggère qu'environ 25/60, soit 42 % du poumon, reste accessible au gaz. Insuffler 420 mL dans ce poumon équivaut à insuffler environ 1 000 mL dans un poumon entier, soit plus de 14 mL/kg pour un poids prédit de 70 kg.",
+    "source": "Cours Déterminants du VILI, p. 5-7, 10",
+    "horsCours": false
+  },
+  {
+    "id": "vili-03",
+    "cours": "vili",
+    "theme": "Objectifs de protection",
+    "niveau": 1,
+    "question": "Un patient de 175 cm est ventilé de façon passive pour un SDRA modéré. Quels objectifs de réglage correspondent à une ventilation protectrice ?",
+    "propositions": [
+      {
+        "t": "Une pression de plateau inférieure ou égale à 30 cmH2O.",
+        "v": true,
+        "e": "La pression de plateau estime la pression alvéolaire de fin d'inspiration. Dans les données observationnelles, le risque de décès augmente nettement au voisinage de 30 cmH2O. C'est une limite haute, pas une garantie de sécurité."
+      },
+      {
+        "t": "Un stress index compris entre 0,9 et 1,1.",
+        "v": true,
+        "e": "Dans cette zone, la pression monte de façon linéaire à débit constant : la compliance reste stable pendant l'insufflation. Au-dessous de 0,9, on suspecte un recrutement courant, et au-dessus de 1,1 une surdistension courante."
+      },
+      {
+        "t": "Un volume courant de 6 mL par kilogramme de poids mesuré à l'admission.",
+        "v": false,
+        "e": "Le poids de référence est le poids prédit par la taille. Le poids mesuré intègre la masse grasse et les œdèmes, qui ne modifient pas la taille des poumons."
+      },
+      {
+        "t": "Une pression motrice inférieure à 15 cmH2O.",
+        "v": true,
+        "e": "La pression motrice rapporte le volume courant à la compliance, donc à la taille du poumon aéré. Un seuil autour de 15 cmH2O est retenu en pratique, à partir de données observationnelles et d'analyses secondaires d'essais."
+      },
+      {
+        "t": "Une fréquence respiratoire augmentée autant que nécessaire pour ramener la PaCO2 à 40 mmHg.",
+        "v": false,
+        "e": "La fréquence multiplie l'énergie transmise au poumon à chaque minute et elle est associée à la mortalité dans l'étude LUNG SAFE. Une hypercapnie modérée est préférable à une fréquence très élevée, sauf contre-indication comme une hypertension intracrânienne."
+      }
+    ],
+    "explication": "Les objectifs applicables à tous sont : 6 mL/kg de poids prédit, plateau à 30 au plus, pression motrice sous 15, stress index entre 0,9 et 1,1, fréquence respiratoire limitée. Les cibles de pression transpulmonaire ou de puissance mécanique relèvent d'un niveau plus avancé et leurs seuils restent discutés.",
+    "exemple": "Homme de 175 cm : poids prédit = 50 + 0,91 × (175 − 152,4) = 70,6 kg. Volume courant initial = 6 × 70,6 = 423 mL. Avec un poids mesuré de 95 kg, l'erreur classique donnerait 570 mL, soit 8,1 mL/kg de poids prédit.",
+    "source": "Cours Déterminants du VILI, p. 21-24, 37, 45, 51, 62",
+    "horsCours": false
+  },
+  {
+    "id": "vili-04",
+    "cours": "vili",
+    "theme": "Efforts et curares",
+    "niveau": 1,
+    "question": "À propos des efforts inspiratoires et de la curarisation au cours du SDRA, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Supprimer tout effort inspiratoire est bénéfique à tous les stades de la maladie.",
+        "v": false,
+        "e": "L'effet dépend de la gravité. Des efforts modérés semblent acceptables, voire utiles, quand les lésions sont modérées ou en voie de guérison. Une suppression prolongée expose à l'atrophie du diaphragme et à une sédation plus lourde."
+      },
+      {
+        "t": "Des efforts intenses peuvent aggraver les lésions même si les pressions affichées par le ventilateur sont acceptables.",
+        "v": true,
+        "e": "La pression distendant le poumon est la somme de ce que fait le ventilateur et de ce que font les muscles. Un effort intense abaisse la pression pleurale, augmente la pression transpulmonaire et étire surtout les régions dépendantes."
+      },
+      {
+        "t": "Les essais ACURASYS et ROSE ont tous deux montré une baisse de mortalité sous cisatracurium.",
+        "v": false,
+        "e": "ACURASYS (2010) a montré un bénéfice de survie à 90 jours après ajustement. ROSE (2019), avec 1 006 patients et une sédation plus légère dans le groupe témoin, n'a pas retrouvé de différence de mortalité."
+      },
+      {
+        "t": "À la phase aiguë d'un SDRA sévère, limiter les efforts intenses est un objectif raisonnable.",
+        "v": true,
+        "e": "C'est à ce stade que le poumon aéré est le plus petit et le plus vulnérable. Les moyens sont le réglage du ventilateur, la sédation adaptée puis, si nécessaire, une curarisation courte avec réévaluation quotidienne."
+      },
+      {
+        "t": "Dans ACURASYS, la curarisation a augmenté la fréquence des barotraumatismes.",
+        "v": false,
+        "e": "C'est l'inverse : 5,1 % de barotraumatismes sous cisatracurium contre 11,7 % sous placebo. La suppression des efforts et des asynchronies limite les pics de pression transpulmonaire."
+      }
+    ],
+    "explication": "Le message n'est pas de curariser tous les patients. Les recommandations françaises de 2019 et nord-américaines de 2024 proposent des curares tôt et pour une durée courte dans les formes les plus hypoxémiques, avec un niveau de preuve faible. L'objectif est d'éviter les grands efforts quand le poumon est très atteint, puis de laisser revenir une activité musculaire modérée quand l'état s'améliore. Les deux grands essais sur les curares sont discordants, en partie parce que la sédation du groupe témoin et la pratique du décubitus ventral différaient.",
+    "exemple": "SDRA avec PaO2/FiO2 à 95 mmHg, patient sédaté qui déclenche avec un tirage marqué et des doubles déclenchements : une curarisation de 24 à 48 heures se discute. Trois jours plus tard, PaO2/FiO2 à 210 mmHg et effort modéré : la poursuite des curares n'est plus justifiée.",
+    "source": "Cours Déterminants du VILI, p. 54, 56, 58-60",
+    "horsCours": false
+  },
+  {
+    "id": "vili-05",
+    "cours": "vili",
+    "theme": "Pression de plateau",
+    "niveau": 2,
+    "question": "Un patient en SDRA, en volume assisté-contrôlé, a une pression de plateau de 29 cmH2O et une PEP totale de 10 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression motrice est de 19 cmH2O et dépasse l'objectif usuel.",
+        "v": true,
+        "e": "Pression motrice = 29 − 10 = 19 cmH2O. Le plateau est sous 30, mais la déformation imposée à chaque cycle est probablement excessive pour ce poumon."
+      },
+      {
+        "t": "Un plateau inférieur à 30 cmH2O exclut une surdistension.",
+        "v": false,
+        "e": "Des études au scanner montrent une hyperinflation courante importante chez certains patients dont le plateau est compris entre 28 et 30 cmH2O. La limite de 30 réduit le risque, elle ne l'annule pas."
+      },
+      {
+        "t": "Si l'abdomen est sous tension, une partie de cette pression sert à déplacer la paroi thoracique et non à distendre le poumon.",
+        "v": true,
+        "e": "Une paroi rigide absorbe une part plus grande de la pression appliquée. À plateau égal, la pression transpulmonaire est plus faible et le poumon est moins distendu."
+      },
+      {
+        "t": "Si le patient fait des efforts inspiratoires intenses, la pression lue dans les voies aériennes sous-estime la distension du poumon.",
+        "v": true,
+        "e": "L'effort abaisse la pression pleurale. La différence entre pression alvéolaire et pression pleurale augmente alors, sans que la pression des voies aériennes le montre."
+      },
+      {
+        "t": "La mesure du plateau demande une pause inspiratoire avec un débit revenu à zéro.",
+        "v": true,
+        "e": "À débit nul, la composante résistive disparaît et la pression des voies aériennes s'équilibre avec la pression alvéolaire. Sans pause, on lit une pression qui inclut les résistances."
+      }
+    ],
+    "explication": "La pression de plateau est la première barrière contre le barotrauma, mais elle se lit toujours avec trois autres informations : la PEP totale (pour calculer la pression motrice), l'état de la paroi thoracique et la présence d'efforts. Un plateau de 29 peut correspondre à un poumon surdistendu chez un patient à paroi souple, et à un poumon peu distendu chez un patient obèse ou avec une hyperpression abdominale.",
+    "exemple": "Pour le patient de l'énoncé, le volume courant est de 420 mL : compliance = 420/19 = 22 mL/cmH2O. Le réduire à 330 mL donnerait une pression motrice proche de 330/22 = 15 cmH2O et un plateau proche de 25 cmH2O, si la compliance reste stable.",
+    "source": "Cours Déterminants du VILI, p. 12, 21-23, 28, 30, 57",
+    "horsCours": false
+  },
+  {
+    "id": "vili-06",
+    "cours": "vili",
+    "theme": "Stress index",
+    "niveau": 2,
+    "question": "Patient passif, volume contrôlé à débit constant. Sur la courbe de pression, la montée est de plus en plus raide au cours de l'insufflation (concavité vers le haut). Le stress index est calculé à 1,2. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Cet aspect évoque un recrutement d'alvéoles pendant l'insufflation.",
+        "v": false,
+        "e": "Le recrutement courant donne l'image inverse : la pente diminue au cours de l'insufflation, la concavité est tournée vers le bas et l'index est inférieur à 0,9."
+      },
+      {
+        "t": "La même analyse peut se faire en pression contrôlée.",
+        "v": false,
+        "e": "En pression contrôlée, la pression est imposée et le débit varie. Or la pente de pression ne traduit la compliance que si chaque intervalle de temps apporte le même volume, donc à débit constant."
+      },
+      {
+        "t": "La compliance diminue pendant l'insufflation.",
+        "v": true,
+        "e": "À débit constant, des volumes égaux arrivent dans des temps égaux. Si chaque nouveau volume exige une plus forte hausse de pression, c'est que la compliance se dégrade au cours du cycle."
+      },
+      {
+        "t": "La conduite logique est d'augmenter la PEP pour ouvrir davantage le poumon.",
+        "v": false,
+        "e": "L'index supérieur à 1,1 indique une surdistension courante. On réduit d'abord le volume courant, la PEP, ou les deux, puis on refait la mesure. Augmenter la PEP aggraverait la distension."
+      },
+      {
+        "t": "L'interprétation suppose que le patient ne fournit pas d'effort inspiratoire.",
+        "v": true,
+        "e": "Un effort creuse la courbe de pression et simule une concavité vers le haut. L'index calculé n'a alors plus de valeur mécanique."
+      }
+    ],
+    "explication": "Le stress index décrit la forme de la montée de pression selon l'équation : pression = a × temps^b + c, où b est l'index. Deux conditions sont obligatoires : débit constant et patient passif. Un index proche de 1 correspond à une droite. Au-dessus de 1,1, la compliance se dégrade (surdistension courante). Au-dessous de 0,9, elle s'améliore pendant le cycle (recrutement courant, donc risque d'atélectrauma).",
+    "exemple": "À mi-insufflation, la moitié du volume est entrée. Avec b = 1,2, la pression élastique n'a atteint que 0,5^1,2 = 44 % de sa hausse totale : la seconde moitié du volume coûte plus cher que la première. Avec b = 0,8, elle a déjà atteint 57 % : la seconde moitié entre plus facilement.",
+    "source": "Cours Déterminants du VILI, p. 13, 24, 37-38",
+    "horsCours": false
+  },
+  {
+    "id": "vili-07",
+    "cours": "vili",
+    "theme": "Volotrauma",
+    "niveau": 2,
+    "question": "Dans une expérience classique, des rats sont ventilés selon trois modalités : pression et volume élevés, pression élevée mais volume limité par un cerclage du thorax et de l'abdomen, pression négative autour du thorax (poumon d'acier) avec un volume élevé. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Les animaux ventilés à grand volume par pression négative développent un œdème pulmonaire.",
+        "v": true,
+        "e": "Leur pression des voies aériennes est basse, mais leur volume pulmonaire est élevé. L'œdème y était même le plus marqué des trois groupes."
+      },
+      {
+        "t": "Le cerclage du thorax protège en diminuant la pression pleurale.",
+        "v": false,
+        "e": "Le cerclage rigidifie la paroi, donc il augmente la pression pleurale pendant l'insufflation. C'est cette hausse qui limite la pression transpulmonaire et le volume insufflé."
+      },
+      {
+        "t": "Un patient à paroi rigide avec un plateau à 32 cmH2O peut avoir un poumon moins distendu qu'un patient à paroi souple avec un plateau à 28 cmH2O.",
+        "v": true,
+        "e": "La distension dépend de la part de pression transmise au poumon. Si cette part est de 50 % dans le premier cas et de 83 % dans le second, la pression transpulmonaire est de 16 cmH2O contre 23 cmH2O."
+      },
+      {
+        "t": "Les animaux à pression élevée et volume limité ont autant de lésions que ceux à pression et volume élevés.",
+        "v": false,
+        "e": "Leurs poumons ne différaient pas de ceux des témoins. Une pression élevée dans les voies aériennes n'est pas lésionnelle si elle ne distend pas le poumon."
+      },
+      {
+        "t": "Cette expérience désigne la distension du poumon, plus que la pression des voies aériennes, comme cause des lésions.",
+        "v": true,
+        "e": "Les deux groupes à grand volume sont lésés, quelle que soit la pression appliquée. Le terme de volotrauma vient de ce résultat."
+      }
+    ],
+    "explication": "La pression des voies aériennes n'est qu'une pression appliquée à l'ensemble poumon et paroi. Le déterminant des lésions est la pression transpulmonaire (alvéolaire moins pleurale) et le volume qu'elle engendre. Ce raisonnement explique pourquoi on peut tolérer un plateau un peu plus haut quand la paroi est rigide, et pourquoi un effort intense est dangereux malgré un plateau bas.",
+    "exemple": "Valeurs approximatives lues sur la figure pour l'eau pulmonaire : 7,0 mL/kg à pression et volume élevés, 8,7 mL/kg en pression négative à grand volume, 2,2 mL/kg à pression élevée et volume limité, contre 2,7 mL/kg chez les témoins. Dans la même étude, une PEP de 10 cmH2O réduisait nettement l'œdème.",
+    "source": "Cours Déterminants du VILI, p. 25, 28, 30 ; valeurs d'eau pulmonaire : cours VT et FR dans le SDRA, p. 3",
+    "horsCours": false
+  },
+  {
+    "id": "vili-08",
+    "cours": "vili",
+    "theme": "PL expiratoire",
+    "niveau": 2,
+    "question": "Patient obèse en SDRA, ventilé de façon passive et équipé d'une sonde œsophagienne. En fin d'expiration, la PEP totale est de 12 cmH2O et la pression œsophagienne de 17 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression transpulmonaire de fin d'expiration est de −5 cmH2O.",
+        "v": true,
+        "e": "Pression transpulmonaire expiratoire = PEP totale − pression œsophagienne = 12 − 17 = −5 cmH2O."
+      },
+      {
+        "t": "Cette valeur suggère un collapsus des régions dépendantes en fin d'expiration.",
+        "v": true,
+        "e": "Une pression transpulmonaire négative signifie que la pression autour de l'alvéole dépasse celle qui la maintient ouverte. Les unités proches de la sonde, plutôt dépendantes, tendent à se fermer."
+      },
+      {
+        "t": "Cette mesure renseigne aussi sur la surdistension des régions antérieures en fin d'inspiration.",
+        "v": false,
+        "e": "Pour les régions non dépendantes, on utilise la pression transpulmonaire de fin d'inspiration calculée par le rapport d'élastances : plateau × (élastance du poumon / élastance du système respiratoire)."
+      },
+      {
+        "t": "Un essai randomisé a démontré que viser 0 ± 2 cmH2O réduit la mortalité.",
+        "v": false,
+        "e": "Cette cible vient d'une réanalyse d'un essai, où la survie était meilleure entre −2 et +2 cmH2O qu'en dehors de cette zone. C'est une association. Le cours la présente avec un point d'interrogation."
+      },
+      {
+        "t": "Une PEP totale d'au moins 17 cmH2O serait nécessaire pour ramener cette pression vers 0.",
+        "v": true,
+        "e": "Il faut compenser l'écart de 5 cmH2O. En pratique il faut souvent un peu plus, parce que la pression œsophagienne monte aussi légèrement quand on augmente la PEP. On vérifie ensuite la tolérance hémodynamique et la pression motrice."
+      }
+    ],
+    "explication": "Chaque région a sa pression transpulmonaire. En fin d'expiration, la mesure directe (PEP totale moins pression œsophagienne) informe sur le risque de fermeture des zones dépendantes. En fin d'inspiration, la méthode du rapport d'élastances informe sur la distension des zones non dépendantes. L'obésité et l'hyperpression abdominale élèvent la pression pleurale : une PEP habituelle peut alors être insuffisante.",
+    "exemple": "Chez ce patient, la PEP est portée de 12 à 18 cmH2O. La pression œsophagienne passe à 18 : la pression transpulmonaire expiratoire est revenue à 0. Il reste à vérifier que la pression motrice n'a pas augmenté et que la pression artérielle est stable.",
+    "source": "Cours Déterminants du VILI, p. 15, 29, 39-40",
+    "horsCours": false
+  },
+  {
+    "id": "vili-09",
+    "cours": "vili",
+    "theme": "PEP et petit volume courant",
+    "niveau": 2,
+    "question": "Le volume courant d'un patient en SDRA modéré à sévère passe de 10 à 6 mL/kg de poids prédit, sans changer la PEP. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Selon les recommandations nord-américaines récentes, il faut associer une PEP élevée à des manœuvres de recrutement prolongées.",
+        "v": false,
+        "e": "Ces recommandations suggèrent une PEP plus élevée sans manœuvre de recrutement, et déconseillent fortement les manœuvres prolongées, qui exposent à des effets hémodynamiques et à un surcroît de risque."
+      },
+      {
+        "t": "À pression de plateau égale, 6 mL/kg avec une PEP plus haute recrute davantage que 10 mL/kg avec une PEP plus basse.",
+        "v": true,
+        "e": "Le petit volume courant laisse de la place sous la même pression de plateau pour monter la PEP. Le poumon reste mieux ouvert en fin d'expiration, et l'oxygénation est meilleure."
+      },
+      {
+        "t": "La stratégie de PEP élevée s'applique de la même façon au SDRA léger.",
+        "v": false,
+        "e": "La suggestion concerne le SDRA modéré à sévère. Dans la méta-analyse sur données individuelles de Briel, aucun bénéfice n'apparaissait quand PaO2/FiO2 dépassait 200 mmHg, avec même une tendance défavorable."
+      },
+      {
+        "t": "Cette réduction peut entraîner une perte de volume pulmonaire recruté.",
+        "v": true,
+        "e": "Une partie des unités était ouverte par la pression de fin d'inspiration du grand volume. Avec un plateau plus bas et une PEP inchangée, certaines ne s'ouvrent plus ou se referment."
+      },
+      {
+        "t": "La PaO2 permet à elle seule de juger que la nouvelle PEP protège le poumon.",
+        "v": false,
+        "e": "La PaO2 peut s'améliorer par baisse du débit cardiaque ou malgré une surdistension antérieure. Il faut regarder aussi la pression motrice, le stress index, l'hémodynamique et la PaCO2."
+      }
+    ],
+    "explication": "Réduire le volume courant protège de la surdistension mais favorise le dérecrutement. Après cette réduction, il faut donc réévaluer la PEP. Dans le SDRA modéré à sévère, une PEP plutôt haute est suggérée, avec un niveau de preuve faible à modéré et sans manœuvre de recrutement. Le bénéfice dépend du potentiel de recrutement du patient, qu'il faut tester.",
+    "exemple": "Dans une étude croisée chez 15 patients, trois réglages ont été comparés (valeurs lues sur la figure). À 6 mL/kg avec une PEP d'environ 10 : plateau 19, environ 165 mL recrutés. À 10 mL/kg avec la même PEP : plateau 23, environ 210 mL. À 6 mL/kg avec une PEP d'environ 14 : plateau 23 également, environ 385 mL recrutés.",
+    "source": "Cours Déterminants du VILI, p. 34-36",
+    "horsCours": false
+  },
+  {
+    "id": "vili-10",
+    "cours": "vili",
+    "theme": "Pression motrice",
+    "niveau": 2,
+    "question": "Volume contrôlé, patient passif : volume courant 420 mL, pression de plateau 28 cmH2O, PEP réglée 8 cmH2O, PEP totale 12 cmH2O à la pause expiratoire. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression motrice est de 16 cmH2O.",
+        "v": true,
+        "e": "Pression motrice = plateau − PEP totale = 28 − 12 = 16 cmH2O. C'est bien la PEP totale qui représente la pression alvéolaire au début de l'insufflation."
+      },
+      {
+        "t": "Il faut chercher la pression motrice la plus basse possible, quel qu'en soit le prix.",
+        "v": false,
+        "e": "Le cours recommande d'éviter 15 cmH2O et plus, pas de viser le minimum. En dessous de 10 à 12 cmH2O, le gain n'est pas démontré, et baisser encore le volume courant oblige à augmenter la fréquence."
+      },
+      {
+        "t": "Calculer avec la PEP réglée surestimerait la pression motrice de 4 cmH2O.",
+        "v": true,
+        "e": "On obtiendrait 28 − 8 = 20 cmH2O. L'erreur est égale à la PEP intrinsèque, ici 4 cmH2O. Elle conduit à sous-estimer la compliance : 21 au lieu de 26 mL/cmH2O."
+      },
+      {
+        "t": "La compliance statique est d'environ 26 mL/cmH2O.",
+        "v": true,
+        "e": "Compliance = 420/16 = 26 mL/cmH2O, ce qui évoque un poumon aéré très réduit."
+      },
+      {
+        "t": "À compliance constante, un volume courant de 360 mL laisserait la pression motrice au-dessus de 15 cmH2O.",
+        "v": false,
+        "e": "360/26,25 = 13,7 cmH2O : l'objectif serait atteint. Il faut ensuite contrôler la mesure, car la compliance peut changer si la réduction de volume entraîne un dérecrutement."
+      }
+    ],
+    "explication": "La pression motrice est le volume courant rapporté à la compliance, donc à la taille du poumon aéré. Elle reflète la déformation imposée à chaque cycle. Son calcul impose deux pauses : inspiratoire pour le plateau, expiratoire pour la PEP totale. L'objectif raisonnable est de rester sous 15 cmH2O. L'association entre pression motrice et mortalité vient d'analyses observationnelles, ce qui invite à ne pas en faire un but isolé.",
+    "exemple": "Ici, la PEP intrinsèque de 4 cmH2O est aussi une cible. Allonger l'expiration, par exemple en baissant la fréquence de 30 à 26 par minute, ou réduire le volume courant à 360 mL diminue à la fois le piégeage et la contrainte.",
+    "source": "Cours Déterminants du VILI, p. 11-12, 42-45",
+    "horsCours": false
+  },
+  {
+    "id": "vili-11",
+    "cours": "vili",
+    "theme": "PL inspiratoire et rapport d'élastances",
+    "niveau": 3,
+    "question": "SDRA, patient passif avec sonde œsophagienne. Volume courant 400 mL, plateau 28 cmH2O, PEP totale 10 cmH2O. La pression œsophagienne passe de 12 cmH2O en fin d'expiration à 16,5 cmH2O en fin d'inspiration. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le rapport entre l'élastance du poumon et celle du système respiratoire est de 0,75.",
+        "v": true,
+        "e": "Élastance du système respiratoire = 18/0,4 = 45 cmH2O/L. Élastance de paroi = 4,5/0,4 = 11,25 cmH2O/L. Élastance du poumon = 33,75 cmH2O/L. Le rapport est 33,75/45 = 0,75."
+      },
+      {
+        "t": "La pression transpulmonaire inspiratoire des régions non dépendantes est de 11,5 cmH2O.",
+        "v": false,
+        "e": "11,5 est la différence directe entre plateau et pression œsophagienne (28 − 16,5). Elle décrit plutôt les régions proches de la sonde et sous-estime la distension antérieure. Pour les régions non dépendantes, on calcule 28 × 0,75 = 21 cmH2O."
+      },
+      {
+        "t": "Si l'abdomen se mettait sous tension, ce rapport augmenterait.",
+        "v": false,
+        "e": "L'hyperpression abdominale rigidifie la paroi. L'élastance de paroi augmente, donc la part du poumon dans l'élastance totale diminue : le rapport baisse, et la pression transpulmonaire à plateau égal aussi."
+      },
+      {
+        "t": "La pression motrice transpulmonaire est de 13,5 cmH2O.",
+        "v": true,
+        "e": "Variation de pression transpulmonaire = pression motrice totale − variation œsophagienne = 18 − 4,5 = 13,5 cmH2O. Le repère de 12 cmH2O est dépassé, mais ce seuil reste discuté."
+      },
+      {
+        "t": "La pression transpulmonaire inspiratoire des régions non dépendantes est d'environ 21 cmH2O.",
+        "v": true,
+        "e": "Plateau × rapport d'élastances = 28 × 0,75 = 21 cmH2O. Les seuils proposés se situent entre 20 et 24 cmH2O environ. Le patient est donc proche de la limite malgré un plateau inférieur à 30."
+      }
+    ],
+    "explication": "Le rapport d'élastances donne la fraction de la pression appliquée qui sert réellement à distendre le poumon. Il se calcule avec les variations de pression pendant le cycle, qui sont plus fiables que les valeurs absolues de pression œsophagienne. Multiplié par le plateau, il estime la contrainte dans la région la plus exposée à la surdistension. Le même plateau peut donc être acceptable ou excessif selon le poumon et la paroi.",
+    "exemple": "Deux patients ont un plateau à 30 cmH2O et une élastance totale de 30 cmH2O/L. Le premier a un poumon à 25 et une paroi à 5 : rapport 0,83, pression transpulmonaire 25 cmH2O. Le second a un poumon à 15 et une paroi à 15 : rapport 0,50, pression transpulmonaire 15 cmH2O.",
+    "source": "Cours Déterminants du VILI, p. 15-16, 29-32",
+    "horsCours": false
+  },
+  {
+    "id": "vili-12",
+    "cours": "vili",
+    "theme": "Titration de la PEP",
+    "niveau": 3,
+    "question": "Patient passif, volume courant constant, débit constant. On baisse la PEP de 14 à 8 cmH2O. La pression motrice passe de 15 à 13 cmH2O et le stress index de 1,0 à 0,8. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La baisse de pression motrice prouve que le volume aéré en fin d'expiration a augmenté.",
+        "v": false,
+        "e": "En baissant la PEP, le volume aéré de fin d'expiration a au contraire toutes les chances d'avoir diminué. La pression motrice baisse pour une autre raison : des unités s'ouvrent pendant l'insufflation et accueillent une partie du volume."
+      },
+      {
+        "t": "Il faut conserver une PEP de 8 cmH2O puisque la pression motrice y est plus basse.",
+        "v": false,
+        "e": "Choisir la PEP sur la seule pression motrice est un raisonnement que le cours juge invalide. Ici, le gain apparent est payé par un recrutement courant, donc par un risque d'atélectrauma."
+      },
+      {
+        "t": "Le stress index à 0,8 montre une diminution de la surdistension.",
+        "v": false,
+        "e": "Une diminution de surdistension ferait passer l'index d'une valeur supérieure à 1,1 vers 1. À 14 cmH2O, l'index était déjà à 1,0 : il n'y avait pas de surdistension courante à corriger."
+      },
+      {
+        "t": "Comme la pression motrice est inférieure à 15 cmH2O, le réglage peut être considéré comme protecteur.",
+        "v": false,
+        "e": "Une pression motrice basse n'indique pas comment le volume se répartit. Un stress index à 0,8 signale des ouvertures et fermetures répétées, même avec une pression motrice de 13 cmH2O."
+      },
+      {
+        "t": "La baisse de pression motrice s'explique par l'apparition d'un recrutement courant.",
+        "v": true,
+        "e": "Le stress index inférieur à 0,9 indique que la compliance s'améliore pendant l'insufflation, donc que des unités s'ouvrent à chaque cycle. La compliance calculée paraît meilleure et la pression motrice baisse."
+      }
+    ],
+    "explication": "À volume courant constant, la pression motrice est le résultat de deux phénomènes opposés. Elle baisse si la surdistension diminue, ce qui est favorable, mais aussi si le recrutement courant augmente, ce qui est défavorable. Le chiffre seul ne permet pas de trancher. La forme de la courbe de pression (stress index), la réponse des gaz du sang ou une mesure du volume pulmonaire lèvent l'ambiguïté.",
+    "exemple": "Situation inverse : la PEP passe de 8 à 14 cmH2O, la pression motrice monte de 13 à 15 et le stress index passe de 0,8 à 1,0. La hausse de pression motrice traduit ici la disparition du recrutement courant. En revanche, si l'index passait de 1,0 à 1,2, la même hausse traduirait une surdistension et il faudrait redescendre.",
+    "source": "Cours Déterminants du VILI, p. 24, 37-38, 45-46",
+    "horsCours": false
+  },
+  {
+    "id": "vili-13",
+    "cours": "vili",
+    "theme": "Puissance mécanique",
+    "niveau": 3,
+    "question": "Volume contrôlé, débit constant, patient passif : volume courant 420 mL, fréquence 25/min, pression de crête 38 cmH2O, plateau 26 cmH2O, PEP totale 10 cmH2O. On utilise la formule : puissance = 0,098 × fréquence × volume courant (L) × (pression de crête − pression motrice/2). Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Abaisser la pression motrice de 1 cmH2O pèse autant que réduire la fréquence de 1 cycle par minute.",
+        "v": false,
+        "e": "Dans l'index simplifié 4 × pression motrice + fréquence, 1 cmH2O de pression motrice pèse autant que 4 cycles par minute. La pression motrice est donc le levier le plus puissant."
+      },
+      {
+        "t": "La puissance mécanique est d'environ 31 J/min.",
+        "v": true,
+        "e": "Pression motrice = 26 − 10 = 16 cmH2O. Puissance = 0,098 × 25 × 0,42 × (38 − 8) = 30,9 J/min."
+      },
+      {
+        "t": "Le volume courant n'intervient dans la puissance que de façon linéaire.",
+        "v": false,
+        "e": "Dans l'équation complète, le volume courant est au carré pour les termes élastique et résistif, et linéaire seulement pour le terme de PEP. Dans la formule de l'énoncé, cet effet est caché : la pression de crête et la pression motrice dépendent elles-mêmes du volume."
+      },
+      {
+        "t": "À pressions et volume inchangés, passer la fréquence de 25 à 20/min réduit la puissance de 20 %.",
+        "v": true,
+        "e": "La fréquence multiplie l'énergie de chaque cycle : 30,9 × 20/25 = 24,7 J/min. Si la baisse de fréquence réduit aussi une PEP intrinsèque, le gain est un peu supérieur."
+      },
+      {
+        "t": "Il existe un seuil de puissance validé par un essai randomisé pour régler le ventilateur.",
+        "v": false,
+        "e": "Aucun seuil n'est validé. Les liens entre puissance et mortalité viennent d'études observationnelles, et la valeur devrait en outre être rapportée à la taille du poumon aéré. Le cours classe cette question dans la recherche."
+      }
+    ],
+    "explication": "La puissance mécanique additionne toutes les sources d'énergie transmises au poumon en une minute : volume, pression motrice, résistances, PEP et fréquence. Elle rappelle surtout que la fréquence respiratoire n'est pas neutre. Une normalisation de la PaCO2 obtenue avec une fréquence très élevée se paie en énergie délivrée. En pratique, l'index 4 × pression motrice + fréquence se calcule de tête. Dans l'analyse de 4 549 patients dont il est issu, un modèle limité à la pression motrice et à la fréquence prédisait la mortalité aussi bien que la puissance mécanique.",
+    "exemple": "Énergie d'un cycle : 0,098 × 0,42 × 30 = 1,23 J. À 25 cycles par minute, on obtient 30,9 J/min. Index simplifié : 4 × 16 + 25 = 89. Si le volume courant passe à 340 mL avec une compliance de 26, la pression motrice est de 13 et l'index à la même fréquence tombe à 77.",
+    "source": "Cours Déterminants du VILI, p. 49-52, 62",
+    "horsCours": false
+  },
+  {
+    "id": "vili-14",
+    "cours": "vili",
+    "theme": "Effort inspiratoire et occlusion",
+    "niveau": 3,
+    "question": "Patient en SDRA, en aide inspiratoire : PEP 8 cmH2O, aide 10 cmH2O, pression de crête 18 cmH2O. Une occlusion télé-expiratoire montre une dépression maximale de 20 cmH2O. On utilise : pression musculaire = 0,75 × dépression ; pression transpulmonaire motrice dynamique = (crête − PEP) + 0,67 × dépression. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression musculaire est estimée à environ 15 cmH2O.",
+        "v": true,
+        "e": "0,75 × 20 = 15 cmH2O. Le facteur 0,75 tient compte du fait que les muscles développent moins de pression en se raccourcissant, pendant un cycle normal, que contre une valve fermée."
+      },
+      {
+        "t": "La pression transpulmonaire motrice dynamique estimée est d'environ 23 cmH2O et dépasse le repère proposé de 22 cmH2O.",
+        "v": true,
+        "e": "(18 − 8) + 0,67 × 20 = 23,4 cmH2O. Ce repère sert au dépistage d'une assistance ou d'un effort excessifs, pas à une mesure exacte."
+      },
+      {
+        "t": "Pendant l'inspiration, l'effort augmente la pression transmurale des capillaires pulmonaires.",
+        "v": true,
+        "e": "L'effort abaisse la pression pleurale, ce qui augmente l'écart de pression entre l'intérieur et l'extérieur du vaisseau. La filtration de liquide et l'œdème sont favorisés."
+      },
+      {
+        "t": "La pression de crête de 18 cmH2O assure que le poumon n'est pas trop distendu.",
+        "v": false,
+        "e": "La crête n'indique que ce que fait le ventilateur. Ici, les muscles ajoutent environ 13 cmH2O de distension, invisibles sur la courbe de pression."
+      },
+      {
+        "t": "L'effort dépasse la zone de 5 à 15 cmH2O proposée pour la dépression d'occlusion.",
+        "v": true,
+        "e": "Une dépression de 20 cmH2O indique un effort élevé. Les moyens de le réduire sont la correction d'une cause (douleur, fièvre, acidose, hypoxémie), l'adaptation de l'assistance, puis la sédation."
+      }
+    ],
+    "explication": "Le poumon reçoit la somme de deux pressions : celle du ventilateur et celle des muscles. En mode assisté, la pression affichée n'en montre que la partie visible. L'occlusion télé-expiratoire est simple, non invasive et répétable. Elle repère les efforts trop forts, mais aussi les efforts trop faibles, qui exposent à l'atrophie du diaphragme. Les formules de l'énoncé viennent de l'étude de Bertoni (2019) et ne sont pas détaillées dans les diapositives.",
+    "exemple": "Exemple du cours pour la pression transvasculaire. Patient passif : pression capillaire 12, pression pleurale +10, soit une différence de 2 cmH2O. Avec un effort intense : pression capillaire 8, pression pleurale −20, soit une différence de 28 cmH2O. La pression des voies aériennes est de 30 cmH2O dans les deux cas.",
+    "source": "Cours Déterminants du VILI, p. 54-58, 62",
+    "horsCours": false
+  }
+]

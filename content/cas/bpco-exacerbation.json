@@ -1,0 +1,97 @@
+{
+  "id": "bpco-exacerbation",
+  "ordre": 8,
+  "titre": "BPCO intubée : la pression artérielle s'effondre",
+  "theme": "Obstructif",
+  "niveau": 2,
+  "horsCours": true,
+  "duree": 20,
+  "resume": "Un homme de 67 ans, BPCO sévère, devient hypotendu et alcalosique trois quarts d'heure après son intubation.",
+  "histoire": "### Le patient\nHomme de 67 ans, **170 cm, 62 kg**. BPCO très sévère, avec un volume expiratoire maximal par seconde (VEMS) à 28 % de la théorique, ancien fumeur à 50 paquets-années. Il est sous oxygène à domicile et a eu trois exacerbations cette année.\n\nGaz de référence en consultation, à l'état stable : pH 7,37, PaCO2 54 mmHg, bicarbonates 30 mmol/L.\n\n### L'épisode\nBronchite depuis 4 jours, puis détresse respiratoire. À l'arrivée : fréquence 34/min, tirage, expiration très prolongée, SpO2 86 %. Gaz : pH 7,18, PaCO2 97 mmHg, bicarbonates 36 mmol/L.\n\nLa ventilation non invasive est débutée avec aérosols et corticoïdes. Après deux heures, le pH n'a pas bougé et le patient ne répond plus aux ordres. Il est intubé en séquence rapide, sonde de 7,5. Il est encore curarisé. Les aérosols, arrêtés au moment de l'intubation, n'ont pas été repris.\n\nRadiographie : thorax distendu, coupoles aplaties, pas de foyer, sonde en place.\n\n### Quarante-cinq minutes après l'intubation\n**Ventilateur** : volume contrôlé, VT 600 mL, fréquence 22/min, débit constant 50 L/min, PEP 5 cmH2O, FiO2 80 %. Filtre échangeur sur le circuit.\n\n**Mesures** : pression de pointe 45 cmH2O, pression de plateau 24 cmH2O. Sur la courbe, le débit expiratoire n'est pas revenu à zéro quand l'insufflation suivante démarre.\n\n**Hémodynamique** : pression artérielle moyenne (PAM) **51 mmHg**, fréquence cardiaque 104/min. Elle était à 85 mmHg avant l'intubation.\n\n**Gaz du sang** : pH 7,62, PaCO2 24 mmHg, PaO2 436 mmHg, bicarbonates 24 mmol/L.",
+  "profil": "bpco",
+  "patient": { "sexe": "H", "age": 67, "taille": 170, "poids": 62, "volemie": -1, "curare": true, "rass": -5 },
+  "reglages": { "mode": "VAC", "vt": 600, "fr": 22, "debit": 50, "pep": 5, "fio2": 80, "pmax": 70 },
+  "etapes": [
+    {
+      "type": "qcm",
+      "question": "La PAM est à 51 mmHg, 45 minutes après l'intubation. Quelles propositions sont exactes ?",
+      "propositions": [
+        { "t": "Le gaz piégé dans le thorax peut expliquer une grande part de cette hypotension.", "v": true, "e": "Le débit expiratoire ne revient pas à zéro : chaque insufflation s'ajoute à un poumon encore plein. La pression dans le thorax monte, le retour veineux baisse et la postcharge du ventricule droit augmente." },
+        { "t": "Une pression de plateau à 24 cmH2O, donc inférieure à 30, élimine une hyperinflation gênante.", "v": false, "e": "Le seuil de 30 cmH2O concerne le risque de lésion du poumon. Un poumon emphysémateux est très souple : il se distend beaucoup pour peu de pression et transmet largement cette pression au cœur et aux vaisseaux." },
+        { "t": "Déconnecter brièvement la sonde du ventilateur, en surveillant SpO2 et pression artérielle, est à la fois un test et un traitement.", "v": true, "e": "Le poumon se vide pendant 30 à 60 secondes. Si la pression artérielle remonte, l'hyperinflation est en cause. Le geste est rapide, réversible et ne coûte presque rien." },
+        { "t": "Il faut monter d'emblée la PEP à 12 cmH2O pour s'opposer à la PEP intrinsèque.", "v": false, "e": "Au-delà de la pression critique des bronches, la PEP externe s'ajoute à la distension. Avec les réglages actuels, le plateau passerait à 31 cmH2O et la PAM à 42 mmHg." },
+        { "t": "Si la pression artérielle ne remonte pas après la déconnexion, il faut chercher un pneumothorax, une hypovolémie ou l'effet des hypnotiques.", "v": true, "e": "L'hyperinflation est la première cause à tester, pas la seule. Une échographie pleurale et cardiaque répond vite aux questions suivantes." }
+      ],
+      "explication": "Chez un obstructif qui s'effondre après l'intubation, pense d'abord au **gaz piégé**. L'indice est sur la courbe de débit expiratoire, pas sur la pression de plateau.\n\nLe mécanisme est décrit depuis longtemps : la PEP intrinsèque se comporte comme une PEP invisible. Elle déprime le débit cardiaque et conduit, si on ne la reconnaît pas, à un traitement inadapté.\n\nLes hypnotiques et l'hypovolémie relative ajoutent leur part. C'est pourquoi on teste la déconnexion en premier, puis on complète le bilan."
+    },
+    {
+      "type": "info",
+      "texte": "### Le test de déconnexion\nLa sonde est déconnectée pendant 40 secondes. Le sifflement expiratoire se prolonge presque tout ce temps. La PAM remonte de 51 à 63 mmHg, la SpO2 reste au-dessus de 95 %.\n\nL'échographie faite dans la foulée montre un glissement pleural des deux côtés, un ventricule droit non dilaté et une veine cave inférieure petite : une hypovolémie est probablement associée.\n\nLe ventilateur est rebranché **avec les mêmes réglages**. En quelques minutes, la PAM redescend à 51 mmHg.\n\nUne pause expiratoire est faite : la **PEP totale est à 14 cmH2O** pour une PEP réglée à 5."
+    },
+    {
+      "type": "qcm",
+      "question": "Reprends les gaz : pH 7,62, PaCO2 24 mmHg, bicarbonates 24 mmol/L. Avant l'intubation : pH 7,18, PaCO2 97 mmHg. Quelles propositions sont exactes ?",
+      "propositions": [
+        { "t": "C'est une alcalose respiratoire provoquée par une ventilation trop abondante.", "v": true, "e": "La ventilation minute est d'environ 13 L/min (600 mL × 22). La PaCO2 a été divisée par quatre en moins d'une heure. Le ventilateur en est la cause." },
+        { "t": "Des bicarbonates à 24 mmol/L prouvent que ce patient n'est pas hypercapnique chronique.", "v": false, "e": "Les bicarbonates baissent aussitôt quand la PaCO2 chute, d'environ 2 mmol/L pour 10 mmHg. Les gaz de référence tranchent : PaCO2 54 mmHg et bicarbonates 30 mmol/L à l'état stable." },
+        { "t": "La PaCO2 à viser est proche de sa valeur habituelle, autour de 55 mmHg, et non de 40 mmHg.", "v": true, "e": "Son rein a retenu des bicarbonates pour cette PaCO2. À 55 mmHg, son pH est presque normal. À 40 mmHg, il serait alcalosique et ses réserves de bicarbonates fondraient, ce qui complique le sevrage." },
+        { "t": "Une alcalose aussi brutale expose à des arythmies, à des convulsions et à une baisse du débit sanguin cérébral.", "v": true, "e": "L'hypocapnie contracte les artères cérébrales. L'alcalose fait entrer le potassium dans les cellules et diminue le calcium ionisé. Le risque dépend de la vitesse de la correction autant que de la valeur atteinte." },
+        { "t": "La meilleure correction est d'ajouter de l'espace mort sur le circuit sans changer les réglages.", "v": false, "e": "La PaCO2 remonterait, mais la ventilation minute resterait la même et le gaz piégé aussi. Ici, un seul geste corrige les deux problèmes : ventiler moins." }
+      ],
+      "explication": "L'hypotension et l'alcalose ont **la même cause : trop de ventilation**. On a voulu corriger vite une hypercapnie que ce patient tolère depuis des années.\n\nLa règle est de régler la ventilation sur le **pH**, pas sur une PaCO2 normale. Chez un hypercapnique chronique, une PaCO2 à 40 mmHg est une hyperventilation."
+    },
+    {
+      "type": "reglage",
+      "titre": "Adapter la ventilation après l'intubation",
+      "consigne": "Le patient est curarisé. La PAM est à 51 mmHg, le pH à 7,62, la PEP totale à 14 cmH2O.\n\nAdapte la ventilation à sa mécanique et à ses gaz habituels. Tu peux aussi agir sur les traitements disponibles. Pense à refaire les pauses et les gaz avant de valider.",
+      "traitements": ["beta2", "humid", "volemie", "norad"],
+      "objectifs": [
+        { "m": "peptot", "max": 10, "label": "PEP totale ≤ 10 cmH2O", "poids": 3, "pourquoi": "C'est la mesure du gaz piégé. Elle baisse quand le temps expiratoire absolu s'allonge et quand il y a moins de volume à expirer. Tant qu'elle reste haute, le retour veineux est gêné." },
+        { "m": "ph", "min": 7.25, "max": 7.45, "label": "pH entre 7,25 et 7,45 (cible : 7,30 à 7,40)", "poids": 3, "pourquoi": "Le pH guide la ventilation d'un hypercapnique chronique. L'alcalose actuelle est dangereuse et vient des réglages. Vise 7,30 à 7,40. Un pH de 7,25 à 7,30 est seulement toléré juste après l'intubation : on préfère une acidose modérée à un poumon qui se remplit." },
+        { "m": "paco2", "min": 44.5, "max": 70.4, "label": "PaCO2 entre 45 et 70 mmHg, proche de sa valeur habituelle", "poids": 2, "pourquoi": "Sa PaCO2 stable est de 54 mmHg. La ramener à 40 mmHg ferait perdre au rein les bicarbonates qui le protègent, et l'acidose reviendrait au moment du sevrage." },
+        { "m": "pam", "min": 65, "label": "PAM ≥ 65 mmHg", "poids": 2, "pourquoi": "Vider le thorax fait remonter la pression artérielle, mais souvent pas assez. Une expansion volémique prudente ou une petite dose de noradrénaline complète la correction." },
+        { "m": "spo2", "min": 88, "max": 95.5, "label": "SpO2 entre 88 et 95 %", "poids": 1, "pourquoi": "La cible habituelle est de 88 à 92 %, avec une tolérance ici jusqu'à 95 %. Une PaO2 à 436 mmHg n'apporte rien et aggravera l'hypercapnie quand le patient respirera seul." },
+        { "m": "vtkg", "min": 5.5, "max": 8.5, "label": "Volume courant entre 5,5 et 8,5 mL/kg de poids prédit", "poids": 1, "pourquoi": "Un volume courant plus petit laisse moins de gaz à expirer. Trop petit, il ne ventile plus que l'espace mort et oblige à remonter la fréquence." }
+      ],
+      "solution": { "reglages": { "vt": 460, "fr": 12, "debit": 60, "pep": 5, "fio2": 28 }, "patient": { "beta2": true, "volemie": 0 } },
+      "explication": "### Le raisonnement\n**1. Le volume courant.** Poids prédit : 50 + 0,91 × (170 − 152,4) = **66 kg**. Les 600 mL correspondaient à 9,1 mL/kg. On prend 460 mL, soit 7 mL/kg.\n\n**2. Le temps expiratoire.** À 22/min, un cycle dure 2,7 s. L'insufflation prend 0,7 s et la pause 0,2 s : il reste **1,8 s** pour expirer. Avec R = 25 cmH2O/L/s et C = 0,062 L/cmH2O, la constante de temps est d'au moins 1,5 s, et il en faut trois pour vider le poumon. À 12/min, le cycle dure 5 s et il reste **4,3 s**.\n\n**3. La ventilation minute** passe de 13 à 5,5 L/min. C'est elle qui commande à la fois le piégeage et la PaCO2. La PEP totale tombe à environ 7,5 cmH2O et la PaCO2 remonte vers 56 mmHg, avec un pH à 7,35.\n\n**4. La circulation.** Réduire la ventilation fait passer la PAM de 51 à 63 mmHg. Le remplissage prudent fait le reste (environ 75 mmHg).\n\n**5. Les bronches.** Les aérosols n'avaient pas été repris. Les relancer fait passer la résistance d'environ 25 à 21 cmH2O/L/s et retire encore 1 cmH2O de PEP totale.\n\n### Les fausses bonnes idées\n- **Augmenter seulement le débit d'insufflation.** À 90 L/min, on gagne 0,3 s d'expiration. La PEP totale reste à 13 cmH2O et la pression de pointe monte à 66.\n- **Remplir et donner de la noradrénaline sans toucher au ventilateur.** Le chiffre de PAM se corrige, le gaz piégé et l'alcalose restent.\n- **Se fier au rapport I/E.** Ce qui compte, c'est la durée d'expiration en secondes.\n\n### Alternatives acceptables\nAvec 460 mL, une fréquence de 10 à 15/min convient. Avec 400 mL, compte 12 à 18/min : à 10/min, la PaCO2 monterait à 85 mmHg. Avec 500 mL, reste à 10 ou 12/min : à 15/min, la PaCO2 descendrait à 40 mmHg, trop bas pour lui. La pression contrôlée convient aussi, si le volume courant est surveillé. La PEP peut rester à 0 ou 5 cmH2O chez ce patient passif : la PEP totale ne change pas. Une petite dose de noradrénaline peut remplacer le remplissage."
+    },
+    {
+      "type": "info",
+      "texte": "### Trente-six heures plus tard\nLes curares sont arrêtés, la sédation reste profonde. Les résistances ont baissé sous bronchodilatateurs et corticoïdes. La noradrénaline n'est pas nécessaire. Le dernier bilan de la veille donnait un pH à 7,35, une PaCO2 à 56 mmHg et une PEP totale à 7,5 cmH2O.\n\nPendant la nuit, les réglages ont été changés avec deux idées : « contrer la PEP intrinsèque » et « laisser le patient mieux se vider ».\n\nAu matin, la PAM est descendue à 59 mmHg et le patient est de nouveau acidosique."
+    },
+    {
+      "type": "reglage",
+      "titre": "Trouver le compromis",
+      "consigne": "Le patient est sédaté, sans effort inspiratoire. Voici ses gaz du matin : pH 7,21, PaCO2 86 mmHg, SpO2 90 %. La PAM est à 59 mmHg.\n\nMesure la PEP totale, compare avec la veille, puis reprends les réglages.",
+      "depart": {
+        "patient": { "curare": false, "rass": -5, "volemie": 0, "beta2": true },
+        "reglages": { "vt": 420, "fr": 10, "debit": 60, "pep": 12, "fio2": 30 }
+      },
+      "traitements": ["humid", "norad", "volemie", "beta2"],
+      "objectifs": [
+        { "m": "peptot", "max": 9.2, "label": "PEP totale ≤ 9 cmH2O", "poids": 3, "pourquoi": "Sans PEP externe, la PEP totale de ce patient est d'environ 8 cmH2O. Une valeur supérieure signifie que la PEP réglée a dépassé la pression critique des bronches et distend le poumon." },
+        { "m": "ph", "min": 7.3, "max": 7.45, "label": "pH entre 7,30 et 7,45", "poids": 2, "pourquoi": "Les bronches se sont améliorées : il n'y a plus de raison d'accepter une acidose. On vise un pH proche de celui qu'il a d'habitude (7,37). Une acidose mal tolérée augmente aussi la pression artérielle pulmonaire et gêne le ventricule droit." },
+        { "m": "paco2", "min": 44.5, "max": 65.4, "label": "PaCO2 entre 45 et 65 mmHg", "poids": 2, "pourquoi": "On revient près de sa valeur habituelle de 54 mmHg, sans la dépasser vers le bas." },
+        { "m": "pam", "min": 65, "label": "PAM ≥ 65 mmHg", "poids": 2, "pourquoi": "La PEP externe excessive et l'hypercapnie ont toutes deux chargé le ventricule droit. Les corriger suffit ici à rétablir la pression artérielle, sans vasopresseur." },
+        { "m": "spo2", "min": 88, "max": 95.5, "label": "SpO2 entre 88 et 95 %", "poids": 1, "pourquoi": "Une fois la ventilation alvéolaire rétablie, l'oxygénation remonte d'elle-même. La FiO2 n'a pas besoin d'augmenter." }
+      ],
+      "solution": { "reglages": { "vt": 460, "fr": 13, "pep": 5, "fio2": 28 } },
+      "explication": "### Deux erreurs opposées à corriger ensemble\n**La PEP à 12 cmH2O.** Pense à une cascade. Tant que le niveau de la rivière en aval reste sous la crête, il ne change rien au débit de la chute. Au-dessus, il noie la chute et l'eau remonte en amont. Ici, la « crête » est la pression critique des bronches, autour de 6 cmH2O. À 0, 5 ou 6 cmH2O de PEP, la PEP totale reste proche de 8. À 12, elle passe à 13 et le plateau gagne 6 cmH2O. Chez des BPCO ventilés, la distension s'aggravait au-delà d'environ 85 % de la PEP intrinsèque.\n\n**La fréquence à 10/min avec 420 mL.** Le gain de vidange est minime, car le débit de fin d'expiration est déjà très faible. Le prix à payer est une ventilation de 4,2 L/min, dont une grande part ne balaie que l'espace mort.\n\n### Le compromis\nUne ventilation d'environ 6 L/min (460 mL × 13) ramène la PaCO2 à 55 mmHg et le pH à 7,36. La PEP totale reste à 8 cmH2O.\n\n### Alternatives acceptables\n- 420 mL à 15/min donne le même résultat.\n- Un humidificateur chauffant à la place du filtre retire environ 55 mL d'espace mort. Il permet une fréquence un peu plus basse.\n- Une PEP à 0 est possible chez ce patient passif, mais on perdra son bénéfice au réveil.\n\n### Le piège\nMonter seulement la fréquence, à 15 ou 18/min, corrige le pH, mais la PEP totale atteint alors 14 à 15 cmH2O. Baisser seulement la PEP à 5 fait remonter la PAM à 65 mmHg, mais laisse l'acidose (pH 7,23)."
+    },
+    {
+      "type": "qcm",
+      "question": "Au quatrième jour, le patient se réveille et passe en aide inspiratoire. Quelles propositions sont exactes pour la suite ?",
+      "propositions": [
+        { "t": "Maintenant qu'il déclenche ses cycles, une PEP externe un peu inférieure à la PEP intrinsèque réduit son effort.", "v": true, "e": "Avant de déclencher, il doit annuler l'écart entre la pression dans ses alvéoles et la PEP réglée. Réduire cet écart diminue l'effort, sans distendre davantage si on reste sous la pression critique." },
+        { "t": "La PEP externe fait disparaître le gaz piégé.", "v": false, "e": "Elle ne change le plus souvent ni la PEP totale ni le volume piégé. Elle réduit seulement le seuil à vaincre. Pour vider le poumon, il faut moins de ventilation, plus de temps et des bronches plus ouvertes." },
+        { "t": "Il faut attendre une PaCO2 inférieure à 45 mmHg avant de tester la respiration spontanée.", "v": false, "e": "Il n'atteint jamais cette valeur à l'état stable. Viser la normale prolongerait la ventilation. On juge sur le pH, le confort et la cause, avec sa PaCO2 habituelle comme repère." },
+        { "t": "La ventilation non invasive dès l'extubation est justifiée chez lui.", "v": true, "e": "Dans un essai randomisé chez des patients hypercapniques à la fin de l'épreuve de ventilation spontanée, l'insuffisance respiratoire après extubation est passée de 48 à 15 % avec la ventilation non invasive précoce." },
+        { "t": "Une PEP intrinsèque se lit directement sur la valeur de PEP affichée en continu par le ventilateur.", "v": false, "e": "La valve expiratoire est ouverte sur la PEP réglée : le ventilateur affiche donc cette valeur. Il faut fermer les valves en fin d'expiration, chez un patient passif, pour voir la pression alvéolaire." }
+      ],
+      "explication": "La place de la PEP externe **change avec l'activité du patient**.\n\n- Patient passif : elle n'aide pas à vider. Une valeur de 0 à 5 cmH2O convient, et une valeur trop haute distend.\n- Patient qui déclenche : elle allège l'effort. On la règle par paliers, sous la PEP intrinsèque, en vérifiant que le plateau ne monte pas.\n\nLa suite est un sevrage actif : épreuve de ventilation spontanée dès que possible, puis ventilation non invasive préventive."
+    }
+  ],
+  "synthese": "- Chez un obstructif hypotendu après l'intubation, **déconnecte la sonde et laisse expirer** avant tout autre traitement. Si la pression ne remonte pas, cherche un pneumothorax.\n- Le gaz piégé dépend surtout de la **ventilation minute** et du **temps expiratoire en secondes**. Baisse d'abord la fréquence et le volume courant. Le débit d'insufflation n'apporte qu'un complément.\n- Une pression de plateau inférieure à 30 cmH2O n'exclut pas une hyperinflation qui étouffe la circulation. Regarde la courbe de débit et mesure la **PEP totale**.\n- Chez l'hypercapnique chronique, règle la ventilation sur le **pH** et sa PaCO2 habituelle, jamais sur 40 mmHg.\n- La **PEP externe** ne vide pas le poumon. Sous la pression critique, elle est neutre chez le patient passif et utile chez celui qui déclenche. Au-dessus, elle distend.\n- Vise une SpO2 de 88 à 92 % et poursuis les bronchodilatateurs : ce sont eux qui accélèrent la vidange.",
+  "source": "Hors cours. Pepe et Marini 1982 (PEP intrinsèque, PMID 7046541) ; Tuxen et Lane 1987 (DOI 10.1164/ajrccm/136.4.872) ; Ranieri 1993 (PEP externe et BPCO, DOI 10.1164/ajrccm/147.1.5) ; Reddy et Guntupalli 2007 (revue, PMID 18268918) ; Austin 2010 (oxygène titré dans l'exacerbation de BPCO, essai préhospitalier, DOI 10.1136/bmj.c5462) ; Ferrer 2009 (VNI après extubation, DOI 10.1016/S0140-6736(09)61038-2)"
+}

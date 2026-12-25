@@ -1,0 +1,143 @@
+{
+  "id": "decubitus-ventral",
+  "titre": "Décubitus ventral",
+  "resume": "Le décubitus ventral (DV) prolongé et précoce réduit la mortalité du SDRA modéré à sévère. Il rend la ventilation plus homogène, donc plus protectrice, et décharge le ventricule droit.",
+  "horsCours": false,
+  "source": "Cours Décubitus ventral (49 diapositives)",
+  "essentiel": [
+    "On retourne le patient pour réduire la mortalité. L'amélioration de l'oxygénation est un effet utile, mais secondaire.",
+    "Indication chez le patient intubé : PaO2/FiO2 inférieur à 150 mmHg, sous PEP d'au moins 5 cmH2O, malgré des réglages optimisés.",
+    "Débuter tôt après l'intubation, par séances d'au moins 16 heures consécutives, en gardant un volume courant de 6 mL/kg de poids prédit et une pression de plateau inférieure à 30 cmH2O.",
+    "L'oxygénation s'améliore surtout parce que la ventilation revient vers le dos, région qui reste la mieux perfusée. Le shunt diminue.",
+    "Une séance sans gain de PaO2 n'est pas un échec. Le patient garde l'indication tant que les critères d'arrêt ne sont pas réunis.",
+    "Les critères d'arrêt se jugent en décubitus dorsal (DD) et ensemble : PaO2/FiO2 supérieur à 150 mmHg, FiO2 inférieure à 0,6, PEP d'au plus 10 cmH2O.",
+    "Seule contre-indication absolue retenue par le cours : la fracture instable du rachis. Les autres situations relèvent d'une balance entre bénéfice et risque.",
+    "Les complications à prévenir touchent d'abord la sonde (obstruction, intubation sélective) et la peau (escarres)."
+  ],
+  "sections": [
+    {
+      "titre": "Preuves et indication",
+      "texte": "**PROSEVA** a inclus des SDRA précoces, avec un PaO2/FiO2 inférieur à 150 mmHg, une FiO2 d'au moins 0,6 et une PEP d'au moins 5 cmH2O. La mortalité à J28 était de **16,0 % en DV** contre **32,8 % en DD**. La réduction absolue est de 16,8 points, soit 1 décès évité pour 6 patients traités.\n\nLes essais précédents n'avaient pas montré de baisse globale de la mortalité. Trois différences aident à comprendre cet écart, sans le prouver :\n\n- des patients moins graves, avec un seuil d'inclusion à 300 ou 200 mmHg ;\n- des séances plus courtes dans les premiers essais, de 7 à 11 heures par jour ;\n- des volumes courants souvent plus élevés.\n\nLa recommandation européenne de 2023 est **forte**, avec un niveau de preuve élevé. Les recommandations françaises de 2019 retiennent le même seuil de 150 mmHg et y associent la curarisation continue. Les recommandations européennes de 2023 déconseillent en revanche la curarisation continue systématique hors COVID-19. L'ECMO veino-veineuse se discute quand le PaO2/FiO2 est inférieur à 80 mmHg."
+    },
+    {
+      "titre": "Pourquoi le poumon s'aère mieux",
+      "texte": "Sur le dos, environ 60 % de la masse pulmonaire se trouve en zone déclive. Le poumon œdémateux, le cœur et l'abdomen pèsent sur les régions dorsales, qui se collabent. Les régions sternales reçoivent alors trop de volume.\n\nSur le ventre :\n\n- les régions dorsales se rouvrent ;\n- la région sternale perd un peu d'aération, mais elle est plus petite ;\n- le cœur repose sur le sternum ;\n- la paroi antérieure, bloquée par le lit, devient moins compliante, ce qui dirige la ventilation vers le dos ;\n- la pression pleurale varie moins du sternum aux vertèbres.\n\n| Effet | Conséquence mécanique |\n|---|---|\n| Volume aéré plus grand | Strain plus faible, compliance plus élevée |\n| Moins de surdistension ventrale | Stress régional plus faible |\n| Moins d'ouvertures et fermetures cycliques | Moins d'atélectraumatisme |"
+    },
+    {
+      "titre": "Échanges gazeux",
+      "texte": "Le mécanisme dominant est la **redistribution de la ventilation**. Dans une étude par tomographie d'impédance, la part dorsale de la ventilation passait de 49 à 68 %, alors que celle de la perfusion ne changeait presque pas (70 puis 71 %).\n\nLe sang qui irrigue le dos rencontre à nouveau des alvéoles ventilées : le **shunt baisse**. Le gain apparaît souvent dès 30 minutes et se perd en partie au retour en DD.\n\nL'effet sur la PaCO2 et sur l'espace mort est **variable**. Certaines études montrent une PaCO2 stable ou plus élevée en DV. Il ne faut donc pas promettre une baisse de la PaCO2."
+    },
+    {
+      "titre": "Ventricule droit et débit cardiaque",
+      "texte": "Le DV diminue les résistances vasculaires pulmonaires. L'oxygénation s'améliore, les capillaires alvéolaires sont moins écrasés par la surdistension et des territoires collabés se rouvrent. La **postcharge du ventricule droit** baisse.\n\nLe débit cardiaque n'augmente que chez les patients qui ont une **réserve de précharge**. Chez les autres, il reste à peu près stable.\n\nUn cœur pulmonaire aigu se reconnaît à l'échographie par un rapport des surfaces télédiastoliques VD/VG supérieur à 0,6, associé à une dyskinésie du septum. Dans le SDRA, c'est un argument supplémentaire pour le DV."
+    },
+    {
+      "titre": "Réaliser la séance en sécurité",
+      "texte": "**Avant**\n\n- au moins trois personnes, dont une à la tête ;\n- aspiration des sécrétions et système clos en place ;\n- repère de la sonde noté, cathéters artériel et veineux sécurisés ;\n- yeux protégés, coussins et électrodes prêts.\n\n**Pendant**\n\n- repère et plicature de la sonde vérifiés aussitôt après le retournement ;\n- pressions de crête et de plateau comparées aux valeurs de départ ;\n- mobilisation régulière de la tête et surveillance de la peau ;\n- sédation et douleur évaluées par des échelles.\n\n**En cas de désaturation brutale**, mettre la FiO2 à 1 et lire les pressions. Une crête élevée avec un plateau stable oriente vers un obstacle : bouchon, plicature. Une crête et un plateau élevés ensemble orientent vers une intubation sélective ou un pneumothorax."
+    },
+    {
+      "titre": "Contre-indications",
+      "texte": "| Situation | Gradation | Précaution |\n|---|---|---|\n| Fracture instable du rachis | Absolue | Pas de DV |\n| Hypertension intracrânienne | Relative | Monitorer la pression intracrânienne |\n| Grossesse avancée | Relative | Libérer l'abdomen, monitorage fœtal |\n| Abdomen ouvert | Relative | Pansement aspiratif en place |\n| Thorax ouvert | Relative | Selon le pansement, attention à la compression du ventricule droit |\n| Trachéotomie récente | Relative | Fixation renforcée de la canule |\n| Drains antérieurs thoraciques ou péricardiques | Relative | Vérifier la perméabilité et les appuis |\n\nUne fiche pratique citée dans le cours exclut aussi les patients dont la pression intracrânienne est d'au moins 30 mmHg, ou dont la pression de perfusion cérébrale est d'au plus 60 mmHg. Le cœur pulmonaire aigu n'est pas une contre-indication."
+    },
+    {
+      "titre": "DV chez le patient vigile",
+      "texte": "Les preuves viennent surtout du COVID-19 sous oxygène à haut débit. Le DV vigile y réduit le recours à l'intubation (rapport de risque instantané 0,75). L'effet sur la mortalité n'était **pas significatif** dans le grand essai groupé de 2021 (0,87, intervalle de confiance de 0,68 à 1,11). Une méta-analyse de 2025, sur les données individuelles de 14 essais, trouve une mortalité hospitalière plus basse (odds ratio 0,77). Le bénéfice sur la survie reste donc discuté.\n\nLa recommandation européenne de 2023 est faible dans le COVID-19. Aucune recommandation n'a pu être formulée pour les autres causes. La durée médiane passée sur le ventre n'était que de 5 heures par jour.\n\nLa surveillance prime : le DV vigile ne doit jamais retarder une intubation nécessaire."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Rapport PaO2/FiO2",
+      "formule": "P/F = PaO2 / FiO2 (FiO2 en fraction)",
+      "unite": "mmHg",
+      "repere": "DV si < 150 sous PEP ≥ 5 cmH2O, réglages optimisés"
+    },
+    {
+      "nom": "Compliance du système respiratoire",
+      "formule": "Crs = VT / (Pplat − PEPtot)",
+      "unite": "mL/cmH2O",
+      "repere": "Augmente souvent en DV si le poumon est recruté"
+    },
+    {
+      "nom": "Strain",
+      "formule": "Strain = VT / volume pulmonaire de fin d'expiration",
+      "unite": "sans unité",
+      "repere": "Baisse quand le volume aéré augmente, à VT constant"
+    },
+    {
+      "nom": "Résistance inspiratoire (débit constant)",
+      "formule": "R = (Pcrête − Pplat) / débit (L/s)",
+      "unite": "cmH2O/L/s",
+      "repere": "Une hausse brutale en DV fait chercher un obstacle sur la sonde"
+    },
+    {
+      "nom": "Ratio ventilatoire",
+      "formule": "VR = (VE en mL/min × PaCO2) / (poids prédit × 100 × 37,5)",
+      "unite": "sans unité",
+      "repere": "Proche de 1 chez le sujet sain ; évolution variable en DV"
+    },
+    {
+      "nom": "Nombre de sujets à traiter",
+      "formule": "NST = 1 / (risque en DD − risque en DV)",
+      "unite": "patients",
+      "repere": "1 / (0,328 − 0,160) = 6 dans PROSEVA à J28"
+    }
+  ],
+  "pieges": [
+    "Arrêter le DV parce que la PaO2 n'a pas monté. L'oxygénation ne prédit pas à elle seule le bénéfice de survie.",
+    "Juger les critères d'arrêt sur un gaz du sang prélevé sur le ventre, alors qu'une partie du gain disparaît au retour en DD.",
+    "Croire que le DV agit en déplaçant le sang vers les zones ventilées. C'est la ventilation qui se déplace, la perfusion change très peu.",
+    "Remonter le volume courant parce que le patient est sur le ventre. La ventilation protectrice continue pendant toute la séance.",
+    "Faire des séances de 8 heures en pensant obtenir le même effet. La durée recommandée est d'au moins 16 heures consécutives.",
+    "Renoncer au DV devant un ventricule droit dilaté. Cette situation fait partie de celles où il peut aider."
+  ],
+  "essais": [
+    {
+      "titre": "Retourner un SDRA modéré recrutable",
+      "consigne": "Relève le PaO2/FiO2, le shunt et la pression motrice en décubitus dorsal, puis passe la position en décubitus ventral sans toucher au ventilateur. À l'équilibre, le PaO2/FiO2 passe d'environ 130 à 220 mmHg et le shunt d'environ 24 à 16 %. La pression motrice reste proche de 10,5 cmH2O : la correction de l'hypoxémie est nette, l'effet mécanique global est discret.",
+      "profil": "sdra-modere",
+      "patient": {
+        "position": "DD"
+      },
+      "reglages": {
+        "mode": "VAC",
+        "vt": 430,
+        "fr": 26,
+        "pep": 10,
+        "fio2": 70,
+        "debit": 60
+      }
+    },
+    {
+      "titre": "Retourner un SDRA sévère peu recrutable",
+      "consigne": "Pars du décubitus dorsal : PaO2/FiO2 proche de 90 mmHg et pression motrice proche de 17 cmH2O. Passe en décubitus ventral. Le PaO2/FiO2 monte à environ 150 mmHg et le shunt baisse d'environ 33 à 23 %. La pression motrice reste supérieure à 16 cmH2O : le DV ne dispense pas de réduire encore le volume courant. Dans ce modèle, la PaCO2 baisse aussi. Chez les patients réels, cet effet est variable.",
+      "profil": "sdra-severe",
+      "patient": {
+        "position": "DD"
+      },
+      "reglages": {
+        "mode": "VAC",
+        "vt": 420,
+        "fr": 28,
+        "pep": 10,
+        "fio2": 90,
+        "debit": 60
+      }
+    },
+    {
+      "titre": "Reconnaître une intubation sélective après le retournement",
+      "consigne": "Le patient est déjà en décubitus ventral. Note la crête, le plateau et la SpO2, puis déclenche l'incident « Intubation sélective ». La crête monte d'environ 36 à 41 cmH2O et le plateau d'environ 21 à 27 cmH2O, alors que la SpO2 descend vers 87 %. Corrige en vérifiant le repère et en retirant la sonde de 2 cm. Compare avec l'incident « Bouchon ou plicature » : la crête atteint la limite de pression, le volume délivré s'effondre et le plateau ne monte pas.",
+      "profil": "sdra-modere",
+      "patient": {
+        "position": "DV"
+      },
+      "reglages": {
+        "mode": "VAC",
+        "vt": 430,
+        "fr": 26,
+        "pep": 10,
+        "fio2": 70,
+        "debit": 60
+      }
+    }
+  ]
+}

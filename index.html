@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>VentiSim</title>
+<meta name="description" content="Simulateur pédagogique de ventilation mécanique : ventilateur, patient modulable, cas cliniques et QCM corrigés.">
+<meta name="theme-color" content="#f3f6f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1418" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icone-180.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="evitement" href="#page">Aller au contenu</a>
+<header class="entete">
+  <a class="marque" href="#/"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M2 22h5l2-12h7l2 12h3l1.5-5L24 22h6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>VentiSim</a>
+  <nav id="nav" class="nav" aria-label="Navigation principale"></nav>
+  <button id="theme" class="rond" type="button"></button>
+</header>
+<main id="page" class="page" tabindex="-1"><noscript>VentiSim a besoin de JavaScript pour fonctionner.</noscript></main>
+<footer class="pied">Outil pédagogique : le patient et ses réponses sont simulés par un modèle simplifié. Ne pas utiliser pour prendre en charge un patient réel.</footer>
+<script src="js/engine/patient.js"></script>
+<script src="js/engine/gas.js"></script>
+<script src="js/engine/engine.js"></script>
+<script src="js/engine/depart.js"></script>
+<script src="js/engine/actions.js"></script>
+<script src="js/contenu.js"></script>
+<script src="js/ui/outils.js"></script>
+<script src="js/ui/ondes.js"></script>
+<script src="js/ui/simulateur.js"></script>
+<script src="js/ui/qcm.js"></script>
+<script src="js/ui/calculs.js"></script>
+<script src="js/ui/cas.js"></script>
+<script src="js/ui/cours.js"></script>
+<script src="js/ui/app.js"></script>
+</body>
+</html>

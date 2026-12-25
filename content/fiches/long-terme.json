@@ -1,0 +1,129 @@
+{
+  "id": "long-terme",
+  "titre": "SDRA à long terme",
+  "resume": "Le poumon récupère bien chez la plupart des survivants. La gêne durable vient surtout des muscles, de la cognition et du psychisme. Le suivi doit donc dépasser les seules épreuves respiratoires.",
+  "horsCours": false,
+  "source": "Cours SDRA à long terme (49 diapositives)",
+  "essentiel": [
+    "Environ un survivant sur cinq décède dans l'année qui suit l'hospitalisation. L'âge et les comorbidités l'expliquent mieux que la gravité initiale du SDRA.",
+    "À un an, les volumes pulmonaires sont proches de la normale. La capacité de diffusion du CO (DLCO) reste le paramètre respiratoire le plus abaissé, autour de 70 % de la théorique.",
+    "Les séquelles scannographiques prédominent en avant, dans les zones restées aérées, et s'atténuent souvent pendant la première année.",
+    "L'intolérance à l'effort est disproportionnée par rapport à l'atteinte respiratoire : elle est surtout musculaire et générale.",
+    "Une gêne respiratoire sévère n'est pas toujours une fibrose. Il faut penser à la sténose trachéale, à la paralysie phrénique et à l'hypertension pulmonaire.",
+    "Le syndrome post-réanimation associe des atteintes physiques, cognitives et psychiques. Il touche plus de la moitié des patients ventilés pour un SDRA lié au COVID-19.",
+    "Une pression motrice et un plateau élevés sont associés à un moins bon devenir respiratoire, sans preuve de causalité. Le repère de 13 cmH2O vient d'une petite cohorte.",
+    "Il faut environ un an pour se remettre, souvent de façon incomplète. Un patient sur deux a repris le travail à ce terme."
+  ],
+  "sections": [
+    {
+      "titre": "Mortalité après la sortie",
+      "texte": "Dans LUNG SAFE, la mortalité était de 35 % en réanimation et de 40 % à l'hôpital. Le risque se prolonge ensuite : environ **20 % des survivants** décèdent dans l'année.\n\nLes facteurs de ce décès tardif sont l'âge, le cancer, l'hémopathie maligne, l'infection par le VIH et l'insuffisance rénale chronique. La gravité initiale du SDRA n'en fait pas partie. Le cancer est la première cause de décès tardif.\n\nLe lieu de sortie donne une indication pronostique : la survie est bonne après un retour à domicile ou une rééducation, plus faible après une admission en maison de retraite médicalisée."
+    },
+    {
+      "titre": "Fonction respiratoire et imagerie",
+      "texte": "Médianes d'une cohorte de référence, en pourcentage de la valeur théorique :\n\n| Paramètre | 3 mois | 6 mois | 12 mois |\n|---|---|---|---|\n| Capacité vitale forcée | 72 | 80 | 85 |\n| VEMS | 75 | 85 | 86 |\n| Capacité pulmonaire totale | 92 | 92 | 95 |\n| DLCO | 63 | 70 | 72 |\n| Test de marche de 6 minutes | 49 | 64 | 66 |\n\nLe scanner montre souvent du verre dépoli et des réticulations, parfois des bronchectasies de traction. Ces lésions siègent surtout **en avant**, ce qui suggère un rôle de la ventilation. Elles s'améliorent sur un an : il ne faut pas parler trop tôt de fibrose définitive."
+    },
+    {
+      "titre": "Séquelles respiratoires sévères : une minorité à explorer",
+      "texte": "Si l'évolution s'écarte du profil habituel, on cherche une cause précise.\n\n| Indice | Diagnostic à évoquer | Examen |\n|---|---|---|\n| Stridor, courbe débit-volume en plateau | Sténose trachéale | Endoscopie, scanner de la trachée |\n| Orthopnée, hypercapnie, capacité vitale qui chute en position couchée | Paralysie phrénique | Échographie du diaphragme, électrophysiologie |\n| Hypoxémie persistante, DLCO très basse | Fibrose étendue ou hypertension pulmonaire | Scanner, échocardiographie |\n| Fièvre, bullage prolongé d'un drain | Fistule bronchopleurale, empyème | Scanner |\n\nLe rôle du décubitus ventral dans l'atteinte phrénique a été évoqué, sans être établi. Une récupération nette reste possible entre 9 et 15 mois."
+    },
+    {
+      "titre": "Muscles, nutrition et autres organes",
+      "texte": "La **neuromyopathie de réanimation** se définit par un score de force MRC inférieur à 48 sur 60. Les patients qui en ont été atteints gardent une moins bonne force, une pression inspiratoire maximale plus basse et une distance de marche plus courte jusqu'à deux ans.\n\nÀ la sortie de réanimation après un COVID-19 grave, plus de la moitié des patients avaient une dénutrition sévère dans la cohorte citée.\n\nÀ rechercher aussi :\n\n- la dysphagie après intubation, qui se corrige souvent en quelques mois ;\n- les escarres, les raideurs articulaires et les douleurs ;\n- les compressions nerveuses : nerf ulnaire au coude, nerf fibulaire au genou, canal carpien ;\n- la **cholangite ischémique**, devant une cholestase qui progresse après un SDRA prolongé avec vasopresseurs. Elle peut évoluer vers la cirrhose."
+    },
+    {
+      "titre": "Cognition, psychisme et travail",
+      "texte": "Les troubles cognitifs portent sur l'attention, la mémoire et les fonctions exécutives. Ils diminuent les premiers mois, puis persistent souvent au-delà d'un an. Le MMSE (Mini-Mental State Examination) en manque beaucoup : on préfère un test plus sensible, comme la MoCA (Montreal Cognitive Assessment).\n\nÀ un an, selon les études, on retrouve une anxiété chez 25 à 70 % des patients, une dépression chez 25 à 35 % et un stress post-traumatique chez jusqu'à 45 % d'entre eux. L'entourage peut aussi être touché.\n\nLe **retour au travail** concerne 16 % des patients à 3 mois, 32 % à 6 mois et 49 % à 12 mois. Les freins identifiés sont les comorbidités, la durée initiale de ventilation et la sortie vers une structure de soins."
+    },
+    {
+      "titre": "Ce que la phase aiguë peut changer",
+      "texte": "Le petit volume courant et le décubitus ventral n'ont pas montré d'effet sur les séquelles des survivants. Leur bénéfice porte sur la **survie**, et il suffit à les justifier.\n\nUn plateau élevé et une pression motrice supérieure à 13 cmH2O sont **associés** à de moins bons résultats fonctionnels et scannographiques. Ces données sont observationnelles. Le chiffre de 13 cmH2O est la médiane d'une cohorte de 22 survivants : ce n'est pas un seuil de sécurité validé.\n\nDans une cohorte de patients ventilés pour COVID-19, le syndrome post-réanimation était associé à une ventilation de plus de 14 jours, à l'usage du midazolam et aux infections acquises en réanimation. Les curares et les corticoïdes ne l'étaient pas de façon significative.\n\nLes leviers raisonnables sont donc une sédation limitée au nécessaire, une ventilation protectrice, un sevrage actif, une mobilisation précoce et une nutrition suivie."
+    },
+    {
+      "titre": "Organiser le suivi",
+      "texte": "**Vers 3 mois**\n\n- poids, force, autonomie, déglutition ;\n- épreuves fonctionnelles respiratoires avec DLCO, test de marche ;\n- scanner si gêne ou anomalie fonctionnelle ;\n- dépistage cognitif et psychique, écoute des proches.\n\n**Vers 12 mois**\n\n- mêmes mesures, pour juger la trajectoire ;\n- point sur le travail, les comorbidités et les traitements à arrêter.\n\nCe calendrier est un exemple d'organisation. Un consensus international d'experts conseille de commencer plus tôt, dès 2 à 4 semaines après la sortie de l'hôpital chez les patients à risque, puis de répéter l'évaluation. La rééducation est logique devant une atteinte surtout musculaire. L'intérêt de filières dédiées reste à évaluer."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Mortalité cumulée à un an",
+      "formule": "M = 1 − (1 − M hôpital) × (1 − M des survivants dans l'année)",
+      "unite": "%",
+      "repere": "24 % puis 22 % des survivants : 41 % au total, et non 46 %"
+    },
+    {
+      "nom": "Pression motrice",
+      "formule": "ΔP = Pplat − PEPtot",
+      "unite": "cmH2O",
+      "repere": "> 13 cmH2O : associée à un moins bon devenir respiratoire (petite cohorte, seuil non validé)"
+    },
+    {
+      "nom": "Chute de la capacité vitale en position couchée",
+      "formule": "(CV assis − CV couché) / CV assis × 100",
+      "unite": "%",
+      "repere": "< 10 % en général chez le sujet sain ; > 25 % environ : évoquer une atteinte du diaphragme"
+    },
+    {
+      "nom": "Indice de ventilation rapide superficielle",
+      "formule": "FR / VT (VT en L)",
+      "unite": "cycles/min/L",
+      "repere": "S'élève quand les muscles inspiratoires sont trop faibles pour la charge"
+    }
+  ],
+  "pieges": [
+    "Additionner la mortalité hospitalière et la mortalité des survivants. Les dénominateurs sont différents.",
+    "Rassurer un patient gêné parce que sa spirométrie est normale. Il manque la DLCO, le test d'effort et l'examen musculaire.",
+    "Appeler fibrose définitive des réticulations vues à trois ou quatre mois.",
+    "Traiter une hypoventilation par l'oxygène seul, sans avoir cherché une paralysie phrénique.",
+    "Conclure que le petit volume courant est inutile parce qu'il ne change pas les séquelles. Son bénéfice porte sur la survie.",
+    "Dépister les troubles cognitifs avec le seul MMSE, qui en manque une grande partie."
+  ],
+  "essais": [
+    {
+      "titre": "Le prix d'une pression motrice plus basse",
+      "consigne": "Ce poumon très atteint a une pression motrice de 17 cmH2O avec un VT de 420 mL. Réduis le VT à 350 puis à 300 mL sans changer la fréquence. La pression motrice descend à 14 puis à 12 cmH2O et la puissance mécanique d'environ 40 à 26 J/min. En contrepartie, la PaCO2 passe de 47 à 61 puis à 85 mmHg et le pH chute à 7,14. Essaie alors ce compromis : VT 350 mL, fréquence 32 par minute, humidificateur chauffant à la place du filtre pour réduire l'espace mort. La pression motrice reste à 14 cmH2O et la PaCO2 revient vers 42 mmHg.",
+      "profil": "sdra-severe",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 420,
+        "fr": 28,
+        "pep": 10,
+        "fio2": 90,
+        "debit": 60
+      }
+    },
+    {
+      "titre": "Une faiblesse musculaire masquée par l'aide inspiratoire",
+      "consigne": "La pression inspiratoire maximale de ce patient n'est que de 14 cmH2O, comme après une neuromyopathie grave. Sous aide inspiratoire de 10 cmH2O, tout paraît normal : VT proche de 615 mL, fréquence de 14 par minute. Baisse l'aide à 3 cmH2O : le VT tombe vers 260 mL et la fréquence monte à 31 par minute. Remets ensuite la force à 55 cmH2O avec la même aide : VT proche de 410 mL, fréquence de 19 par minute. L'aide élevée cachait la faiblesse.",
+      "profil": "sevrage",
+      "patient": {
+        "forceMusc": 14
+      },
+      "reglages": {
+        "mode": "AI",
+        "ai": 10,
+        "pep": 5,
+        "fio2": 35,
+        "cyclage": 25
+      }
+    },
+    {
+      "titre": "Respirer avec un poumon séquellaire rigide",
+      "consigne": "Le patient en sevrage a ici une fibrose. Sous aide inspiratoire de 10 cmH2O, la compliance est proche de 29 mL/cmH2O, le VT de 480 mL et la fréquence de 19 par minute, avec un effort inspiratoire d'environ 10 cmH2O. Retire l'antécédent de fibrose : la compliance remonte vers 50 mL/cmH2O, le VT dépasse 600 mL, la fréquence descend à 14 et l'effort à moins de 7 cmH2O. À aide égale, le poumon rigide demande plus de travail.",
+      "profil": "sevrage",
+      "patient": {
+        "atcd": {
+          "fibrose": true
+        }
+      },
+      "reglages": {
+        "mode": "AI",
+        "ai": 10,
+        "pep": 5,
+        "fio2": 35,
+        "cyclage": 25
+      }
+    }
+  ]
+}

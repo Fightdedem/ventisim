@@ -1,0 +1,126 @@
+{
+  "id": "situations",
+  "titre": "Adapter la ventilation aux situations particulières",
+  "resume": "Les principes restent les mêmes, mais la priorité change : volume pulmonaire chez l’obèse, cœur gauche dans l’œdème aigu du poumon (OAP), PaCO2 chez le cérébrolésé, distension dans la fibrose.",
+  "horsCours": true,
+  "source": "Hors cours. Patient obèse (DOI 10.1007/s00134-020-06286-x), consensus ESICM cérébrolésé (DOI 10.1007/s00134-020-06283-0), consensus SIBICC (DOI 10.1007/s00134-019-05805-9), recommandations ERS/ATS VNI 2017 (DOI 10.1183/13993003.02426-2016), consensus sur la ventilation peropératoire (DOI 10.1016/j.bja.2019.08.017)",
+  "essentiel": [
+    "Le volume courant se règle toujours sur le poids prédit, donc sur la taille et le sexe, quel que soit le poids mesuré.",
+    "Chez l’obèse, position proclive et PEP plus haute compensent la baisse de capacité résiduelle fonctionnelle. Le recrutement n’est pas systématique.",
+    "La pression positive gêne le remplissage du cœur droit et facilite l’éjection du cœur gauche.",
+    "Dans l’œdème pulmonaire cardiogénique, la pression positive continue (CPAP) et la ventilation non invasive (VNI) à deux niveaux sont efficaces. On choisit celle que l’équipe maîtrise.",
+    "Chez le cérébrolésé, vise une PaCO2 de 35 à 45 mmHg et une PaO2 de 80 à 120 mmHg. L’hyperventilation prophylactique est déconseillée.",
+    "Au bloc, même avec des poumons sains : 6 à 8 mL/kg de poids prédit et une PEP initiale de 5 cmH2O, à adapter.",
+    "Dans la fibrose, le poumon est peu recrutable. Une PEP élevée distend plus qu’elle ne recrute.",
+    "Une VNI se réévalue dans les deux premières heures. Dans l’hypoxémie de novo, un volume expiré supérieur à 9,5 mL/kg annonce l’échec."
+  ],
+  "sections": [
+    {
+      "titre": "Vue d’ensemble des réglages",
+      "texte": "| Situation | Volume courant (poids prédit) | PEP de départ | Priorité |\n|---|---|---|---|\n| Obésité | 6 à 8 mL/kg, moins si SDRA | 8 à 10 cmH2O, puis par paliers | Position proclive, pression motrice, hémodynamique |\n| OAP cardiogénique | 6 à 8 mL/kg | 5 à 10 cmH2O | Postcharge gauche, congestion |\n| Traumatisme crânien | 6 à 8 mL/kg | 5 cmH2O | PaCO2, PaO2, pression de perfusion |\n| Poumon sain au bloc | 6 à 8 mL/kg | 5 cmH2O | Éviter atélectasies et distension |\n| Fibrose pulmonaire | 6 mL/kg ou moins | 3 à 5 cmH2O | Limiter la distension |\n\nCes valeurs sont des points de départ. La réponse se juge sur la pression motrice, l’oxygénation et la pression artérielle."
+    },
+    {
+      "titre": "Patient obèse",
+      "texte": "Le poumon n’est pas plus grand : la **capacité résiduelle fonctionnelle est réduite** et la réserve en oxygène est faible. La désaturation à l’induction est rapide.\n\n- Préoxygéner en position assise ou proclive, avec une pression positive si nécessaire.\n- Régler le volume courant sur le poids prédit.\n- Augmenter la PEP par paliers et garder celle qui réduit la pression motrice sans faire chuter la pression artérielle.\n- Penser à la fermeture complète des voies aériennes, plus fréquente quand l’IMC est très élevé.\n- Au sevrage, une épreuve en pièce en T ou sans aide ni PEP reflète mieux l’effort après extubation. La VNI préventive est à discuter ensuite.\n\nUn plateau élevé peut venir en partie de la paroi. La pression œsophagienne aide si la décision en dépend."
+    },
+    {
+      "titre": "OAP cardiogénique et interactions cœur-poumon",
+      "texte": "| | Effet de la pression positive | Conséquence |\n|---|---|---|\n| Retour veineux | Diminue | Hypotension si hypovolémie ou vasoplégie |\n| Ventricule droit | Postcharge augmentée si surdistension | Dilatation, baisse du débit |\n| Ventricule gauche | Postcharge diminuée | Éjection facilitée |\n| Poumon | Recrutement | Meilleure oxygénation, travail réduit |\n\nDans l’œdème pulmonaire, l’effet sur le ventricule gauche domine. À l’inverse, **l’arrêt** de la pression positive peut provoquer un œdème pulmonaire de sevrage.\n\nEn cas d’insuffisance ventriculaire droite, évite la distension, l’hypoxémie, l’hypercapnie et l’acidose. Chacune augmente la postcharge droite."
+    },
+    {
+      "titre": "Traumatisme crânien et hypertension intracrânienne",
+      "texte": "La PaCO2 règle le diamètre des vaisseaux cérébraux. L’hypercapnie augmente la pression intracrânienne. L’hypocapnie expose à l’ischémie.\n\n- **PaCO2** : 35 à 45 mmHg, avec un capnogramme continu et un écart PaCO2 − EtCO2 vérifié.\n- **PaO2** : 80 à 120 mmHg.\n- **Pression de perfusion cérébrale** : 60 à 70 mmHg.\n- **PEP** : une valeur modérée est possible si la pression artérielle est maintenue. Surveiller la pression intracrânienne à chaque palier.\n- **Signe d’engagement** : hyperventilation brève, le temps du traitement spécifique.\n\nEn cas de SDRA associé, l’hypercapnie permissive n’est pas une option simple. Le compromis se décide avec le monitorage de la pression intracrânienne."
+    },
+    {
+      "titre": "Bloc opératoire et poumon sain",
+      "texte": "La stratégie protectrice est un ensemble : volume courant modéré, PEP, FiO2 limitée, pression motrice surveillée. Les essais qui ne changent qu’un seul élément sont souvent négatifs.\n\nPendant une **cœlioscopie**, pointe et plateau montent ensemble car la paroi devient plus rigide. Une partie de cette pression ne distend pas le poumon. Contrôle la position de la sonde : la carène remonte et une intubation sélective est possible.\n\nLes recrutements ne sont pas systématiques. S’ils sont faits, la pression et la durée sont les plus faibles efficaces."
+    },
+    {
+      "titre": "Fibrose pulmonaire",
+      "texte": "La compliance est basse et peu d’alvéoles peuvent être rouvertes. Une PEP qui serait utile dans un SDRA recrutable étire ici les zones encore saines.\n\n- Petit volume courant, PEP basse, fréquence plus élevée si besoin.\n- Hypercapnie modérée acceptée si elle est tolérée.\n- Recherche d’une cause réversible : infection, embolie, œdème, pneumothorax.\n- Discussion précoce des objectifs de soins et d’une éventuelle transplantation, car la mortalité sous ventilation invasive est élevée."
+    },
+    {
+      "titre": "VNI : indications et sécurité",
+      "texte": "| Situation | Place de la VNI |\n|---|---|\n| BPCO avec pH ≤ 7,35 et hypercapnie | Recommandée |\n| OAP cardiogénique | Recommandée, CPAP ou deux niveaux |\n| Extubation à haut risque | Préventive |\n| Immunodéprimé hypoxémique | Essai précoce possible, sous surveillance étroite |\n| Hypoxémie de novo | Pas de recommandation ferme, haut débit souvent préféré |\n| Asthme aigu grave | Intérêt non établi, ne doit pas retarder l’intubation |\n\n**Contre-indications** : arrêt respiratoire, choc non contrôlé, vomissements, voies aériennes non protégées, agitation majeure, traumatisme facial, pneumothorax non drainé.\n\n**Fuite** : elle prolonge l’insufflation et provoque des auto-déclenchements. Corrige l’interface, baisse les pressions si possible, limite le temps inspiratoire maximal vers 1 s."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Poids prédit, homme",
+      "formule": "50 + 0,91 × (taille en cm − 152,4)",
+      "unite": "kg",
+      "repere": "Femme : remplacer 50 par 45,5"
+    },
+    {
+      "nom": "Pression de perfusion cérébrale",
+      "formule": "PPC = PAM − PIC",
+      "unite": "mmHg",
+      "repere": "60 à 70"
+    },
+    {
+      "nom": "Ventilation minute pour une PaCO2 cible",
+      "formule": "VE cible = VE actuelle × PaCO2 actuelle / PaCO2 cible",
+      "unite": "L/min",
+      "repere": "Suppose un espace mort et une production de CO2 stables"
+    },
+    {
+      "nom": "Pression motrice",
+      "formule": "ΔP = Pplat − PEPtot",
+      "unite": "cmH2O",
+      "repere": "À comparer avant et après chaque changement de PEP"
+    }
+  ],
+  "pieges": [
+    "Régler le volume courant de l’obèse sur son poids réel.",
+    "Juger une PEP sur la seule PaO2, sans regarder la pression artérielle ni la pression motrice.",
+    "Hyperventiler préventivement un traumatisé crânien.",
+    "Se fier à l’EtCO2 sans connaître son écart avec la PaCO2.",
+    "Appliquer à la fibrose la PEP élevée d’un SDRA recrutable.",
+    "Poursuivre une VNI dans l’hypoxémie de novo parce que la SpO2 est bonne, malgré un grand volume courant et une tachypnée.",
+    "Serrer le masque au lieu de changer d’interface."
+  ],
+  "essais": [
+    {
+      "titre": "Obésité : PEP ou position",
+      "consigne": "Avec une PEP de 5, la pression motrice est à 11,3 cmH2O, le P/F à 210 et la pression artérielle moyenne à 66 mmHg. Monte la PEP à 15 : le P/F atteint 245 mais la pression artérielle moyenne descend à 60. Reviens à une PEP de 8 et passe en position proclive : P/F proche de 230, pression motrice à 10,3 cmH2O et pression artérielle moyenne à 68 mmHg.",
+      "profil": "obese",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 400,
+        "fr": 18,
+        "pep": 5,
+        "fio2": 50,
+        "debit": 60
+      }
+    },
+    {
+      "titre": "PaCO2 et pression intracrânienne",
+      "consigne": "Fréquence 10/min : PaCO2 58, PIC 38 et pression de perfusion 45 mmHg. Monte à 13/min : la PIC descend à 24 mmHg pour une PaCO2 à 45. À 17/min, la PIC est à 17 mais la PaCO2 est à 34 mmHg, juste sous la cible habituelle. Cherche la fréquence qui garde une PaCO2 entre 35 et 45 mmHg.",
+      "profil": "htic",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 500,
+        "fr": 10,
+        "pep": 5,
+        "fio2": 40
+      }
+    },
+    {
+      "titre": "Fibrose : la PEP qui distend",
+      "consigne": "Avec une PEP de 5, le plateau est à 21 et la pression motrice à 16 cmH2O. Monte la PEP à 10 : le plateau passe à 33 et la pression motrice à 22 ou 23. Le P/F ne change presque pas et la pression artérielle moyenne descend de 63 à 49 mmHg. La réponse du simulateur est ici plus marquée que chez la plupart des patients. Reviens à 5, puis essaie 300 mL à 30/min : la pression motrice descend à 12 cmH2O, avec une PaCO2 qui monte de 36 à 42 mmHg.",
+      "profil": "fibrose",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 380,
+        "fr": 24,
+        "pep": 5,
+        "fio2": 50,
+        "debit": 60,
+        "pmax": 70
+      }
+    }
+  ]
+}

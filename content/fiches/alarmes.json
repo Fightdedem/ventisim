@@ -1,0 +1,120 @@
+{
+  "id": "alarmes",
+  "titre": "Raisonner devant une alarme du ventilateur",
+  "resume": "Le patient d’abord, la machine ensuite. L’écart entre pression de pointe et pression de plateau sépare un problème de résistance d’un problème de compliance.",
+  "horsCours": true,
+  "source": "Hors cours. Surveillance respiratoire en réanimation (DOI 10.1186/cc11146), mécanique respiratoire (DOI 10.4187/respcare.03410), recommandation AARC sur l’évaluation du patient ventilé (DOI 10.1177/19433654261502533), recommandations SFAR/SRLF 2019 (DOI 10.1186/s13613-019-0483-1), échographie pulmonaire (DOI 10.1007/s00134-012-2513-4)",
+  "essentiel": [
+    "Toute alarme avec désaturation impose de regarder le patient, de passer la FiO2 à 100 % et de ventiler au ballon en cas de doute.",
+    "Pointe haute et plateau stable : la résistance augmente. Cherche dans le circuit, la sonde et les bronches.",
+    "Pointe et plateau hauts ensemble : la compliance baisse. Cherche dans le poumon, la plèvre, la paroi et l’abdomen.",
+    "Une alarme de pression haute s’accompagne souvent d’une perte de volume : lis toujours le volume expiré.",
+    "En pression contrôlée et en aide inspiratoire, l’alarme utile est celle du volume expiré ou de la ventilation minute.",
+    "Un capnogramme brutalement plat évoque une sonde déplacée ou une déconnexion jusqu’à preuve du contraire.",
+    "Un pneumothorax compressif avec collapsus se décomprime sans attendre la radiographie.",
+    "Une sonde d’aspiration qui ne descend pas localise l’obstacle dans la sonde d’intubation."
+  ],
+  "sections": [
+    {
+      "titre": "Conduite immédiate",
+      "texte": "1. Regarder le patient : coloration, mouvements du thorax, conscience, pouls.\n2. Passer la FiO2 à 100 %.\n3. Lire trois informations : capnogramme, volume expiré, pression de pointe.\n4. Ausculter les deux champs pulmonaires et l’épigastre. Vérifier le repère de la sonde aux dents.\n5. Passer une sonde d’aspiration.\n6. Si la cause n’est pas évidente, débrancher et ventiler au ballon, avec une valve de PEP si le patient en dépend.\n7. En cas de collapsus, penser à l’hyperinflation et au pneumothorax compressif.\n\nLe ballon aide au diagnostic. Une ventilation facile oriente vers la machine ou le circuit. Une ventilation dure oriente vers la sonde ou le patient."
+    },
+    {
+      "titre": "Pression haute : pointe contre plateau",
+      "texte": "La pause télé-inspiratoire, chez un patient passif et à débit constant, sépare deux familles.\n\n| | Pointe haute, plateau stable | Pointe et plateau hauts |\n|---|---|---|\n| Mécanisme | Résistance augmentée | Compliance diminuée ou distension |\n| Machine et circuit | Plicature, eau, filtre saturé | Volume courant réglé trop haut |\n| Sonde | Morsure, bouchon, plicature | Intubation sélective |\n| Patient | Bronchospasme, sécrétions | Pneumothorax, atélectasie, œdème, SDRA, hyperpression abdominale |\n| Premier geste | Aspirer, lever la plicature, bronchodilatateur | Vérifier le repère, ausculter, échographie |\n\nUn bronchospasme peut aussi élever le plateau quand une PEP intrinsèque s’installe. Une toux ou une lutte contre le ventilateur élève la pression sans cause mécanique : la mesure du plateau est alors ininterprétable."
+    },
+    {
+      "titre": "Pression basse, volume bas, fuite",
+      "texte": "**Pression et volume effondrés, capnogramme plat** : déconnexion ou extubation accidentelle. Reconnecter ou ventiler au ballon immédiatement.\n\n**Volume expiré inférieur au volume inspiré** : fuite. Chercher dans cet ordre :\n- ballonnet (pression à maintenir entre 20 et 30 cmH2O) ;\n- position de la sonde, hernie entre les cordes vocales ;\n- raccords, piège à eau, chambre d’humidification ;\n- drain thoracique qui bulle.\n\nUne fuite peut provoquer un **auto-déclenchement** : la fréquence affichée augmente sans effort du patient.\n\n**Volume bas en pression contrôlée ou en aide inspiratoire, sans fuite** : obstruction, baisse de compliance, effort plus faible."
+    },
+    {
+      "titre": "Quatre causes à reconnaître vite",
+      "texte": "| | Bouchon de sonde | Bronchospasme | Intubation sélective | Pneumothorax compressif |\n|---|---|---|---|---|\n| Pointe | Haute | Haute | Haute | Haute |\n| Plateau | Stable | Stable, puis monte si piégeage | Monte | Monte nettement |\n| Auscultation | Murmure diminué des deux côtés | Sibilants, ou silence si très sévère | Asymétrie, souvent silence à gauche | Silence et tympanisme d’un côté |\n| Sonde d’aspiration | Bute | Passe | Passe | Passe |\n| Pression artérielle | Conservée au début | Baisse si distension | Conservée | Effondrée |\n| Échographie | Glissement présent si le poumon est ventilé | Glissement présent | Glissement aboli, pouls pulmonaire présent | Glissement et pouls pulmonaire absents, parfois point poumon |\n| Geste | Aspirer ou changer la sonde | Bronchodilatateur, baisse de la fréquence | Reculer la sonde | Décomprimer puis drainer |"
+    },
+    {
+      "titre": "Régler des alarmes utiles",
+      "texte": "Des seuils trop larges cachent l’aggravation. Des seuils trop serrés sonnent sans cesse et finissent par être ignorés.\n\n- **Pression haute** : environ 10 cmH2O au-dessus de la pression de pointe habituelle. À relever de façon réfléchie dans l’asthme grave, sous contrôle du plateau.\n- **Volume expiré bas** et **ventilation minute basse** : proches des valeurs du patient, surtout en mode en pression.\n- **Fréquence haute** : elle signale une détresse, une douleur ou un auto-déclenchement.\n- **Apnée** : toujours active en ventilation spontanée, avec une ventilation de secours vérifiée.\n\nRevois les seuils à chaque prise de poste et à chaque changement de mode."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Résistance",
+      "formule": "R = (Ppic − Pplat) / débit",
+      "unite": "cmH2O/L/s",
+      "repere": "Débit constant ; environ 10 à 15 chez un adulte intubé"
+    },
+    {
+      "nom": "Compliance du système respiratoire",
+      "formule": "Crs = VT / (Pplat − PEPtot)",
+      "unite": "mL/cmH2O",
+      "repere": "Environ 50 à 80 chez un adulte ventilé au poumon sain"
+    },
+    {
+      "nom": "Fuite",
+      "formule": "(VTi − VTe) / VTi × 100",
+      "unite": "%",
+      "repere": "Vérifier d’abord le capteur"
+    },
+    {
+      "nom": "Ventilation minute réellement reçue",
+      "formule": "VE = VTe × FR",
+      "unite": "L/min",
+      "repere": "Utiliser le volume expiré, pas le volume réglé"
+    }
+  ],
+  "pieges": [
+    "Neutraliser l’alarme avant d’avoir regardé le patient.",
+    "Interpréter le plateau d’un volume tronqué par la limite de pression : il est bas parce que le volume est petit.",
+    "Attendre une alarme de pression haute en pression contrôlée : elle ne sonnera pas en cas de bouchon.",
+    "Drainer un thorax silencieux sans avoir vérifié le repère de la sonde.",
+    "Affirmer un pneumothorax sur la seule abolition du glissement pleural.",
+    "Se rassurer avec une SpO2 normale juste après une déconnexion.",
+    "Curariser un patient qui lutte sans avoir éliminé une obstruction ou une sonde déplacée."
+  ],
+  "essais": [
+    {
+      "titre": "Résistance ou compliance",
+      "consigne": "Au départ, la pointe est à 23 et le plateau à 13 cmH2O. Déclenche l’incident « Bouchon ou plicature de la sonde » : la pointe monte vers 49, le plateau reste à 14. Traite, puis déclenche « Intubation sélective » : la pointe est à 27, le plateau à 18 et la SpO2 chute vers 82 %. Traite, puis déclenche « Pneumothorax compressif » : le plateau dépasse 20 et la pression artérielle moyenne s’effondre vers 35 mmHg.",
+      "profil": "sain",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 500,
+        "fr": 14,
+        "pep": 5,
+        "fio2": 40,
+        "debit": 50,
+        "pmax": 80
+      }
+    },
+    {
+      "titre": "L’alarme qui ne sonne pas",
+      "consigne": "Le patient est en pression contrôlée. Déclenche « Bouchon ou plicature de la sonde ». La pression de pointe reste à 15 cmH2O, mais le volume courant passe d’environ 480 à 290 mL. Traite, puis essaie « Bronchospasme » : le volume tombe vers 185 mL, toujours sans montée de pression. Choisis les seuils de volume expiré qui t’auraient alerté.",
+      "profil": "sain",
+      "patient": {},
+      "reglages": {
+        "mode": "VPC",
+        "pinsp": 10,
+        "ti": 1,
+        "fr": 14,
+        "pep": 5,
+        "fio2": 40
+      }
+    },
+    {
+      "titre": "Une limite de pression qui coupe le volume",
+      "consigne": "La limite de pression est à 40 cmH2O. Déclenche « Bouchon ou plicature de la sonde ». La pointe plafonne à 40 et le volume expiré s’effondre sous 100 mL, alors que 500 mL sont réglés. Regarde la ventilation minute, puis aspire la sonde et vérifie le retour du volume.",
+      "profil": "sain",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 500,
+        "fr": 14,
+        "pep": 5,
+        "fio2": 40,
+        "debit": 50,
+        "pmax": 40
+      }
+    }
+  ]
+}

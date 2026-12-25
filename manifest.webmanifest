@@ -1,0 +1,2 @@
+{ "name": "VentiSim : simulateur de ventilation mécanique", "short_name": "VentiSim", "lang": "fr", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0f1a20", "theme_color": "#0f1a20",
+  "icons": [ { "src": "icons/icone.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "icons/icone-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icons/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" } ] }

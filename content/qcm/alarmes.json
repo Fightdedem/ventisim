@@ -1,0 +1,382 @@
+[
+  {
+    "id": "alarmes-01",
+    "cours": "alarmes",
+    "theme": "Premières mesures",
+    "niveau": 1,
+    "question": "L’alarme de pression haute sonne chez un patient intubé. La SpO2 passe de 96 à 82 % en une minute. Quelles sont les premières actions adaptées ?",
+    "propositions": [
+      {
+        "t": "Regarder et examiner le patient avant de modifier les réglages",
+        "v": true,
+        "e": "Coloration, mouvements du thorax, auscultation, pouls et position de la sonde orientent en quelques secondes. L’alarme signale un problème, elle ne donne pas le diagnostic."
+      },
+      {
+        "t": "Neutraliser l’alarme et attendre le gaz du sang",
+        "v": false,
+        "e": "Le résultat arrive trop tard et n’oriente pas sur la cause mécanique. On peut couper le son brièvement, uniquement en restant au lit du patient et en cherchant la cause."
+      },
+      {
+        "t": "Passer la FiO2 à 100 %",
+        "v": true,
+        "e": "La mesure est simple, rapide et donne une marge de sécurité pendant la recherche de la cause. La FiO2 est réduite dès que la situation est contrôlée."
+      },
+      {
+        "t": "Débrancher le ventilateur et ventiler au ballon si la cause n’est pas évidente",
+        "v": true,
+        "e": "Le ballon sépare un problème de machine ou de circuit d’un problème de sonde ou de poumon. Dans un SDRA sévère, utilise une valve de PEP pour limiter le dérecrutement."
+      },
+      {
+        "t": "Injecter d’emblée un curare",
+        "v": false,
+        "e": "Un curare masque les signes et peut être fatal si la sonde est déplacée ou obstruée. Il se discute seulement après avoir éliminé ces causes."
+      }
+    ],
+    "explication": "Devant une désaturation avec alarme, on traite le patient avant la machine. Suis un ordre fixe : oxygène, inspection, auscultation, capnogramme, sonde d’aspiration, puis ventilation manuelle en cas de doute. La facilité à ventiler au ballon et le passage de la sonde d’aspiration orientent vite. Si le patient est en collapsus et distendu, pense à le laisser expirer.",
+    "exemple": "Le ballon insuffle facilement et la SpO2 remonte : le problème est en amont de la sonde (circuit, filtre, valve, réglage). Le ballon est très dur : le problème est dans la sonde, les bronches, la plèvre ou le poumon.",
+    "source": "Hors cours. Surveillance respiratoire en réanimation, Crit Care 2012;16:219, DOI 10.1186/cc11146 ; recommandation AARC sur l’évaluation du patient ventilé, DOI 10.1177/19433654261502533",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-02",
+    "cours": "alarmes",
+    "theme": "Pression de pointe haute, plateau stable",
+    "niveau": 1,
+    "question": "En volume contrôlé à débit constant, la pression de pointe passe de 24 à 48 cmH2O alors que la pression de plateau reste à 15 cmH2O. Quelles causes sont compatibles ?",
+    "propositions": [
+      {
+        "t": "Un pneumothorax compressif",
+        "v": false,
+        "e": "Il réduit la compliance et élève la pression de plateau autant que la pression de pointe. L’écart entre les deux change peu."
+      },
+      {
+        "t": "Une morsure ou une plicature de la sonde",
+        "v": true,
+        "e": "Le rétrécissement augmente la résistance. Il faut plus de pression pour faire passer le même débit, sans changement de la pression alvéolaire de fin d’insufflation."
+      },
+      {
+        "t": "Une sonde partiellement obstruée par des sécrétions",
+        "v": true,
+        "e": "La résistance varie avec la puissance quatre du rayon en régime laminaire. Un dépôt modéré suffit à élever nettement la pression de pointe."
+      },
+      {
+        "t": "Une atélectasie d’un poumon entier",
+        "v": false,
+        "e": "Le même volume entre dans un seul poumon, donc le plateau monte. Une résistance isolée ne l’explique pas."
+      },
+      {
+        "t": "Un bronchospasme",
+        "v": true,
+        "e": "La résistance bronchique augmente l’écart entre pointe et plateau. Si une PEP intrinsèque s’installe, le plateau finit par monter aussi."
+      }
+    ],
+    "explication": "Une pause télé-inspiratoire de quelques dixièmes de seconde sépare deux familles de causes. Pointe haute et plateau stable : la résistance augmente, cherche entre la machine et les bronches. Pointe et plateau élevés ensemble : la compliance baisse, ou le volume pulmonaire est trop grand, cherche dans le poumon, la plèvre, la paroi ou l’abdomen. Le raisonnement n’est valable qu’à débit et volume constants chez un patient passif.",
+    "exemple": "Débit 60 L/min, soit 1 L/s. Avant : (24 − 15) / 1 = 9 cmH2O/L/s. Pendant l’alarme : (48 − 15) / 1 = 33 cmH2O/L/s. La résistance a été multipliée par plus de 3.",
+    "source": "Hors cours. Mécanique respiratoire du patient ventilé, Respir Care 2014;59:1773-1794, DOI 10.4187/respcare.03410",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-03",
+    "cours": "alarmes",
+    "theme": "Calcul de la mécanique pendant l’alarme",
+    "niveau": 3,
+    "question": "Volume contrôlé : volume courant 480 mL, débit constant 60 L/min, PEP 5 cmH2O, sans PEP intrinsèque. La pression de pointe passe de 24 à 42 cmH2O et le plateau de 14 à 32 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La résistance est restée à 10 cmH2O/L/s",
+        "v": true,
+        "e": "(24 − 14) / 1 = 10 avant et (42 − 32) / 1 = 10 après. L’écart entre pointe et plateau n’a pas changé."
+      },
+      {
+        "t": "La compliance est passée d’environ 53 à 18 mL/cmH2O",
+        "v": true,
+        "e": "Avant : 480 / (14 − 5) = 53. Après : 480 / (32 − 5) = 17,8. Elle a été divisée par trois."
+      },
+      {
+        "t": "Un bouchon proximal dans la sonde explique le mieux ces chiffres",
+        "v": false,
+        "e": "Une obstruction de la sonde augmenterait l’écart entre pointe et plateau. Ici, seule la pression élastique augmente."
+      },
+      {
+        "t": "Un bronchodilatateur est le traitement le plus logique",
+        "v": false,
+        "e": "La résistance est stable, donc un bronchospasme est peu probable. Il faut chercher une cause restrictive aiguë."
+      },
+      {
+        "t": "Un pneumothorax, une intubation sélective ou une atélectasie massive sont à rechercher en premier",
+        "v": true,
+        "e": "Ces trois causes réduisent brutalement le volume pulmonaire ventilé ou compriment le poumon. L’auscultation, le repère de la sonde et l’échographie pleurale les séparent rapidement."
+      }
+    ],
+    "explication": "Le calcul confirme ce que l’œil voit : la pression de pointe et le plateau ont monté de la même valeur, 18 cmH2O. Une baisse aiguë de compliance oriente vers le pneumothorax, l’intubation sélective, l’atélectasie, l’œdème pulmonaire, une hyperpression abdominale ou une rigidité. L’installation en quelques minutes rend les trois premières causes prioritaires.",
+    "exemple": "Contre-exemple avec le même patient : pointe à 42 mais plateau à 14. La résistance serait (42 − 14) / 1 = 28 cmH2O/L/s et la compliance resterait à 53 mL/cmH2O. On passerait d’abord une sonde d’aspiration.",
+    "source": "Hors cours. Mécanique respiratoire du patient ventilé, Respir Care 2014;59:1773-1794, DOI 10.4187/respcare.03410",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-04",
+    "cours": "alarmes",
+    "theme": "Pneumothorax compressif",
+    "niveau": 2,
+    "question": "Patient sous ventilation mécanique pour un SDRA. En quelques minutes : pression artérielle 65/40 mmHg, SpO2 78 %, plateau de 27 à 41 cmH2O, silence auscultatoire et tympanisme à droite. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Il faut obtenir une radiographie de thorax avant de décomprimer",
+        "v": false,
+        "e": "Le tableau clinique et le collapsus suffisent. Sous pression positive, l’évolution vers l’arrêt circulatoire peut se faire en quelques minutes. L’échographie ne se justifie que si elle est immédiate."
+      },
+      {
+        "t": "Une décompression pleurale immédiate est indiquée, suivie d’un drainage",
+        "v": true,
+        "e": "L’exsufflation à l’aiguille ou la thoracostomie au doigt lève la compression. Le drainage reste nécessaire, car la ventilation en pression positive entretient la fuite d’air."
+      },
+      {
+        "t": "L’abolition du glissement pleural en échographie suffit à affirmer le pneumothorax",
+        "v": false,
+        "e": "Ce signe n’est pas spécifique : une intubation sélective, une atélectasie, une symphyse ou une apnée l’abolissent aussi. Le point poumon est le signe spécifique, mais il manque si le pneumothorax est complet."
+      },
+      {
+        "t": "Augmenter la PEP est la première mesure contre l’hypoxémie",
+        "v": false,
+        "e": "La PEP augmente la fuite d’air et la pression intrathoracique, et réduit encore le retour veineux. On réduit au contraire les pressions en attendant le geste."
+      },
+      {
+        "t": "Le collapsus s’explique surtout par la gêne au retour veineux et la compression cardiaque",
+        "v": true,
+        "e": "L’air sous pression comprime les veines caves et les cavités droites. Le débit cardiaque chute et ne se corrige durablement qu’après la décompression."
+      }
+    ],
+    "explication": "Sous ventilation mécanique, un pneumothorax peut devenir compressif très vite. L’association d’une montée du plateau, d’un silence unilatéral et d’un collapsus doit conduire au geste sans attendre l’imagerie. Chez l’adulte, les recommandations diffèrent sur le site de l’aiguille : 4e ou 5e espace intercostal juste en avant de la ligne axillaire moyenne, ou 2e espace sur la ligne médio-claviculaire. À gauche, la voie latérale expose davantage le cœur. Une aiguille longue, d’environ 7 cm, échoue moins souvent. L’échec de l’aiguille n’élimine pas le diagnostic, car elle peut être trop courte ou se couder.",
+    "exemple": "Exsufflation à droite : bruit d’air sous pression, pression artérielle à 100/60 mmHg en une minute, plateau de 41 à 30 cmH2O. Un drain est posé aussitôt, puis la radiographie contrôle sa position.",
+    "source": "Hors cours. Présentation du pneumothorax compressif selon le mode ventilatoire, Ann Surg 2015;261:1068-1078, DOI 10.1097/SLA.0000000000001073 ; site et longueur de l’aiguille, méta-analyse, World J Emerg Surg 2025;20:39, DOI 10.1186/s13017-025-00613-7 ; recommandations sur l’échographie pulmonaire, Intensive Care Med 2012;38:577-591, DOI 10.1007/s00134-012-2513-4",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-05",
+    "cours": "alarmes",
+    "theme": "Intubation sélective",
+    "niveau": 2,
+    "question": "Femme de 160 cm. Après un changement de position, la SpO2 passe de 97 à 86 %. Le plateau monte de 15 à 24 cmH2O. Le murmure est aboli à gauche. La pression artérielle est stable. La sonde, fixée à 21 cm aux arcades dentaires, est maintenant à 27 cm. En échographie, le glissement est absent à gauche mais un pouls pulmonaire est visible. Quelles mesures sont adaptées ?",
+    "propositions": [
+      {
+        "t": "Poser un drain thoracique gauche",
+        "v": false,
+        "e": "Le pouls pulmonaire montre que les deux feuillets pleuraux sont en contact. Il élimine un pneumothorax à l’endroit examiné. Un drain exposerait à une lésion du poumon."
+      },
+      {
+        "t": "Augmenter la PEP à 15 cmH2O",
+        "v": false,
+        "e": "Le poumon gauche n’est plus relié à la sonde. La PEP distendrait le poumon droit et pourrait dévier la perfusion vers le côté non ventilé."
+      },
+      {
+        "t": "Administrer un bronchodilatateur en nébulisation",
+        "v": false,
+        "e": "L’augmentation du plateau et l’asymétrie n’évoquent pas une obstruction bronchique diffuse. Le traitement ne corrigerait pas la position de la sonde."
+      },
+      {
+        "t": "Prescrire un angioscanner à la recherche d’une embolie pulmonaire",
+        "v": false,
+        "e": "Une embolie n’explique ni l’abolition unilatérale du murmure, ni la hausse du plateau. Le transport retarderait un geste simple."
+      },
+      {
+        "t": "Retirer la sonde de quelques centimètres sous contrôle, puis vérifier la ventilation bilatérale",
+        "v": true,
+        "e": "La sonde a avancé de 6 cm et a probablement pénétré dans la bronche souche droite. On dégonfle le ballonnet, on la ramène au repère initial, on regonfle et on contrôle l’auscultation et la radiographie."
+      }
+    ],
+    "explication": "L’intubation sélective est le plus souvent droite, car la bronche souche droite est plus verticale. Tout le volume courant entre dans un seul poumon, donc le plateau monte et un shunt apparaît à gauche. Le repère de la sonde est la première information à vérifier. L’hémodynamique stable, le pouls pulmonaire et le recul de la sonde évitent un drainage inutile.",
+    "exemple": "Dans le simulateur, l’intubation sélective d’un patient au poumon sain fait passer le plateau de 13 à 18 cmH2O et la SpO2 de 99 à 82 %, avec une pression artérielle presque stable. Le pneumothorax, lui, effondre la pression artérielle.",
+    "source": "Hors cours. Recommandations sur l’échographie pulmonaire, Intensive Care Med 2012;38:577-591, DOI 10.1007/s00134-012-2513-4 ; recommandations SFAR/SRLF 2019, DOI 10.1186/s13613-019-0483-1",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-06",
+    "cours": "alarmes",
+    "theme": "Fuite et volume expiré bas",
+    "niveau": 2,
+    "question": "En volume assisté contrôlé, l’alarme de volume expiré bas sonne. Volume inspiré 450 mL, volume expiré 280 mL. Un gargouillement est audible au niveau du cou. La fréquence affichée passe de 16 à 24/min. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La fuite représente environ 38 % du volume insufflé",
+        "v": true,
+        "e": "(450 − 280) / 450 = 0,378. Une fuite de cette taille compromet la ventilation alvéolaire et le maintien de la PEP."
+      },
+      {
+        "t": "La pression du ballonnet doit être mesurée et ramenée entre 20 et 30 cmH2O",
+        "v": true,
+        "e": "Sous 20 cmH2O, le risque de fuite et de micro-inhalation augmente. Au-dessus de 30 cmH2O, la perfusion de la muqueuse trachéale est menacée."
+      },
+      {
+        "t": "L’augmentation de la fréquence peut être un auto-déclenchement",
+        "v": true,
+        "e": "La fuite fait baisser le débit ou la pression du circuit pendant l’expiration. Le trigger l’interprète comme un effort du patient."
+      },
+      {
+        "t": "Augmenter le volume courant réglé à 700 mL est la bonne correction durable",
+        "v": false,
+        "e": "La compensation ne traite pas la cause et le volume réel deviendrait imprévisible. Si la fuite cesse brutalement, le patient recevrait un volume dangereux."
+      },
+      {
+        "t": "Si le ballonnet se dégonfle à nouveau, une sonde trop haute ou un ballonnet percé sont à rechercher",
+        "v": true,
+        "e": "Une hernie du ballonnet entre les cordes vocales donne une fuite malgré un gonflage répété. On contrôle le repère et la position de la sonde, puis on prépare un changement de sonde sécurisé."
+      }
+    ],
+    "explication": "Un volume expiré inférieur au volume inspiré signe une fuite, une fois le capteur vérifié. On la localise du patient vers la machine : ballonnet, sonde, raccords, piège à eau, chambre d’humidification, drain thoracique. Un drain qui bulle explique un écart sans fuite de ballonnet. La pression de ballonnet se mesure au manomètre, car la palpation est trompeuse.",
+    "exemple": "Pression du ballonnet mesurée à 12 cmH2O, ramenée à 26 cmH2O. Le volume expiré remonte à 440 mL et la fréquence revient à 16/min : l’auto-déclenchement était lié à la fuite.",
+    "source": "Hors cours. Surveillance de la pression du ballonnet, Curr Opin Crit Care 2013;19:440-447, DOI 10.1097/MCC.0b013e3283636b71 ; Crit Care 2012;16:219, DOI 10.1186/cc11146",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-07",
+    "cours": "alarmes",
+    "theme": "Alarmes en pression contrôlée",
+    "niveau": 2,
+    "question": "Un patient passif est ventilé en pression contrôlée. Un bouchon obstrue partiellement sa sonde. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "L’alarme de pression haute sera la première à sonner",
+        "v": false,
+        "e": "Le ventilateur limite la pression à la consigne. Elle reste donc stable, même si la sonde se bouche. Une alarme de pression peut manquer jusqu’au bout."
+      },
+      {
+        "t": "Le volume courant expiré diminue",
+        "v": true,
+        "e": "La même pression pousse un débit plus faible à travers une résistance plus grande. Si le temps inspiratoire est insuffisant, le volume chute."
+      },
+      {
+        "t": "Les alarmes de volume expiré et de ventilation minute basses sont les alarmes essentielles",
+        "v": true,
+        "e": "Dans ce mode, le volume est la variable qui révèle l’aggravation. Des seuils trop larges rendent l’obstruction silencieuse."
+      },
+      {
+        "t": "Le débit inspiratoire décroît plus lentement et peut ne plus revenir à zéro en fin d’insufflation",
+        "v": true,
+        "e": "La constante de temps s’allonge avec la résistance. La courbe s’aplatit, ce qui la distingue d’une baisse de compliance, où le débit chute vite."
+      },
+      {
+        "t": "En volume contrôlé, le même bouchon laisserait la pression de pointe inchangée",
+        "v": false,
+        "e": "À débit imposé, la pression de pointe monte avec la résistance. C’est alors l’alarme de pression haute qui prévient."
+      }
+    ],
+    "explication": "Le signe d’alerte dépend de la variable laissée libre. En volume contrôlé, la pression varie. En pression contrôlée et en aide inspiratoire, le volume varie. Dans les modes à volume cible régulé par la pression, la machine augmente la pression pour maintenir le volume jusqu’à sa limite. À chaque changement de mode, revois les seuils d’alarme.",
+    "exemple": "Simulateur, poumon sain en pression contrôlée 10 au-dessus d’une PEP de 5. Avec un bouchon, la pression de pointe reste à 15 cmH2O mais le volume courant passe de 478 à 289 mL. Avec un bronchospasme, il tombe à 185 mL.",
+    "source": "Hors cours. Mécanique respiratoire du patient ventilé, Respir Care 2014;59:1773-1794, DOI 10.4187/respcare.03410 ; recommandation AARC sur l’évaluation du patient ventilé, DOI 10.1177/19433654261502533",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-08",
+    "cours": "alarmes",
+    "theme": "Limite de pression et volume délivré",
+    "niveau": 3,
+    "question": "Volume contrôlé, volume courant réglé 450 mL, limite de pression haute 40 cmH2O. À chaque cycle, la pression atteint 40 puis l’insufflation s’arrête. Le volume expiré est de 130 mL. La pause affiche un plateau de 13 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le patient est hypoventilé, bien que le ventilateur soit réglé à 450 mL",
+        "v": true,
+        "e": "Un volume de 130 mL couvre à peine l’espace mort. La ventilation alvéolaire est presque nulle et la PaCO2 monte rapidement."
+      },
+      {
+        "t": "Le plateau de 13 cmH2O prouve que la mécanique alvéolaire est normale",
+        "v": false,
+        "e": "Il est mesuré avec un très petit volume, donc il est forcément bas. Il ne peut pas être comparé à celui obtenu à 450 mL."
+      },
+      {
+        "t": "La machine interrompt l’insufflation dès que la limite de pression est atteinte",
+        "v": true,
+        "e": "Sur la plupart des ventilateurs, cette limite est aussi un critère de fin d’insufflation. L’alarme de pression haute s’accompagne donc d’une perte de volume."
+      },
+      {
+        "t": "Il suffit de relever la limite à 80 cmH2O et de quitter la chambre",
+        "v": false,
+        "e": "Relever temporairement la limite peut rétablir le volume, mais ne traite pas l’obstruction. Cette mesure se fait au lit, en cherchant la cause et en contrôlant le plateau."
+      },
+      {
+        "t": "Le passage de la sonde d’aspiration est une étape prioritaire",
+        "v": true,
+        "e": "Une pression qui atteint la limite après si peu de volume évoque d’abord une obstruction proximale. Si la sonde d’aspiration ne descend pas, il faut lever la plicature ou changer la sonde."
+      }
+    ],
+    "explication": "En pratique, l’alarme de pression haute signale souvent une hypoventilation. Lis toujours le volume expiré à côté de la pression. Ventile au ballon avec de l’oxygène pur si le volume reste effondré. Une fois l’obstruction levée, remets la limite de pression à un niveau protecteur, en général environ 10 cmH2O au-dessus de la pression de pointe habituelle.",
+    "exemple": "Avec 130 mL à 16/min, la ventilation minute est de 2,1 L/min au lieu de 7,2 L/min. Si l’on retient 130 mL d’espace mort, la ventilation alvéolaire est proche de zéro.",
+    "source": "Hors cours. Surveillance respiratoire en réanimation, Crit Care 2012;16:219, DOI 10.1186/cc11146 ; Respir Care 2014;59:1773-1794, DOI 10.4187/respcare.03410",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-09",
+    "cours": "alarmes",
+    "theme": "Déconnexion et pression basse",
+    "niveau": 1,
+    "question": "Alarmes simultanées de pression basse et de volume expiré bas chez un patient curarisé. Le capnogramme devient plat. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Une déconnexion du circuit est la première hypothèse à vérifier",
+        "v": true,
+        "e": "La pression n’est plus transmise au poumon et le gaz ne revient pas à la machine. On suit le circuit des yeux et des mains, de la sonde jusqu’au ventilateur."
+      },
+      {
+        "t": "Une extubation accidentelle peut donner le même tableau",
+        "v": true,
+        "e": "Une sonde sortie de la trachée ne ramène plus de CO2 expiré. Le repère aux dents peut sembler correct alors que la sonde est enroulée dans la bouche."
+      },
+      {
+        "t": "La SpO2 encore normale à 98 % écarte un problème grave",
+        "v": false,
+        "e": "Les réserves en oxygène retardent la désaturation, surtout après une FiO2 élevée. Le capnogramme et le volume expiré changent immédiatement."
+      },
+      {
+        "t": "Un bronchospasme sévère est l’explication la plus probable",
+        "v": false,
+        "e": "En volume contrôlé, il élève la pression de pointe. Il donne un capnogramme en pente, sauf obstruction presque totale. La pression basse oriente vers une fuite ou une déconnexion."
+      },
+      {
+        "t": "Chez ce patient, la ventilation d’apnée suffit à assurer la sécurité jusqu’à l’arrivée du médecin",
+        "v": false,
+        "e": "La ventilation de secours insuffle dans le même circuit ouvert. Le patient curarisé ne respire pas : il faut reconnecter ou ventiler au ballon immédiatement."
+      }
+    ],
+    "explication": "Pression basse, volume bas et absence de CO2 expiré signifient que le poumon n’est plus relié à la machine. Le capnogramme plat impose de considérer la sonde comme déplacée jusqu’à preuve du contraire. Un arrêt circulatoire non réanimé peut aussi effondrer le CO2 expiré, mais la pression des voies aériennes reste alors présente. La surveillance continue du capnogramme est recommandée chez le patient intubé.",
+    "exemple": "Dans un audit national britannique des complications graves des voies aériennes, l’absence ou la mauvaise utilisation de la capnographie avait contribué à 74 % des décès ou séquelles neurologiques survenus en réanimation.",
+    "source": "Hors cours. Complications des voies aériennes en réanimation et aux urgences (NAP4), Br J Anaesth 2011;106:632-642, DOI 10.1093/bja/aer059 ; recommandations SFAR/SRLF 2019, DOI 10.1186/s13613-019-0483-1",
+    "horsCours": true
+  },
+  {
+    "id": "alarmes-10",
+    "cours": "alarmes",
+    "theme": "Bouchon ou bronchospasme",
+    "niveau": 3,
+    "question": "Deux patients passifs ont une pression de pointe à 50 et un plateau à 18 cmH2O. Chez le patient A, la sonde d’aspiration bute à mi-sonde et le capnogramme est peu déformé. Chez le patient B, elle descend librement, le capnogramme a une forme d’aileron de requin et le débit expiratoire ne revient pas à zéro. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le patient A a une obstruction de la sonde jusqu’à preuve du contraire",
+        "v": true,
+        "e": "Le passage impossible de la sonde d’aspiration localise l’obstacle dans la prothèse. Morsure, plicature et bouchon sont les trois causes à traiter immédiatement."
+      },
+      {
+        "t": "Chez le patient A, il faut débuter une nébulisation et réévaluer dans 30 minutes",
+        "v": false,
+        "e": "Un bronchodilatateur n’agit pas sur un obstacle mécanique. Si l’obstacle ne cède pas, on change la sonde sans attendre l’obstruction complète."
+      },
+      {
+        "t": "Chez le patient B, une pause expiratoire est utile pour chercher une PEP intrinsèque",
+        "v": true,
+        "e": "Un débit expiratoire non nul en fin d’expiration indique une vidange incomplète. La pause mesure la conséquence du bronchospasme et guide la baisse de la fréquence."
+      },
+      {
+        "t": "Le même écart entre pointe et plateau impose le même traitement aux deux patients",
+        "v": false,
+        "e": "L’écart mesure la résistance totale, de la sonde aux bronches. Il ne dit pas où se situe l’obstacle. C’est l’examen qui le précise."
+      },
+      {
+        "t": "Un bronchospasme aigu chez le patient B doit faire chercher une anaphylaxie, une inhalation ou une sonde au contact de la carène",
+        "v": true,
+        "e": "Le bronchospasme est un signe. Un érythème, un collapsus ou une injection récente orientent vers l’anaphylaxie, dont le traitement est l’adrénaline."
+      }
+    ],
+    "explication": "Le raisonnement se fait en deux temps. La pause télé-inspiratoire montre que la résistance est en cause. La sonde d’aspiration, l’auscultation et les courbes expiratoires indiquent ensuite l’endroit. Une obstruction de sonde peut rester discrète, puis se compléter brutalement. Un bronchospasme expose surtout à l’hyperinflation, et une fréquence trop élevée devient alors dangereuse.",
+    "exemple": "Débit 60 L/min : (50 − 18) / 1 = 32 cmH2O/L/s chez les deux patients. Chez B, la pause expiratoire trouve 12 cmH2O pour une PEP de 5. La PEP intrinsèque est de 7 cmH2O : on réduit la fréquence de 20 à 12/min et on débute les bronchodilatateurs.",
+    "source": "Hors cours. Mécanique respiratoire du patient ventilé, Respir Care 2014;59:1773-1794, DOI 10.4187/respcare.03410 ; Crit Care 2012;16:219, DOI 10.1186/cc11146",
+    "horsCours": true
+  }
+]

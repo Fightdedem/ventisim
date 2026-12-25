@@ -1,0 +1,496 @@
+[
+  {
+    "id": "definition-sdra-01",
+    "cours": "definition-sdra",
+    "theme": "Définition de Berlin",
+    "niveau": 1,
+    "question": "Quels éléments font partie des critères de la définition de Berlin du SDRA ?",
+    "propositions": [
+      {
+        "t": "Un début dans la semaine qui suit une agression connue ou l'aggravation respiratoire.",
+        "v": true,
+        "e": "Berlin a remplacé le mot « aigu », jamais défini auparavant, par un délai d'une semaine. Au-delà, il faut penser à une autre cause, par exemple une pneumopathie organisée ou une fibrose qui s'aggrave."
+      },
+      {
+        "t": "Une pression artérielle pulmonaire d'occlusion inférieure ou égale à 18 mmHg.",
+        "v": false,
+        "e": "Ce critère appartenait à la définition de 1994. Il a été retiré, car sa mesure est peu reproductible et une pression élevée peut coexister avec un SDRA."
+      },
+      {
+        "t": "Une PEP ou une CPAP (pression positive continue) d'au moins 5 cmH2O au moment où l'on mesure le PaO2/FiO2.",
+        "v": true,
+        "e": "Le rapport varie avec la PEP. Une valeur minimale rend les patients plus comparables. La CPAP n'est admise que pour les formes légères."
+      },
+      {
+        "t": "Des opacités bilatérales que des épanchements, des atélectasies ou des nodules n'expliquent pas entièrement.",
+        "v": true,
+        "e": "Le critère cherche à identifier un œdème pulmonaire inflammatoire étendu aux deux poumons. Des épanchements bilatéraux seuls peuvent donner des opacités et une hypoxémie sans SDRA."
+      },
+      {
+        "t": "La catégorie « ALI » pour les patients dont le PaO2/FiO2 est compris entre 200 et 300 mmHg.",
+        "v": false,
+        "e": "Le terme ALI (acute lung injury) a été supprimé, car il était mal compris. Ces patients ont désormais un SDRA léger."
+      }
+    ],
+    "explication": "Berlin repose sur quatre critères : délai, imagerie, origine de l'œdème et oxygénation sous PEP d'au moins 5 cmH2O. La gravité suit le PaO2/FiO2 : léger entre 200 et 300 mmHg, modéré entre 100 et 200, sévère à 100 ou moins. Il n'existe pas de test diagnostique unique : le diagnostic naît de la réunion des quatre critères, d'où l'intérêt de les rechercher un par un chez tout patient ventilé hypoxémique.",
+    "exemple": "Femme de 48 ans, pancréatite aiguë depuis 3 jours, opacités bilatérales au scanner, échocardiographie normale. Sous PEP 8 cmH2O et FiO2 0,50, PaO2 70 mmHg. PaO2/FiO2 = 70 / 0,50 = 140 mmHg. Les quatre critères sont réunis : SDRA modéré.",
+    "source": "Cours Définition du SDRA, p. 09-11, 15",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-02",
+    "cours": "definition-sdra",
+    "theme": "Origine de l'œdème",
+    "niveau": 2,
+    "question": "Un homme de 74 ans, connu pour une fraction d'éjection à 35 %, est intubé pour une pneumonie à pneumocoque évoluant depuis 2 jours. Il a des opacités bilatérales et un PaO2/FiO2 à 160 mmHg sous PEP 8 cmH2O. Quelle est la conduite diagnostique exacte ?",
+    "propositions": [
+      {
+        "t": "Le SDRA est exclu, puisque le patient est insuffisant cardiaque.",
+        "v": false,
+        "e": "Les deux maladies peuvent coexister. Berlin n'exclut pas le patient cardiaque : il demande seulement que l'œdème hydrostatique ne soit pas la seule explication."
+      },
+      {
+        "t": "Un cathéter artériel pulmonaire est nécessaire pour trancher.",
+        "v": false,
+        "e": "La pression d'occlusion ne fait plus partie des critères. L'histoire clinique, l'échocardiographie et l'évolution suffisent le plus souvent à estimer la part cardiaque."
+      },
+      {
+        "t": "Le SDRA peut être retenu si l'insuffisance cardiaque ou la surcharge n'explique pas à elle seule le tableau.",
+        "v": true,
+        "e": "Une pneumonie bilatérale est un facteur de risque reconnu de SDRA. Elle suffit ici à rendre l'origine inflammatoire crédible, même si une part hydrostatique est associée."
+      },
+      {
+        "t": "Selon Berlin, sans facteur de risque identifié, le diagnostic de SDRA serait impossible.",
+        "v": false,
+        "e": "Il resterait possible, à condition d'éliminer objectivement un œdème hydrostatique, par exemple par une échocardiographie. Dans le cas présenté, le facteur de risque existe."
+      },
+      {
+        "t": "Avec un PaO2/FiO2 à 160 mmHg, il s'agirait d'une forme sévère.",
+        "v": false,
+        "e": "Entre 100 et 200 mmHg, la forme est modérée. La forme sévère commence à 100 mmHg ou moins."
+      }
+    ],
+    "explication": "Le bon raisonnement n'est pas « cœur ou poumon », mais « le cœur explique-t-il tout ? ». Avec un facteur de risque de SDRA, le jugement clinique suffit. Sans facteur de risque, il faut un argument objectif, en pratique une échocardiographie. Retenir le SDRA change la prise en charge : volume courant protecteur, PEP adaptée, décubitus ventral si l'hypoxémie s'aggrave. Traiter la part cardiaque reste utile en parallèle.",
+    "exemple": "Chez ce patient, l'échocardiographie montre des pressions de remplissage modérément élevées. Une déplétion de 2 litres améliore peu l'oxygénation : le PaO2/FiO2 passe de 160 à 175 mmHg et les opacités persistent. La surcharge n'expliquait donc pas tout : le SDRA est retenu.",
+    "source": "Cours Définition du SDRA, p. 10-11, 15, 48",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-03",
+    "cours": "definition-sdra",
+    "theme": "Oxygène à haut débit",
+    "niveau": 2,
+    "question": "Une patiente a une pneumonie grippale depuis 2 jours. Elle reçoit de l'oxygène humidifié à haut débit (OHD), 50 L/min, FiO2 0,60. PaO2 84 mmHg, opacités bilatérales au scanner, pas d'argument pour une cause cardiaque. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Elle remplit les critères de Berlin.",
+        "v": false,
+        "e": "Berlin exige une PEP ou une CPAP d'au moins 5 cmH2O. L'OHD crée une petite pression positive, variable et non mesurée, qui ne remplit pas ce critère."
+      },
+      {
+        "t": "Elle remplit les critères de la définition globale de 2023.",
+        "v": true,
+        "e": "La définition globale accepte l'OHD à la place de la PEP. Les autres critères sont réunis : délai, facteur de risque, opacités bilatérales et hypoxémie."
+      },
+      {
+        "t": "Son PaO2/FiO2 est de 140 mmHg.",
+        "v": true,
+        "e": "84 / 0,60 = 140 mmHg. La valeur est très inférieure au seuil de 300 mmHg exigé par les deux définitions."
+      },
+      {
+        "t": "Son débit d'oxygène humidifié est suffisant pour appliquer la définition globale.",
+        "v": true,
+        "e": "Le texte publié exige un débit d'au moins 30 L/min, sauf dans les régions aux ressources limitées. À 50 L/min, la condition est remplie."
+      },
+      {
+        "t": "La recommandation forte de décubitus ventral d'au moins 16 heures par jour s'applique à elle dans les mêmes termes que chez un patient intubé.",
+        "v": false,
+        "e": "Cette recommandation vise les patients intubés. L'étiquette « SDRA » sous OHD n'étend pas automatiquement les preuves obtenues sous ventilation invasive."
+      }
+    ],
+    "explication": "Un patient sous OHD peut avoir la même maladie qu'un patient intubé sans pouvoir entrer dans Berlin. Le profil de ses biomarqueurs de lésion pulmonaire ressemble d'ailleurs à celui des patients ventilés. La définition globale corrige cette limite et permet un diagnostic plus précoce. Il faut toutefois garder en tête que la plupart des traitements du SDRA ont été évalués chez des patients intubés.",
+    "exemple": "Le lendemain, la patiente est intubée : PEP 10 cmH2O, FiO2 0,60, PaO2 78 mmHg. PaO2/FiO2 = 78 / 0,60 = 130 mmHg. Elle remplit maintenant Berlin, forme modérée, et l'indication du décubitus ventral se discute après optimisation des réglages.",
+    "source": "Cours Définition du SDRA, p. 23-26, 47-48",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-04",
+    "cours": "definition-sdra",
+    "theme": "Rapport SpO2/FiO2",
+    "niveau": 3,
+    "question": "Tu appliques la définition globale à des patients intubés, sans gaz du sang disponible. Les seuils SpO2/FiO2 sont 315, 235 et 148. Quelles interprétations sont exactes ?",
+    "propositions": [
+      {
+        "t": "SpO2 92 % sous FiO2 0,50 : forme modérée.",
+        "v": true,
+        "e": "92 / 0,50 = 184. La valeur se situe entre 148 et 235, ce qui correspond à une forme modérée."
+      },
+      {
+        "t": "SpO2 99 % sous FiO2 0,40 : forme légère.",
+        "v": false,
+        "e": "Le calcul donne 248, mais il n'est pas interprétable. Au-dessus de 97 %, la courbe de dissociation est plate : une PaO2 de 100 ou de 200 mmHg donne presque la même SpO2. Il faut baisser la FiO2 jusqu'à une SpO2 d'au plus 97 %, puis recalculer."
+      },
+      {
+        "t": "SpO2 95 % sous FiO2 0,35 : forme modérée.",
+        "v": false,
+        "e": "95 / 0,35 = 271. La valeur se situe entre 235 et 315, ce qui correspond à une forme légère."
+      },
+      {
+        "t": "SpO2 88 % sous FiO2 0,80 : forme sévère.",
+        "v": true,
+        "e": "88 / 0,80 = 110, au-dessous de 148. L'hypoxémie est profonde malgré une FiO2 élevée."
+      },
+      {
+        "t": "Un SpO2/FiO2 de 315 joue le même rôle de seuil diagnostique qu'un PaO2/FiO2 de 300 mmHg.",
+        "v": true,
+        "e": "Les deux valeurs marquent l'entrée dans la définition. Le rapport fondé sur la SpO2 rend le diagnostic possible sans gaz du sang artériel, notamment dans les pays aux ressources limitées."
+      }
+    ],
+    "explication": "Le SpO2/FiO2 se calcule avec la SpO2 en pour cent et la FiO2 en fraction. Il n'est valable que si la SpO2 est d'au plus 97 %. Au-delà, la SpO2 ne suit plus la PaO2 et le rapport devient trompeur. La mesure doit aussi être fiable : bon signal, patient réchauffé, prudence en cas de vasoconstriction et chez les patients à peau foncée, chez qui l'oxymètre peut surestimer la saturation.",
+    "exemple": "Patient à SpO2 100 % sous FiO2 1 : le rapport vaut 100, ce qui classerait le patient en forme sévère. Si sa PaO2 est en réalité de 250 mmHg, son PaO2/FiO2 est de 250 mmHg, donc une forme légère. L'erreur vient uniquement de la SpO2 trop haute.",
+    "source": "Cours Définition du SDRA, p. 45, 47-48",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-05",
+    "cours": "definition-sdra",
+    "theme": "Reconnaissance clinique",
+    "niveau": 1,
+    "question": "L'étude observationnelle LUNG SAFE a mesuré la reconnaissance du SDRA par les cliniciens dans 50 pays. Quels enseignements en tirer ?",
+    "propositions": [
+      {
+        "t": "Les formes légères sont les mieux reconnues.",
+        "v": false,
+        "e": "C'est l'inverse. Environ la moitié des formes légères étaient identifiées, contre près de 80 % des formes sévères. Plus l'hypoxémie est profonde, plus on pense au SDRA."
+      },
+      {
+        "t": "Seul un tiers environ des SDRA étaient reconnus dès que les critères étaient réunis.",
+        "v": true,
+        "e": "La proportion était d’environ un tiers. Le diagnostic tardif retarde les mesures protectrices, alors que les lésions induites par la ventilation commencent dès les premières heures."
+      },
+      {
+        "t": "Environ 40 % des SDRA n'étaient identifiés à aucun moment du séjour.",
+        "v": true,
+        "e": "60 % étaient reconnus à un moment ou à un autre, donc 40 % ne l'étaient jamais. Ces patients risquent de ne pas recevoir une prise en charge adaptée."
+      },
+      {
+        "t": "Un dosage biologique validé permet de confirmer le diagnostic en cas de doute.",
+        "v": false,
+        "e": "Aucun biomarqueur n'est validé pour le diagnostic. Des marqueurs de lésion épithéliale et endothéliale sont étudiés en recherche, mais le diagnostic reste clinique, radiologique et gazométrique."
+      },
+      {
+        "t": "La reconnaissance du SDRA était associée à une PEP plus élevée et à un recours plus fréquent aux curares et au décubitus ventral.",
+        "v": true,
+        "e": "Les patients reconnus recevaient plus souvent les traitements du SDRA. Il s'agit d'une association observée, pas d'une preuve de causalité : les patients reconnus étaient aussi plus graves."
+      }
+    ],
+    "explication": "Le SDRA est fréquent, mais souvent manqué. Il n'existe pas de test diagnostique : il faut chercher activement les critères et les rassembler. En pratique, tout patient ventilé avec un PaO2/FiO2 inférieur à 300 mmHg doit déclencher trois questions : depuis quand, quelles images, quelle part cardiaque ? La recherche systématique des critères est recommandée chez tout patient sous ventilation invasive et sédation.",
+    "exemple": "Sur 100 patients qui remplissent les critères, 32 sont identifiés d'emblée, 28 de plus au cours du séjour et 40 ne le sont jamais. Une vérification quotidienne des quatre critères pendant la visite permet de réduire cette perte.",
+    "source": "Cours Définition du SDRA, p. 13-17",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-06",
+    "cours": "definition-sdra",
+    "theme": "Imagerie",
+    "niveau": 1,
+    "question": "La lecture de la radiographie de thorax est l'un des points faibles du diagnostic de SDRA. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "L'accord entre lecteurs expérimentés est seulement modéré.",
+        "v": true,
+        "e": "Les coefficients kappa publiés se situent environ entre 0,4 et 0,55. Pour une même série de clichés, la proportion de SDRA retenue variait de 36 à 71 % selon le lecteur."
+      },
+      {
+        "t": "Une formation courte des réanimateurs a nettement amélioré la concordance entre lecteurs dans un essai de grande taille.",
+        "v": false,
+        "e": "Après 1 h 30 de formation, les réponses correctes passaient de 42 à 55 %, mais la concordance ne changeait pas : kappa de 0,45 puis 0,46. L'effet de la formation reste discuté, car une étude plus ancienne avait trouvé un gain."
+      },
+      {
+        "t": "Le scanner thoracique peut servir à établir le critère d'imagerie.",
+        "v": true,
+        "e": "Berlin accepte la radiographie ou le scanner. Le scanner distingue mieux les condensations, les épanchements et les atélectasies, au prix d'un transport parfois risqué."
+      },
+      {
+        "t": "Un cliché équivoque suffit à écarter le SDRA.",
+        "v": false,
+        "e": "Un cliché équivoque impose de revenir au contexte clinique et de compléter l'imagerie par une échographie ou un scanner. C'est sur ces clichés que les erreurs sont les plus fréquentes."
+      },
+      {
+        "t": "L'échographie pulmonaire n'est acceptée par aucune définition du SDRA.",
+        "v": false,
+        "e": "La modification de Kigali puis la définition globale de 2023 l'acceptent pour montrer des anomalies bilatérales. L'opérateur doit être formé, car la technique dépend de lui."
+      }
+    ],
+    "explication": "Le critère radiologique paraît simple et ne l'est pas. Deux médecins expérimentés peuvent classer différemment le même cliché. Il faut donc lire l'image avec le contexte et ne pas exclure trop vite un SDRA sur un cliché au lit de qualité moyenne. L'échographie et le scanner aident à trancher. Le kappa mesure l'accord au-delà du hasard : 0 correspond au hasard, 1 à un accord parfait.",
+    "exemple": "Deux lecteurs concordent sur 78 clichés sur 100. Si le hasard seul en faisait concorder 60, le kappa vaut (0,78 − 0,60) / (1 − 0,60) = 0,45. Un accord brut de 78 % cache donc une concordance réelle modeste.",
+    "source": "Cours Définition du SDRA, p. 18-22, 45, 47",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-07",
+    "cours": "definition-sdra",
+    "theme": "Étendue des lésions",
+    "niveau": 2,
+    "question": "Un patient hypoxémique ventilé a une pneumonie limitée au poumon droit, sur deux quadrants. Il ne remplit donc pas la définition du SDRA. D'après l'analyse de la cohorte LUNG SAFE, que peut-on affirmer ?",
+    "propositions": [
+      {
+        "t": "Le caractère unilatéral dispense d'une ventilation protectrice.",
+        "v": false,
+        "e": "Le volume pulmonaire disponible est réduit, comme dans le SDRA, et le poumon sain reçoit l'essentiel du volume courant. Limiter le volume courant, le plateau et la pression motrice garde tout son sens."
+      },
+      {
+        "t": "À deux quadrants atteints, sa mortalité est comparable à celle d'un SDRA de même étendue.",
+        "v": true,
+        "e": "Dans ce sous-groupe, la mortalité hospitalière était de 34 % en cas d'atteinte unilatérale et de 36 % en cas de SDRA, sans différence significative. La gravité initiale était elle aussi semblable."
+      },
+      {
+        "t": "À deux quadrants atteints, le caractère bilatéral reste un facteur indépendant de décès.",
+        "v": false,
+        "e": "L'association disparaît après ajustement quand on compare des patients ayant le même nombre de quadrants atteints. L'effet apparent du caractère bilatéral vient de l'étendue plus grande des lésions."
+      },
+      {
+        "t": "Le risque de décès augmente quand trois ou quatre quadrants sont atteints.",
+        "v": true,
+        "e": "Les rapports de cotes étaient d'environ 1,5 pour trois quadrants et 1,8 pour quatre. L'étendue de l'atteinte renseigne donc sur la perte de poumon aéré, donc sur la gravité."
+      },
+      {
+        "t": "Le critère d'imagerie de Berlin est rempli dès que le PaO2/FiO2 est inférieur à 200 mmHg, même si l'atteinte est unilatérale.",
+        "v": false,
+        "e": "Les critères sont indépendants. Une hypoxémie profonde ne remplace pas des opacités bilatérales. Le patient n'a pas un SDRA, mais il est tout aussi grave."
+      }
+    ],
+    "explication": "Une définition trace une frontière, elle ne mesure pas à elle seule la gravité. Un patient sans SDRA parce que son atteinte est unilatérale peut avoir le même pronostic qu'un SDRA de même étendue. C'est le nombre de quadrants atteints qui pèse. En pratique, on règle le ventilateur selon la mécanique et l'hypoxémie du patient, pas selon l'étiquette.",
+    "exemple": "Pneumonie du poumon droit, homme de 175 cm, poids prédit 70,6 kg. Un volume courant de 420 mL correspond à 6 mL/kg. Si seulement la moitié du poumon est aérée, ce volume impose à cette moitié la même déformation que 840 mL dans deux poumons sains, soit 12 mL/kg.",
+    "source": "Cours Définition du SDRA, p. 27-36",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-08",
+    "cours": "definition-sdra",
+    "theme": "Moment de l'évaluation",
+    "niveau": 2,
+    "question": "Pourquoi faut-il réévaluer la gravité d'un SDRA après les premières 24 heures de ventilation ?",
+    "propositions": [
+      {
+        "t": "Près de la moitié des SDRA initialement légers s'aggravent pendant la première semaine.",
+        "v": true,
+        "e": "Dans LUNG SAFE, 46 % des formes légères évoluaient vers une forme modérée ou sévère. Un PaO2/FiO2 à 250 mmHg à l'admission n'est donc pas rassurant à lui seul."
+      },
+      {
+        "t": "Les patients dont le SDRA léger s'aggrave ont une mortalité plus élevée que ceux qui s'améliorent.",
+        "v": true,
+        "e": "Les mortalités étaient de 37 % en cas d'aggravation, 30 % en cas de stabilité et 10 % en cas d'amélioration. La trajectoire compte plus que la valeur isolée du premier jour."
+      },
+      {
+        "t": "Le classement fait à l'admission sépare mieux les pronostics que celui fait à 24 heures.",
+        "v": false,
+        "e": "À l'inclusion, les groupes définis par le PaO2/FiO2 et la PEP avaient des mortalités proches. À 24 heures, elles s'étalaient de 23 à 60 %. Le classement après optimisation est donc plus informatif."
+      },
+      {
+        "t": "Les réglages et la stratégie doivent être réévalués au moins une fois par jour.",
+        "v": true,
+        "e": "Les recommandations françaises de 2019 demandent une réévaluation au moins toutes les 24 heures. Elle permet d'ajouter un traitement si l'hypoxémie s'aggrave, et de retirer ce qui n'est plus utile."
+      },
+      {
+        "t": "Un PaO2/FiO2 resté à 160 mmHg alors que la PEP est passée de 5 à 14 cmH2O prouve que la maladie est stable.",
+        "v": false,
+        "e": "Le même rapport obtenu avec un support plus élevé fait craindre une aggravation. Il faut lire le PaO2/FiO2 avec la PEP et la FiO2 correspondantes."
+      }
+    ],
+    "explication": "Le premier gaz du sang reflète souvent un poumon mal recruté, une sédation incomplète ou une FiO2 réglée par excès. Après optimisation, certains patients changent de classe, dans les deux sens. Le classement à 24 heures reflète mieux la maladie elle-même. En pratique, on note chaque jour le PaO2/FiO2, la PEP, la FiO2 et la pression motrice, puis on décide des traitements à ajouter ou à retirer.",
+    "exemple": "Sur 100 SDRA légers, environ 18 s'améliorent, 36 restent stables et 46 s'aggravent. Avec les mortalités observées, on attend environ 1,8 + 10,8 + 17,0 = 29,6 décès, dont plus de la moitié parmi les patients qui s'aggravent.",
+    "source": "Cours Définition du SDRA, p. 13, 37-42",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-09",
+    "cours": "definition-sdra",
+    "theme": "Interpréter le PaO2/FiO2",
+    "niveau": 3,
+    "question": "À 8 h, une patiente a une PaO2 de 72 mmHg sous FiO2 0,40 et PEP 5 cmH2O. À 9 h, après passage à FiO2 0,60 et PEP 14 cmH2O, sa PaO2 est de 132 mmHg. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Le PaO2/FiO2 est indépendant de la FiO2 quand la fraction de shunt est constante.",
+        "v": false,
+        "e": "À shunt constant, la relation entre PaO2 et FiO2 n'est pas linéaire. Le rapport change donc quand on modifie la seule FiO2, sans que le poumon ait changé."
+      },
+      {
+        "t": "Comparer deux PaO2/FiO2 a un sens même si l'on ignore la PEP appliquée.",
+        "v": false,
+        "e": "La PEP peut recruter du poumon et modifier fortement la PaO2. Deux valeurs obtenues sous PEP 5 et sous PEP 14 cmH2O ne décrivent pas la même gravité."
+      },
+      {
+        "t": "Le PaO2/FiO2 passe de 180 à 220 mmHg.",
+        "v": true,
+        "e": "72 / 0,40 = 180 mmHg, puis 132 / 0,60 = 220 mmHg. La FiO2 s'écrit en fraction pour que le résultat soit en mmHg."
+      },
+      {
+        "t": "La patiente change de classe de gravité sans que sa maladie ait forcément évolué en une heure.",
+        "v": true,
+        "e": "Elle passe de modérée à légère selon les bornes de Berlin. Le changement peut venir des seuls réglages. C'est une raison d'évaluer la gravité dans des conditions comparables."
+      },
+      {
+        "t": "Berlin impose une PEP d'au moins 5 cmH2O pour réduire cette source de variation.",
+        "v": true,
+        "e": "La définition de 1994 ignorait la PEP, donc des patients très différents étaient classés ensemble. Une PEP minimale limite cette hétérogénéité, sans la supprimer."
+      }
+    ],
+    "explication": "Le PaO2/FiO2 est un outil simple, mais il dépend du poumon et des réglages. Un bon compte rendu donne toujours trois valeurs : le rapport, la PEP et la FiO2. Pour suivre un patient, il faut comparer des gaz du sang faits avec des réglages proches, en position identique, à distance d'une aspiration ou d'un transport. Une meilleure oxygénation après hausse de la PEP peut traduire un recrutement. Elle ne prouve pas la guérison.",
+    "exemple": "Le changement de réglages fait gagner 40 mmHg au rapport (220 − 180). Si l'on revient à FiO2 0,40 et PEP 5 cmH2O et que la PaO2 redescend à 74 mmHg, le rapport vaut 185 mmHg : le poumon n'a presque pas changé.",
+    "source": "Cours Définition du SDRA, p. 10-11, 37-42",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-10",
+    "cours": "definition-sdra",
+    "theme": "Définition globale",
+    "niveau": 1,
+    "question": "Quelles nouveautés la définition globale de 2023 apporte-t-elle par rapport à celle de Berlin ?",
+    "propositions": [
+      {
+        "t": "Elle accepte les patients sous oxygène humidifié à haut débit.",
+        "v": true,
+        "e": "Sous haut débit, un patient peut désormais recevoir le diagnostic sans attendre l'intubation. Le débit doit être d'au moins 30 L/min dans le texte publié."
+      },
+      {
+        "t": "Elle accepte le rapport SpO2/FiO2, si la SpO2 est d'au plus 97 %.",
+        "v": true,
+        "e": "Le seuil d'entrée est de 315. Le diagnostic devient possible sans gaz du sang artériel, à condition que la SpO2 soit sur la partie pentue de la courbe de dissociation."
+      },
+      {
+        "t": "Elle réintroduit la mesure de la pression artérielle pulmonaire d'occlusion.",
+        "v": false,
+        "e": "Cette mesure a disparu avec Berlin et n'est pas revenue. L'origine de l'œdème se juge sur la clinique et, si besoin, sur l'échocardiographie."
+      },
+      {
+        "t": "Elle accepte l'échographie pulmonaire pour montrer l'atteinte bilatérale.",
+        "v": true,
+        "e": "L'échographie est disponible au lit, sans irradiation ni transport. Elle est surtout utile quand la radiographie ou le scanner manquent."
+      },
+      {
+        "t": "Elle n'exige pas de PEP minimale dans les régions où les ressources sont limitées.",
+        "v": true,
+        "e": "Sans ventilateur, un critère de PEP rendrait le diagnostic impossible. Cette souplesse vient de l'expérience menée à Kigali, où Berlin était presque inapplicable."
+      }
+    ],
+    "explication": "La définition globale garde l'idée de Berlin : un œdème inflammatoire aigu, bilatéral, hypoxémiant, que le cœur n'explique pas seul. Elle élargit les moyens de le montrer. Le délai d'une semaine et la recherche d'un facteur de risque ne changent pas. L'intérêt est double : reconnaître plus tôt les patients non intubés, et rendre le diagnostic possible partout dans le monde.",
+    "exemple": "Hôpital sans gaz du sang ni ventilateur. Homme de 30 ans, paludisme grave depuis 4 jours. SpO2 88 % sous un débit d'oxygène qui donne une FiO2 estimée à 0,40. SpO2/FiO2 = 88 / 0,40 = 220. L'échographie montre des lignes B et des condensations des deux côtés. Le diagnostic de SDRA peut être posé.",
+    "source": "Cours Définition du SDRA, p. 44-48",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-11",
+    "cours": "definition-sdra",
+    "theme": "Traitement selon la gravité",
+    "niveau": 2,
+    "question": "Un patient intubé a un SDRA depuis 24 heures. VT 6 mL/kg de poids prédit, PEP 12 cmH2O, FiO2 0,65, plateau 26 cmH2O, PaO2 90 mmHg. Quelles mesures sont recommandées à ce stade par les recommandations françaises de 2019 ?",
+    "propositions": [
+      {
+        "t": "Discuter en priorité une oxygénation extracorporelle (ECMO) veino-veineuse.",
+        "v": false,
+        "e": "Elle se discute quand le PaO2/FiO2 est inférieur à 80 mmHg malgré un traitement bien conduit, ou quand la ventilation protectrice devient impossible. Le rapport est ici de 138 mmHg et le décubitus ventral n'a pas encore été fait."
+      },
+      {
+        "t": "Passer en oscillation à haute fréquence.",
+        "v": false,
+        "e": "Cette technique n'a pas amélioré la survie dans les grands essais et l'un d'eux a été arrêté devant une mortalité hospitalière plus élevée (47 % contre 35 %). Elle est déconseillée dans le SDRA de l'adulte."
+      },
+      {
+        "t": "Débuter une curarisation en perfusion continue.",
+        "v": true,
+        "e": "Elle est proposée tôt, dans les 48 premières heures, quand le PaO2/FiO2 est inférieur à 150 mmHg. Elle supprime les asynchronies et les efforts qui augmentent le stress pulmonaire. La sédation doit être suffisante. Les recommandations européennes de 2023 sont plus réservées : elles déconseillent son usage systématique hors COVID-19."
+      },
+      {
+        "t": "Organiser des séances de décubitus ventral d'au moins 16 heures.",
+        "v": true,
+        "e": "90 / 0,65 = 138 mmHg, au-dessous du seuil de 150 mmHg malgré une PEP de 12 cmH2O. L'indication est posée et le bénéfice porte sur la mortalité."
+      },
+      {
+        "t": "Réaliser des manœuvres de recrutement systématiques plusieurs fois par jour.",
+        "v": false,
+        "e": "Leur usage systématique n'est pas recommandé. Elles peuvent provoquer une surdistension et une chute du débit cardiaque sans bénéfice démontré sur la survie."
+      }
+    ],
+    "explication": "La ventilation protectrice concerne tous les patients. Les autres traitements s'ajoutent par paliers quand le PaO2/FiO2 baisse : PEP plus élevée au-dessous de 200 mmHg si elle améliore l'oxygénation, curares et décubitus ventral au-dessous de 150, discussion d'une ECMO veino-veineuse au-dessous de 80. On vérifie d'abord que les réglages sont optimisés, puis on franchit les paliers dans l'ordre, avec une réévaluation au moins quotidienne.",
+    "exemple": "PaO2/FiO2 = 90 / 0,65 = 138 mmHg. Pression motrice = 26 − 12 = 14 cmH2O, si la PEP totale est égale à la PEP réglée. On débute les curares et on retourne le patient. Quelques heures après la première séance, en décubitus dorsal, PaO2 105 mmHg sous FiO2 0,50 : le rapport est de 210 mmHg.",
+    "source": "Cours Définition du SDRA, p. 12-13",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-12",
+    "cours": "definition-sdra",
+    "theme": "Volume courant et diagnostic",
+    "niveau": 3,
+    "question": "Une femme de 160 cm et 82 kg vient d'être intubée et sédatée pour une pneumonie bilatérale depuis 24 heures. Sous PEP 8 cmH2O et FiO2 0,30, la PaO2 est à 72 mmHg. Elle n'a pas d'acidose métabolique ni d'argument pour une cause cardiaque. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Son poids prédit par la taille est d'environ 52 kg.",
+        "v": true,
+        "e": "Chez la femme : 45,5 + 0,91 × (160 − 152,4) = 52,4 kg. La taille du poumon dépend de la taille du corps, pas du poids mesuré."
+      },
+      {
+        "t": "Un volume courant d'environ 315 mL correspond à 6 mL/kg de poids prédit.",
+        "v": true,
+        "e": "6 × 52,4 = 314 mL. Ce volume paraît faible au regard du poids de la patiente, mais il est adapté à la taille de ses poumons."
+      },
+      {
+        "t": "Un volume courant de 490 mL respecte la cible de 6 mL/kg, puisqu'elle pèse 82 kg.",
+        "v": false,
+        "e": "490 mL représentent 9,3 mL/kg de poids prédit. Utiliser le poids mesuré expose à une surdistension, surtout chez les femmes de petite taille et les patients obèses."
+      },
+      {
+        "t": "Il faut attendre la confirmation du SDRA avant de réduire le volume courant.",
+        "v": false,
+        "e": "Un volume courant proche de 6 mL/kg de poids prédit est proposé dès le début de toute ventilation invasive avec sédation en réanimation, sauf acidose métabolique profonde. Le diagnostic est ensuite recherché activement."
+      },
+      {
+        "t": "Elle remplit les critères d'un SDRA léger.",
+        "v": true,
+        "e": "72 / 0,30 = 240 mmHg sous PEP 8 cmH2O, avec atteinte bilatérale récente et facteur de risque. La valeur est comprise entre 200 et 300 mmHg."
+      }
+    ],
+    "explication": "Trois réflexes s'enchaînent à l'intubation : mesurer la taille, calculer le poids prédit, régler un petit volume courant. On n'attend pas d'avoir vérifié tous les critères, car le SDRA est souvent reconnu tard et les lésions commencent tôt. L'acidose métabolique profonde est l'exception principale : réduire la ventilation minute y serait dangereux. Une forme légère à l'admission doit être réévaluée le lendemain.",
+    "exemple": "Poids prédit : 45,5 + 0,91 × 7,6 = 52,4 kg. À 6 mL/kg : 314 mL. À 490 mL : 490 / 52,4 = 9,35 mL/kg, soit 56 % de plus que la cible. Le passage de 490 à 315 mL s'accompagne d'une hausse de la fréquence pour maintenir la ventilation alvéolaire.",
+    "source": "Cours Définition du SDRA, p. 11-13",
+    "horsCours": false
+  },
+  {
+    "id": "definition-sdra-13",
+    "cours": "definition-sdra",
+    "theme": "Élargir la définition",
+    "niveau": 2,
+    "question": "Dans une cohorte de 3 342 admissions pour insuffisance respiratoire aiguë hypoxémique, 1 220 patients avaient un SDRA selon la définition globale. Parmi eux, 535 ont rempli les critères de Berlin à un moment du séjour. Que peut-on en conclure ?",
+    "propositions": [
+      {
+        "t": "La définition globale identifie plus de patients que celle de Berlin.",
+        "v": true,
+        "e": "1 220 patients contre 535. Elle inclut notamment les patients sous oxygène à haut débit, que Berlin ne peut pas classer faute de PEP mesurée."
+      },
+      {
+        "t": "Les patients qui remplissent seulement la définition globale ont un pronostic bénin.",
+        "v": false,
+        "e": "Leur mortalité était de 26,7 %. Elle est inférieure à celle des patients qui remplissent Berlin (37,8 %), mais elle reste élevée. Des décisions de limitation des traitements y contribuent."
+      },
+      {
+        "t": "Moins de la moitié des patients ont rempli les critères de Berlin pendant leur séjour.",
+        "v": true,
+        "e": "535 / 1 220 = 44 %. Les 56 % restants n'auraient jamais reçu le diagnostic avec les critères de 2012."
+      },
+      {
+        "t": "La différence de mortalité entre les deux groupes prouve que l'intubation est responsable des décès supplémentaires.",
+        "v": false,
+        "e": "La comparaison est brute, sans ajustement. Remplir Berlin suppose souvent d'avoir été intubé, donc d'être plus grave. On ne peut pas en déduire un effet causal de l'intubation."
+      },
+      {
+        "t": "Le profil biologique des patients sous oxygène à haut débit soutient l'idée qu'ils ont la même maladie.",
+        "v": true,
+        "e": "Chez des patients avec infiltrats bilatéraux, les marqueurs de lésion épithéliale, endothéliale et d'inflammation étaient semblables sous haut débit et sous ventilation. L'interface ne change pas la nature de la lésion."
+      }
+    ],
+    "explication": "Élargir une définition permet un diagnostic plus précoce et une recherche plus inclusive. Le prix à payer est une population plus hétérogène. Un patient « global seul » est réellement malade : plus d'un sur quatre décède. Mais les traitements validés chez l'intubé ne se transposent pas automatiquement à lui. Au lit du malade, il faut noter quelle définition est remplie et avec quel support respiratoire.",
+    "exemple": "1 220 / 3 342 = 36,5 % de SDRA selon la définition globale. 685 patients (56 %) n'ont jamais rempli Berlin. À 26,7 % de mortalité, cela représente environ 183 décès chez des patients que la définition de 2012 n'aurait pas identifiés.",
+    "source": "Cours Définition du SDRA, p. 23-26, 49-50",
+    "horsCours": false
+  }
+]

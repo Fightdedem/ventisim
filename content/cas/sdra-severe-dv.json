@@ -1,0 +1,101 @@
+{
+  "id": "sdra-severe-dv",
+  "ordre": 3,
+  "titre": "SDRA sévère : retourner la patiente",
+  "theme": "SDRA",
+  "niveau": 2,
+  "horsCours": false,
+  "duree": 20,
+  "resume": "Une femme de 44 ans reste très hypoxémique malgré une ventilation bien réglée. De l'indication du décubitus ventral à l'arrêt des séances.",
+  "histoire": "**Une femme de 44 ans** (168 cm, 70 kg) est intubée depuis 18 heures pour une grippe A compliquée de pneumonie.\n\n### Antécédents\nAucun. Pas de grossesse. Non vaccinée contre la grippe cette année.\n\n### Histoire\nSyndrome grippal depuis cinq jours, puis aggravation brutale. Intubation la veille au soir. L'équipe a réduit le volume courant, ajusté la PEP par paliers et débuté les curares.\n\n### Examen\n38,4 °C. Sédation profonde et curares. Pression artérielle moyenne 79 mmHg sous noradrénaline 0,25 µg/kg/min, stable depuis six heures. Pas d'œdème périphérique.\n\n### Imagerie\n- Radiographie : opacités bilatérales diffuses, sonde à 3 cm au-dessus de la carène.\n- Échocardiographie : ventricule gauche normal. Ventricule droit modérément dilaté, sans septum paradoxal.\n\n### Ventilateur\n| Réglage | Valeur |\n|---|---|\n| Mode | VAC, débit 60 L/min |\n| Volume courant | 360 mL |\n| Fréquence | 28/min |\n| PEP | 12 cmH2O |\n| FiO2 | 90 % |\n\nPressions mesurées : pic 43, plateau 28, PEP totale 13 cmH2O. Stress index 0,97.\n\n### Gaz du sang artériel\npH 7,33 ; PaCO2 47 mmHg ; PaO2 89 mmHg ; SaO2 95 % ; PaO2/FiO2 99 mmHg.",
+  "profil": "sdra-severe",
+  "patient": { "nom": "Femme de 44 ans", "sexe": "F", "age": 44, "taille": 168, "poids": 70, "aere": 0.215, "recrutable": 0.18, "vdAlv": 0.4, "norad": 0.25, "vasoplegie": 0.35, "temp": 38.4 },
+  "reglages": { "mode": "VAC", "vt": 360, "fr": 28, "pep": 12, "fio2": 90, "debit": 60, "pmax": 50 },
+  "etapes": [
+    {
+      "type": "qcm",
+      "question": "Le volume courant est à 6 mL/kg de poids prédit et la PEP a été titrée. Que faire maintenant ? Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "Le décubitus ventral est indiqué dès maintenant.", "v": true, "e": "Le PaO2/FiO2 est à 99 mmHg après stabilisation, avec un petit volume et une PEP ajustée. Le seuil retenu pour le retournement est 150 mmHg. Il n'y a pas de raison d'attendre." },
+        { "t": "Le but principal est de faire baisser la mortalité, au-delà du gain de PaO2.", "v": true, "e": "Dans l'essai PROSEVA, la mortalité à 28 jours était de 16,0 % sur le ventre contre 32,8 % sur le dos. Le bénéfice ne se résume pas à l'oxygénation : le poumon est aussi moins agressé et le ventricule droit soulagé." },
+        { "t": "Il faut d'abord monter la PEP à 18 cmH2O et réévaluer le lendemain.", "v": false, "e": "Le plateau est déjà à 28 et le stress index est normal. Avec six points de PEP en plus, le plateau dépasserait largement 30 cmH2O. On perdrait un jour sur un traitement qui améliore la survie." },
+        { "t": "Il faut essayer le monoxyde d'azote inhalé avant de retourner la patiente.", "v": false, "e": "Il améliore la PaO2 sans gain de survie démontré. Il a sa place si l'hypoxémie reste sévère malgré le décubitus ventral, avant de discuter une oxygénation extracorporelle (ECMO) veino-veineuse." },
+        { "t": "Une séance de 8 heures suffit si la PaO2 progresse nettement.", "v": false, "e": "Les séances efficaces durent au moins 16 heures consécutives. La mécanique et l'oxygénation s'améliorent en quelques dizaines de minutes, mais la protection demande du temps." }
+      ],
+      "explication": "L'indication repose sur trois points, tous réunis ici :\n- un SDRA **avec un PaO2/FiO2 inférieur à 150 mmHg** ;\n- une ventilation **déjà optimisée** : petit volume, PEP ajustée d'au moins 5 cmH2O, curares ;\n- une patiente **stabilisée** depuis quelques heures.\n\nPlus on attend, moins le geste a de chances d'être utile. Ce n'est pas un traitement de dernier recours."
+    },
+    {
+      "type": "qcm",
+      "question": "Tu prépares le retournement avec l'équipe. Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "La noradrénaline contre-indique le geste chez cette patiente.", "v": false, "e": "La pression artérielle est stable depuis six heures. Le décubitus ventral n'augmente pas les arrêts cardiaques : 6,8 % contre 13,5 % sur le dos dans PROSEVA. La seule contre-indication absolue est la fracture instable du rachis." },
+        { "t": "Il faut aspirer la patiente et noter le repère de la sonde avant de la retourner.", "v": true, "e": "Le retournement mobilise les sécrétions vers les grosses bronches et peut déplacer la sonde. L'obstruction de sonde et l'intubation sélective sont plus fréquentes sur le ventre." },
+        { "t": "Il est plus sûr de déconnecter le ventilateur pendant la rotation.", "v": false, "e": "La PEP disparaîtrait d'un coup et le poumon se refermerait. On garde le circuit connecté, avec une aspiration en système clos, et une personne à la tête tient la sonde." },
+        { "t": "Trois personnes au minimum sont nécessaires.", "v": true, "e": "Une à la tête, responsable de la sonde et du circuit, et une de chaque côté. Il en faut davantage si la patiente est lourde ou très équipée." },
+        { "t": "La protection des yeux et la vérification des points d'appui font partie de la préparation.", "v": true, "e": "Les escarres, l'œdème de la face et les lésions oculaires sont des complications connues. Elles se préviennent dès l'installation, puis en mobilisant la tête régulièrement." }
+      ],
+      "explication": "Le danger du décubitus ventral vient de l'installation, pas de la position elle-même. Une liste de vérification réduit le risque.\n\n- **Avant** : au moins trois personnes, système clos, aspiration, repère de sonde noté, cathéters sécurisés, yeux protégés, coussins prêts.\n- **Pendant la séance** : repère et plicature de la sonde, sécrétions, position de la tête, peau.\n\nLes contre-indications relatives se discutent au cas par cas : hypertension intracrânienne, grossesse avancée, abdomen ou thorax ouvert, trachéotomie récente, drains thoraciques antérieurs."
+    },
+    {
+      "type": "reglage",
+      "titre": "Première séance",
+      "consigne": "L'équipe est prête, la liste de vérification est faite. **Installe la patiente, puis adapte la ventilation à la nouvelle situation.** Laisse le poumon s'équilibrer, puis refais les pauses et les gaz du sang avant de valider.\n\nL'onglet Traitements donne accès à la position, au monoxyde d'azote, à la noradrénaline et à l'humidification.",
+      "traitements": ["position", "no", "norad", "humid"],
+      "objectifs": [
+        { "m": "shunt", "max": 24.5, "label": "Shunt réduit à moins de 25 %", "poids": 3, "pourquoi": "Sur le ventre, les régions dorsales s'ouvrent et la ventilation s'y redistribue. La perfusion, elle, change peu et reste surtout dorsale. Moins de sang traverse donc des zones sans air." },
+        { "m": "dp", "max": 15.4, "label": "Pression motrice de 15 cmH2O au plus", "poids": 2, "pourquoi": "Elle était juste au-dessus de cette limite. Le retournement homogénéise un peu le poumon, et une légère baisse du volume donne de la marge." },
+        { "m": "pplat", "max": 30, "label": "Plateau de 30 cmH2O au plus", "poids": 2, "pourquoi": "Il est à recontrôler après chaque retournement : le thorax antérieur est appuyé contre le lit, la paroi devient plus rigide." },
+        { "m": "spo2", "min": 90, "max": 97.5, "label": "SpO2 entre 90 et 97 %", "poids": 1, "pourquoi": "Une fois la patiente sur le ventre, la FiO2 de départ devient excessive. L'amélioration doit servir à la réduire." },
+        { "m": "fio2", "max": 70, "label": "FiO2 réduite à 70 % ou moins", "poids": 2, "pourquoi": "Rester à 90 % exposerait à l'hyperoxie et cacherait une aggravation. Il faut baisser par paliers en suivant la SpO2." },
+        { "m": "pam", "min": 65, "label": "Pression artérielle moyenne d'au moins 65 mmHg", "poids": 1, "pourquoi": "Le débit cardiaque peut varier au retournement, selon la réserve de précharge. La pression artérielle se vérifie dans les premières minutes." }
+      ],
+      "solution": { "patient": { "position": "DV" }, "reglages": { "vt": 340, "fio2": 50 } },
+      "explication": "**1. La position.** Le poumon du SDRA est écrasé dans les zones dorsales par son propre poids, le cœur et l'abdomen. Sur le ventre, ces zones s'ouvrent et la ventilation se répartit mieux. La perfusion reste majoritairement dorsale : elle rencontre enfin du poumon aéré. Le shunt passe de 31 à 22 %.\n\n**2. La FiO2.** Elle peut descendre à 50 ou 60 %. Le PaO2/FiO2 passe de 99 à environ 170 mmHg.\n\n**3. La mécanique.** La pression motrice change peu avec la position seule : de 15,1 à 14,7 cmH2O. Avec 340 mL, soit 5,7 mL/kg, elle passe à 14. La PaCO2 reste vers 45 mmHg.\n\n**Alternatives acceptables.** VT de 300 à 360 mL, PEP de 10 à 14 cmH2O, FiO2 de 50 à 60 %.\n\n**Le monoxyde d'azote seul ?** Il fait monter la PaO2 et baisse un peu le shunt, vers 27 %. Mais il ne modifie ni la mécanique ni l'homogénéité du poumon. La cause reste la même.\n\n**Une PEP plus haute sur le dos ?** À 18 cmH2O, le plateau serait à 35, la pression motrice à 17 et la PaCO2 à 70 mmHg.\n\n**À savoir.** La réponse en PaCO2 est variable. Ici elle est stable ou baisse, mais elle peut augmenter chez d'autres patients. L'absence de gain de PaO2 ne serait pas un motif d'arrêt."
+    },
+    {
+      "type": "incident",
+      "texte": "**Deux heures après l'installation**, l'infirmière vient de tourner la tête de la patiente. Les alarmes de pression haute et de volume minute bas se déclenchent. La SpO2 commence à chuter. Le repère de la sonde aux dents est inchangé.\n\nRegarde les courbes, fais une pause si besoin, puis agis.",
+      "incident": "obstruction",
+      "attendus": ["aspirer", "changer-sonde"],
+      "explication": "**Lecture des courbes.** Le pic est monté jusqu'à la limite d'alarme de 50 cmH2O. Le volume délivré est presque nul et la courbe de CO2 s'aplatit. Pendant la pause, la pression retombe au niveau de la PEP. La pression est donc perdue **avant** les alvéoles : la résistance a brutalement augmenté. Le début soudain, juste après la mobilisation de la tête, désigne la sonde.\n\n**Comment écarter les autres causes ?**\n| Cause | Plateau | Volume courant |\n|---|---|---|\n| Bouchon ou plicature | bas, proche de la PEP | effondré |\n| Intubation sélective | élevé | réduit |\n| Pneumothorax | élevé, avec chute de la pression artérielle | réduit |\n\nUn bronchospasme sévère peut donner les mêmes pressions qu'un bouchon. Il s'écarte à l'auscultation, et parce que la sonde d'aspiration passe librement.\n\n**Ce qu'on fait.** Vérifier d'un coup d'œil que la sonde n'est pas pliée, et remettre la tête en place si besoin. La patiente est curarisée : elle ne peut pas mordre la sonde. Passer ensuite la sonde d'aspiration. Si elle bute, la sonde est bouchée : il faut la changer, donc remettre la patiente sur le dos si nécessaire. Passer la FiO2 à 100 % pendant l'épisode.\n\n**Pourquoi maintenant ?** Le drainage des sécrétions est meilleur sur le ventre, et les mouvements de la tête favorisent la plicature. Dans un essai de 2004, l'obstruction de sonde survenait 0,59 fois pour 100 jours-patients sur le ventre, contre 0,23 sur le dos."
+    },
+    {
+      "type": "reglage",
+      "titre": "Trois heures après l'incident",
+      "consigne": "Un bouchon a été aspiré. Dans l'urgence, un collègue a modifié les réglages « pour passer l'obstacle ». Ils n'ont pas été revus depuis. La patiente est toujours sur le ventre et stable.\n\n| Volume | Fréquence | PEP | FiO2 | PaO2 | PaCO2 | pH |\n|---|---|---|---|---|---|---|\n| 480 mL | 20/min | 5 cmH2O | 100 % | 204 mmHg | 37 mmHg | 7,42 |\n\nIl te dit : « Les gaz sont parfaits, on ne touche à rien. » **Que fais-tu ?** Il reste 11 heures de séance.",
+      "depart": {
+        "patient": { "position": "DV" },
+        "reglages": { "vt": 480, "fr": 20, "pep": 5, "fio2": 100 }
+      },
+      "traitements": ["position", "norad", "humid"],
+      "objectifs": [
+        { "m": "vtkg", "min": 4.5, "max": 7, "label": "Volume courant ramené vers 6 mL/kg de poids prédit", "poids": 3, "pourquoi": "Le décubitus ventral ne dispense pas de la ventilation protectrice. Les deux s'additionnent. À 8 mL/kg, on perd une partie du bénéfice de la séance." },
+        { "m": "dp", "max": 15.4, "label": "Pression motrice de 15 cmH2O au plus", "poids": 3, "pourquoi": "Elle est à 21 cmH2O alors que le plateau n'est qu'à 26. C'est elle qui montre l'agression, pas le plateau ni les gaz." },
+        { "m": "pep", "min": 8, "max": 15, "label": "PEP rétablie entre 8 et 15 cmH2O", "poids": 2, "pourquoi": "À 5 cmH2O, le poumon rouvert par la position se referme à chaque expiration." },
+        { "m": "spo2", "min": 90, "max": 97.5, "label": "SpO2 entre 90 et 97 %", "poids": 2, "pourquoi": "Une PaO2 à 204 mmHg est inutile. L'hyperoxie est ici un effet du réglage, pas un signe de guérison." },
+        { "m": "paco2", "max": 55, "label": "PaCO2 de 55 mmHg au plus", "poids": 1, "pourquoi": "En réduisant le volume, il faut remonter la fréquence. Sinon la ventilation alvéolaire s'effondre." },
+        { "m": "shunt", "max": 25, "label": "Séance poursuivie, avec un shunt sous 25 %", "poids": 2, "pourquoi": "Un bouchon aspiré n'est pas un motif d'arrêt. La séance doit durer au moins 16 heures consécutives." }
+      ],
+      "solution": { "reglages": { "vt": 340, "fr": 28, "pep": 12, "fio2": 50 } },
+      "explication": "Les gaz sont beaux parce que la FiO2 est à 100 % et que le volume est trop grand. La mécanique dit le contraire : ΔP = 26 - 5 = **21 cmH2O**.\n\n**Le calcul.** Poids prédit : 45,5 + 0,91 × (168 - 152,4) = 59,7 kg. Donc 480 mL = 8 mL/kg, et 340 mL = 5,7 mL/kg.\n\n**Ce qu'on rétablit.** Les réglages d'avant l'incident : 340 mL, 28/min, PEP 12, FiO2 50 %. La pression motrice revient à 14 cmH2O.\n\n**Dans quel ordre ?** Baisser d'abord le volume et remonter la fréquence, remettre la PEP, puis diminuer la FiO2 en suivant la SpO2.\n\n**Alternatives acceptables.** PEP de 10 à 14 cmH2O et FiO2 de 50 à 60 %, avec un VT de 340 à 360 mL à 25 à 32/min. Plus le volume est petit, plus la fréquence doit monter pour garder la PaCO2 sous 55 mmHg : au moins 28/min à 320 mL, 30/min à 300 mL.\n\n**Remettre la patiente sur le dos ?** Non. Elle est stable, l'obstruction est levée, et une séance écourtée perd de son intérêt.\n\n**La leçon.** Après chaque incident, relire tous les réglages modifiés dans l'urgence."
+    },
+    {
+      "type": "info",
+      "texte": "### Les deux jours suivants\n\nLa première séance a duré 17 heures. Peau intacte, œdème modéré du visage.\n\n**Jour 2**, quatre heures après le retour sur le dos : PaO2 84 mmHg avec une FiO2 de 65 % et une PEP de 12 cmH2O, soit un PaO2/FiO2 à 129 mmHg. L'équipe a fait une deuxième séance de 16 heures.\n\n**Jour 3**, quatre heures après le retour sur le dos :\n\n| Donnée | Valeur |\n|---|---|\n| FiO2 | 50 % |\n| PEP | 10 cmH2O |\n| PaO2 | 80 mmHg |\n| PaO2/FiO2 | 160 mmHg |\n| Plateau / PEP totale | 21 / 10,5 cmH2O |\n| Pression motrice | 10,5 cmH2O |\n| Noradrénaline | 0,1 µg/kg/min |"
+    },
+    {
+      "type": "qcm",
+      "question": "Faut-il programmer une troisième séance ? Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "Les critères d'arrêt des séances sont réunis au jour 3.", "v": true, "e": "Sur le dos : PaO2/FiO2 à 160 mmHg (plus de 150), FiO2 à 50 % (moins de 60 %) et PEP à 10 cmH2O (10 au plus). Les trois conditions doivent être présentes en même temps." },
+        { "t": "La deuxième séance était justifiée au jour 2.", "v": true, "e": "Sur le dos, le PaO2/FiO2 était à 129 mmHg avec une FiO2 à 65 % et une PEP à 12 cmH2O. Aucun des trois critères d'arrêt n'était rempli." },
+        { "t": "Un PaO2/FiO2 supérieur à 150 mmHg mesuré sur le ventre aurait suffi pour arrêter.", "v": false, "e": "Dès la première heure sur le ventre, il dépassait 150 mmHg. L'effet disparaît en grande partie au retour sur le dos. La décision se prend donc en décubitus dorsal." },
+        { "t": "Si le PaO2/FiO2 ne s'était pas amélioré pendant la première séance, il aurait fallu renoncer au décubitus ventral.", "v": false, "e": "Le bénéfice sur la survie ne dépend pas de la réponse en oxygénation. Seule une nette aggravation, rare, conduit à interrompre." },
+        { "t": "Une fois les séances arrêtées, on peut élargir le volume courant à 8 mL/kg.", "v": false, "e": "Le SDRA est encore modéré. La ventilation protectrice continue, avec une réévaluation au moins une fois par jour." }
+      ],
+      "explication": "L'arrêt se décide **sur le dos**, quelques heures après le retour, avec trois critères réunis : PaO2/FiO2 supérieur à 150 mmHg, FiO2 inférieure à 60 %, PEP de 10 cmH2O au plus.\n\nOn arrête aussi une séance en cas de complication grave ou de nette aggravation liée à la position. Une réponse faible en PaO2 n'entre pas dans cette liste.\n\nSi l'hypoxémie s'était aggravée malgré les séances, avec un PaO2/FiO2 sous 80 mmHg, il aurait fallu discuter une ECMO veino-veineuse avec un centre de référence."
+    }
+  ],
+  "synthese": "- **Indication** : PaO2/FiO2 inférieur à 150 mmHg après optimisation (petit volume, PEP ajustée, curares). Débuter tôt.\n- **But** : réduire la mortalité. L'oxygénation est un effet associé, pas le critère de succès.\n- **Séances** d'au moins 16 heures consécutives. Seule contre-indication absolue : la fracture instable du rachis.\n- **Avant de retourner** : trois personnes au minimum, aspiration, repère de sonde, cathéters, yeux, points d'appui, circuit toujours connecté.\n- **Pic élevé avec plateau bas** : chercher un bouchon ou une plicature, puis un bronchospasme. Pic et plateau élevés : penser à une intubation sélective ou à un pneumothorax.\n- **Sur le ventre, la ventilation reste protectrice.** Recontrôler plateau et pression motrice, et baisser la FiO2.\n- **Arrêt des séances**, jugé sur le dos : PaO2/FiO2 supérieur à 150 mmHg, FiO2 inférieure à 60 % et PEP de 10 cmH2O au plus.",
+  "source": "Cours Décubitus ventral, p. 7-9, 11-25, 28-36 ; Cours Définition du SDRA, p. 13 ; Cours VT et FR dans le SDRA, p. 14-16. Essais cités : Guérin et al., N Engl J Med 2013 (doi 10.1056/NEJMoa1214103) ; Guérin et al., JAMA 2004 (doi 10.1001/jama.292.19.2379)."
+}

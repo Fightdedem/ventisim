@@ -1,0 +1,126 @@
+{
+  "id": "sevrage-echec",
+  "ordre": 13,
+  "titre": "Sevrage : quand le cœur fait échouer l'épreuve",
+  "theme": "Ventilation assistée",
+  "niveau": 2,
+  "horsCours": true,
+  "duree": 20,
+  "resume": "Un homme de 71 ans, insuffisant cardiaque, semble prêt à être sevré du ventilateur. L'épreuve de ventilation spontanée échoue en vingt minutes.",
+  "histoire": "**Un homme de 71 ans** (170 cm, poids habituel 82 kg), ancien plombier, est intubé depuis sept jours pour une pneumonie avec choc septique.\n\n### Antécédents\nInfarctus du myocarde il y a six ans, fraction d'éjection à 38 %. Hypertension artérielle. Traitement habituel : bisoprolol, ramipril, furosémide, aspirine. Le ramipril et le furosémide sont arrêtés depuis l'admission. Le bisoprolol, suspendu pendant le choc, est repris depuis la veille.\n\n### Histoire\nL'infection est contrôlée, l'antibiothérapie se termine. La noradrénaline est arrêtée depuis 48 heures et la sédation depuis la veille.\n\n### Examen\n- Éveillé, calme, répond aux ordres simples (score de vigilance RASS à 0). Toux efficace à l'aspiration, sécrétions claires et peu abondantes.\n- 37,2 °C, PA 128/71 mmHg (PAM 90 mmHg), pouls 78/min sous bêtabloquant.\n- Œdèmes des chevilles et des lombes. Il pèse 88 kg ce matin. Le bilan des entrées et sorties est à +7 L depuis l'admission.\n\n### Imagerie\nRadiographie : foyer de la base droite en régression, petit épanchement pleural bilatéral, cœur de taille augmentée.\n\n### Ventilateur\nAide inspiratoire (AI) 14 cmH2O, PEP 8 cmH2O, FiO2 40 %. Fréquence 13/min, volume courant 700 mL, SpO2 96 %.\n\n### Gaz du sang\n| pH | PaCO2 | PaO2 | PaO2/FiO2 |\n|---|---|---|---|\n| 7,49 | 29 mmHg | 75 mmHg | 188 mmHg |",
+  "profil": "sevrage",
+  "patient": {
+    "nom": "Homme de 71 ans",
+    "sexe": "H",
+    "age": 71,
+    "taille": 170,
+    "poids": 82,
+    "aere": 0.62,
+    "recrutable": 0.18,
+    "vdAlv": 0.24,
+    "raw": 6,
+    "forceMusc": 45,
+    "temp": 37.2,
+    "fevg": 38,
+    "volemie": 1.5,
+    "atcd": { "insuffCardiaque": true, "hta": true }
+  },
+  "reglages": { "mode": "AI", "ai": 14, "pep": 8, "fio2": 40, "cyclage": 25 },
+  "etapes": [
+    {
+      "type": "qcm",
+      "question": "C'est la visite du matin. Ce patient peut-il commencer son sevrage ? Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "Les conditions pour tenter une épreuve de ventilation spontanée sont réunies aujourd'hui.", "v": true, "e": "La cause est contrôlée, il est éveillé et tousse bien, sans vasopresseur. L'oxygénation suffit : PaO2/FiO2 à 188 mmHg avec 40 % de FiO2 et une PEP de 8 cmH2O. Aucun de ces critères n'exige des valeurs normales." },
+        { "t": "Son rapport fréquence sur volume courant, à 19, garantit le succès.", "v": false, "e": "Ce rapport (rsbi) vaut 13 / 0,70 = 19, bien sous le seuil de 105. Mais ce seuil a été établi en respiration sans aide. Sous 14 cmH2O d'aide, la machine gonfle le volume et freine la fréquence : le chiffre est faussement rassurant." },
+        { "t": "Il faut attendre un PaO2/FiO2 supérieur à 300 mmHg.", "v": false, "e": "On demande en pratique plus de 150 mmHg environ. Attendre une oxygénation normale prolonge la ventilation, donc le risque d'infection, de faiblesse musculaire et de confusion." },
+        { "t": "Le terrain et le bilan hydrique font craindre un échec d'origine cardiaque.", "v": true, "e": "Fraction d'éjection à 38 %, œdèmes, six kilos en trop, furosémide et ramipril arrêtés. Dans une étude de 283 épreuves, l'œdème pulmonaire de sevrage expliquait 59 % des échecs. Dans une étude plus récente de 634 épreuves, menée dans 13 réanimations, il en expliquait 36 %. Dans les deux, la cardiopathie était un facteur de risque indépendant." },
+        { "t": "Il faut d'abord baisser l'aide de 2 cmH2O par jour avant d'oser une épreuve.", "v": false, "e": "Chez un patient qui remplit les critères, cette étape fait perdre plusieurs jours. L'épreuve de ventilation spontanée est le test de référence pour savoir s'il peut respirer seul." }
+      ],
+      "explication": "Le sevrage commence par une question simple, posée **chaque jour** : ce patient peut-il essayer de respirer seul ?\n\n| Domaine | Ce que l'on cherche | Ici |\n|---|---|---|\n| Cause | en voie de guérison | oui |\n| Oxygénation | PaO2/FiO2 au-dessus de 150 environ, PEP de 8 au plus, FiO2 de 40 à 50 % au plus | oui |\n| Circulation | pas ou peu de vasopresseur | oui |\n| Conscience | éveillé, ordres simples | oui |\n| Toux, sécrétions | toux efficace, peu de sécrétions | oui |\n\nÊtre **prêt à essayer** ne veut pas dire **prêt à réussir**. Chez lui, le point faible est le cœur, pas le poumon. On peut faire l'épreuve, mais avec une surveillance de la pression artérielle et, si possible, une échographie avant et pendant."
+    },
+    {
+      "type": "reglage",
+      "titre": "Préparer la première épreuve",
+      "consigne": "Le patient est installé demi-assis, prévenu et d'accord. L'infirmière reste à son chevet. L'épreuve durera 30 minutes.\n\n**Règle la machine pour que cette épreuve montre s'il peut respirer sans son aide.**",
+      "traitements": ["rass", "position", "volemie"],
+      "objectifs": [
+        { "m": "ppic", "max": 13.6, "label": "Pression totale (AI + PEP) de 13 cmH2O au plus", "poids": 3, "pourquoi": "L'épreuve doit ressembler à la respiration après retrait de la sonde. Avec 22 cmH2O au total, la machine masque la charge que ses muscles et son cœur devront porter." },
+        { "m": "pep", "max": 5, "label": "PEP de 5 cmH2O au plus", "poids": 2, "pourquoi": "La PEP garde les alvéoles ouvertes et soulage le ventricule gauche. Une PEP de 8 fausserait le test dans le sens du succès." },
+        { "m": "effort", "min": 6.5, "max": 16, "label": "Effort inspiratoire réellement mis à l'épreuve, sans dépasser 16 cmH2O", "poids": 2, "pourquoi": "Sous AI 14, il fournit moins de 6 cmH2O. L'épreuve n'a d'intérêt que si le travail augmente. Au-delà de 16 cmH2O, elle tourne à l'épuisement." },
+        { "m": "spo2", "min": 90, "max": 97.5, "label": "SpO2 entre 90 et 97 %", "poids": 1, "pourquoi": "Une SpO2 qui passe sous 90 % est un critère d'arrêt. La monter à 100 % avec la FiO2 cacherait une aggravation pendant le test." },
+        { "m": "rsbi", "max": 105, "label": "Rapport FR sur VT inférieur à 105 au début de l'épreuve", "poids": 1, "pourquoi": "Une respiration rapide et superficielle dès les premières minutes annonce l'échec. Ici, le début est bon : c'est la suite qu'il faut surveiller." }
+      ],
+      "solution": { "reglages": { "ai": 7, "pep": 0, "fio2": 40 } },
+      "explication": "**Deux façons de faire sont admises** pour une première épreuve de 30 minutes : la pièce en T (aucune aide), ou une aide faible de 7 à 8 cmH2O. Au simulateur, la ventilation spontanée avec PEP (VS-PEP), réglée avec une PEP à 0, se rapproche de la pièce en T.\n\n**La même minute, chez le même patient :**\n| Réglage | FR | VT | FR/VT | Effort |\n|---|---|---|---|---|\n| AI 14, PEP 8 | 13 | 700 mL | 19 | 5,5 cmH2O |\n| AI 8, PEP 5 | 16 | 515 mL | 32 | 8 cmH2O |\n| AI 7, PEP 0 | 18 | 470 mL | 38 | 9 cmH2O |\n| VS-PEP, PEP 0 | 23 | 330 mL | 72 | 14 cmH2O |\n\nLe rapport FR/VT dépend donc du réglage autant que du patient. Note toujours avec quelle aide il a été mesuré.\n\n**Quelle méthode choisir ?** Chez 969 patients à risque élevé d'échec d'extubation, l'aide à 8 cmH2O sans PEP et la pièce en T ont donné le même nombre de jours sans ventilation. Les deux sont acceptables. Garde seulement en tête qu'une PEP, même de 5 cmH2O, aide aussi le cœur.\n\n**Erreur fréquente.** Laisser la FiO2 à 100 % « par sécurité » : on perd un signal d'alarme."
+    },
+    {
+      "type": "reglage",
+      "titre": "Vingt-deuxième minute",
+      "consigne": "L'épreuve se fait avec une AI de 7 cmH2O sans PEP. Les dix premières minutes sont bonnes. Puis il s'agite, transpire et montre sa poitrine. L'infirmière t'appelle.\n\n| | Avant l'épreuve | 22e minute |\n|---|---|---|\n| Fréquence respiratoire | 13/min | 38/min |\n| Volume courant | 700 mL | 295 mL |\n| SpO2 | 96 % | 86 % |\n| Pouls | 78/min | 106/min |\n| PAM | 90 mmHg | 99 mmHg |\n\nTirage, crépitants jusqu'à mi-hauteur, absents ce matin. Électrocardiogramme : pas de modification du segment ST.\n\n**Que fais-tu maintenant ?** Adapte la ventilation et le traitement. Dans l'onglet Traitements, chaque appui sur un bouton représente une dose, avec son effet sur les heures qui suivent.",
+      "depart": {
+        "patient": { "volemie": 2, "rass": 1, "aere": 0.37, "recrutable": 0.38, "raw": 11, "vdAlv": 0.38, "forceMusc": 26, "temp": 37.4 },
+        "reglages": { "ai": 7, "pep": 0, "fio2": 40 }
+      },
+      "traitements": ["volemie", "rass", "position", "norad"],
+      "objectifs": [
+        { "m": "frNeurale", "max": 27, "label": "Fréquence respiratoire de 27/min au plus", "poids": 2, "pourquoi": "Au-dessus de 35/min, l'épreuve est un échec. Prolonger l'essai épuise les muscles, sans rien apprendre de plus." },
+        { "m": "pep", "min": 5, "max": 12, "label": "PEP rétablie entre 5 et 12 cmH2O", "poids": 2, "pourquoi": "Elle rouvre les alvéoles inondées, freine le retour veineux et réduit la charge du ventricule gauche. Ici, elle traite le poumon et le cœur." },
+        { "m": "vtkg", "min": 5.5, "max": 9.5, "label": "Volume courant entre 5,5 et 9,5 mL/kg de poids prédit", "poids": 1, "pourquoi": "Il doit remonter grâce à l'aide. Au-delà, l'aide est excessive et n'apporte pas plus de repos utile." },
+        { "m": "spo2", "min": 90, "max": 98, "label": "SpO2 entre 90 et 98 %", "poids": 2, "pourquoi": "L'hypoxémie aggrave l'ischémie d'un cœur déjà fragile. Le plancher est de 90 %, le confort se situe plutôt entre 92 et 96 %. Une hausse transitoire de la FiO2 est justifiée, le temps que la pression positive agisse." },
+        { "m": "pam", "min": 65, "max": 93, "label": "Pression artérielle moyenne entre 65 et 93 mmHg, surcharge traitée", "poids": 3, "pourquoi": "Remettre l'aide soulage, mais ne corrige pas la cause. Sans diurétique, la prochaine épreuve risque d'échouer de la même façon. Ici, la pression artérielle sert de repère : avec environ 7 L de trop, il faut au moins deux doses pour qu'elle redescende nettement. Trop de diurétique ferait chuter le débit cardiaque." }
+      ],
+      "solution": { "reglages": { "ai": 12, "pep": 8, "fio2": 60 }, "patient": { "volemie": 0.5, "rass": 0 } },
+      "explication": "**1. Arrêter l'épreuve.** Fréquence à 38/min, SpO2 à 86 %, pouls en hausse de 36 %, sueurs : l'échec est clair. On remet l'aide tout de suite.\n\n**2. Remettre de la PEP.** Avec AI 12 et PEP 8, la fréquence revient vers 20/min et la SpO2 vers 94 %. Ce sont les mêmes effets que dans l'œdème aigu pulmonaire : moins de retour veineux, moins de charge pour le ventricule gauche, moins de shunt. Soulagé, il se calme : le score RASS revient à 0, sans sédation profonde.\n\n**3. Traiter la surcharge.** C'est l'étape qu'on oublie quand le patient va mieux. Il a 7 L de trop et un ventricule gauche faible. Le furosémide intraveineux est le traitement de fond. Si la pression artérielle est élevée, un dérivé nitré agit plus vite. Au simulateur, le diurétique fait baisser la pression artérielle, mais la SpO2 ne monte pas : chez un vrai patient, le poumon s'assèche en quelques heures et l'oxygénation suit.\n\n**Ce qu'il ne faut pas faire**\n- **Monter seulement la FiO2 à 100 %** : la SpO2 remonte, mais la fréquence reste au-dessus de 30/min.\n- **Sédater pour le calmer sans remettre d'aide** : l'effort baisse, et la PaCO2 s'envole.\n- **Mettre de la noradrénaline** : elle augmente la charge du ventricule gauche.\n- **Poursuivre jusqu'à la 30e minute** : l'épreuve a déjà répondu.\n\n**Alternatives acceptables.** AI de 10 à 14 cmH2O, PEP de 6 à 10 cmH2O, FiO2 de 60 %. Avec une PEP de 8 cmH2O ou plus, une FiO2 de 50 % peut suffire. Un retour en ventilation assistée contrôlée est possible s'il est épuisé."
+    },
+    {
+      "type": "qcm",
+      "question": "Une échographie faite pendant l'épreuve montre un ventricule gauche dilaté, un flux mitral qui signe des pressions de remplissage élevées et une fuite mitrale plus importante qu'au repos. Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "L'arrêt de la pression positive a augmenté brutalement le retour veineux.", "v": true, "e": "La pression dans le thorax baisse, celle de l'oreillette droite aussi. Le sang revient plus vite vers un cœur déjà trop rempli. Chez un patient en surcharge, la pression dans les capillaires pulmonaires monte en quelques minutes." },
+        { "t": "Les fortes dépressions pleurales augmentent la charge du ventricule gauche.", "v": true, "e": "Pour éjecter, il doit vaincre la pression artérielle **plus** la dépression qui l'entoure. Le stress de l'épreuve élève aussi la pression artérielle et la consommation d'oxygène du cœur." },
+        { "t": "Une hausse des protéines plasmatiques ou de l'hémoglobine pendant l'épreuve est un argument de plus.", "v": true, "e": "Le liquide qui quitte les capillaires vers le poumon concentre le sang. Dans une étude de 36 épreuves, protéines et hémoglobine montaient d'environ 9 % en cas d'œdème de sevrage, et pas de façon significative sinon." },
+        { "t": "Le rapport FR/VT élevé prouve que la cause est une faiblesse du diaphragme.", "v": false, "e": "Une respiration rapide et superficielle dit que l'épreuve échoue, pas pourquoi. De plus, les deux causes coexistent souvent : l'œdème de sevrage était trois fois plus fréquent quand le diaphragme était défaillant." },
+        { "t": "Il faut le laisser en ventilation contrôlée et sédaté plusieurs jours avant de réessayer.", "v": false, "e": "Un repos de quelques heures avec une aide suffisante convient. On corrige la cause, puis on réévalue chaque jour. La sédation affaiblirait ses muscles et retarderait l'extubation." }
+      ],
+      "explication": "C'est un **œdème pulmonaire de sevrage**. Passer de la pression positive à la respiration spontanée est une épreuve d'effort pour le cœur. Trois charges s'ajoutent : plus de retour veineux, plus de charge à éjecter, plus de travail respiratoire.\n\n**Indices à réunir :**\n- terrain : cardiopathie, bronchopneumopathie chronique obstructive (BPCO), obésité, bilan hydrique positif ;\n- clinique : hausse de la pression artérielle et du pouls, crépitants nouveaux ;\n- échographie : pressions de remplissage qui montent, fuite mitrale, lignes B nouvelles ;\n- biologie : hémoconcentration, peptides natriurétiques en hausse.\n\n**Pense aussi aux autres causes d'échec**, seules ou associées : sécrétions, bronchospasme, sonde étroite, épanchement pleural, faiblesse du diaphragme, sédation résiduelle, hypophosphatémie, anxiété. Devant un échec cardiaque, cherche enfin une ischémie et un trouble du rythme."
+    },
+    {
+      "type": "info",
+      "texte": "### Les deux jours suivants\n\nAprès une nuit de repos sous AI 12 et PEP 8, le furosémide est poursuivi, guidé par le poids, la créatinine et le dosage du peptide natriurétique. Le ramipril est repris à petite dose. La kinésithérapie le met au fauteuil deux fois par jour.\n\n| | Jour de l'échec | 48 heures plus tard |\n|---|---|---|\n| Poids | 88 kg | 84 kg |\n| Bilan cumulé | +7 L | +3 L |\n| Peptide natriurétique (BNP) | 1 480 ng/L | 410 ng/L |\n| Créatinine | 98 µmol/L | 107 µmol/L |\n| Crépitants | mi-hauteur | absents |\n| PAM | 99 mmHg | 73 mmHg |\n\nL'échographie montre des pressions de remplissage plus basses et une fuite mitrale minime. L'AI est descendue à 10 cmH2O. Le PaO2/FiO2 dépasse 220 mmHg."
+    },
+    {
+      "type": "reglage",
+      "titre": "La deuxième épreuve",
+      "consigne": "Le patient est éveillé et motivé. L'interne propose une épreuve avec une AI de 8 et une PEP de 5 cmH2O, « pour lui donner toutes ses chances ».\n\n**Choisis les réglages qui diront si son cœur supporte vraiment l'arrêt de la machine.**",
+      "depart": {
+        "patient": { "volemie": 0, "rass": 0, "aere": 0.76, "recrutable": 0.1, "raw": 5, "vdAlv": 0.2, "temp": 37 },
+        "reglages": { "ai": 10, "pep": 8, "fio2": 35 }
+      },
+      "traitements": ["volemie", "rass", "position"],
+      "objectifs": [
+        { "m": "pep", "max": 2, "label": "Épreuve faite sans PEP (2 cmH2O au plus)", "poids": 3, "pourquoi": "Après l'extubation, la PEP disparaît. La garder pendant le test soutient le ventricule gauche et peut cacher exactement ce que tu cherches." },
+        { "m": "ppic", "max": 8.6, "label": "Pression totale (AI + PEP) de 8 cmH2O au plus", "poids": 2, "pourquoi": "Une aide faible ou nulle met à l'épreuve les muscles et le cœur. Avec 10 cmH2O ou plus au total, un succès ne prouverait pas grand-chose." },
+        { "m": "effort", "min": 6, "max": 16, "label": "Effort inspiratoire entre 6 et 16 cmH2O", "poids": 2, "pourquoi": "Il doit travailler plus qu'avec son aide habituelle, sans atteindre un effort d'épuisement." },
+        { "m": "rsbi", "max": 105, "label": "Rapport FR sur VT inférieur à 105", "poids": 1, "pourquoi": "Mesuré avec peu ou pas d'aide, il reprend tout son sens. Il était à 129 lors de l'échec." },
+        { "m": "spo2", "min": 91, "max": 97.5, "label": "SpO2 entre 91 et 97 %", "poids": 1, "pourquoi": "Une SpO2 stable sans augmenter la FiO2 montre que l'œdème ne réapparaît pas." }
+      ],
+      "solution": { "reglages": { "mode": "VSPEP", "ai": 0, "pep": 0, "fio2": 35 } },
+      "explication": "**Pourquoi retirer la PEP ?** Une étude a suivi 14 patients qui avaient déjà échoué en pièce en T, avec un cathéter dans l'artère pulmonaire. Chacun a fait trois épreuves :\n| Épreuve | Succès |\n|---|---|\n| AI 7 + PEP 5 | 11 sur 14 |\n| AI 7 sans PEP | 8 sur 14 |\n| Pièce en T | 0 sur 14 |\n\nEn pièce en T, 11 des 14 montraient une défaillance du ventricule gauche. Le même patient peut donc « réussir » ou « échouer » selon la machine. Quand le cœur est la cause supposée, on choisit une épreuve qui le révèle.\n\n**Ici.** Sans aide ni PEP : 21/min, 335 mL, FR/VT à 63, effort de 12 cmH2O, SpO2 95 %. La pression artérielle moyenne passe de 73 à 82 mmHg, soit 12 % de plus : c'est attendu, et sous le seuil d'alerte de 20 %. Tu surveilles les mêmes repères que la première fois, pendant 30 minutes, avec une échographie si possible.\n\n**Alternative acceptable.** Une AI de 7 ou 8 cmH2O **sans PEP**. C'est la méthode avec aide qui a été comparée à la pièce en T dans le grand essai de 2022.\n\n**Et la proposition de l'interne ?** Elle n'est pas interdite, et beaucoup d'équipes l'utilisent. Mais chez lui, un succès sous PEP laisserait un doute. Si l'on extube après une telle épreuve, mieux vaut prévoir le relais par ventilation non invasive (VNI)."
+    },
+    {
+      "type": "qcm",
+      "question": "L'épreuve est réussie : à 30 minutes, 21/min, SpO2 95 %, PAM 82 mmHg, aucun crépitant. Quelles sont les bonnes décisions ?",
+      "propositions": [
+        { "t": "Prévoir une VNI préventive, en alternance avec l'oxygène à haut débit, dès le retrait de la sonde.", "v": true, "e": "Il a plus de 65 ans et une cardiopathie : son risque d'échec est élevé. Dans un essai de 641 patients de ce type, cette association a réduit la réintubation à 7 jours : 11,8 % contre 18,2 % avec le haut débit seul." },
+        { "t": "Extuber sans autre vérification, puisque l'épreuve est réussie.", "v": false, "e": "L'épreuve teste les muscles et le cœur, pas les voies aériennes. Il faut encore vérifier la toux, les sécrétions, la conscience, la déglutition et le risque d'œdème du larynx." },
+        { "t": "Garder la VNI en réserve et la commencer seulement en cas de détresse respiratoire.", "v": false, "e": "La VNI préventive et la VNI de sauvetage ne se valent pas. Dans un essai de 221 patients déjà en détresse après extubation, la VNI n'a pas évité la réintubation (48 % dans les deux groupes) et l'a retardée. S'il refait un œdème cardiogénique, un essai court et surveillé reste possible, sans retarder l'intubation." },
+        { "t": "Poursuivre la surveillance du poids et le traitement cardiaque après l'extubation.", "v": true, "e": "Le retour veineux augmente de façon durable sans pression positive. Un bilan qui redevient positif peut provoquer un œdème dans les jours qui suivent. Le traitement de fond de l'insuffisance cardiaque se reprend progressivement." },
+        { "t": "Prolonger l'épreuve jusqu'à deux heures, car 30 minutes ne suffisent jamais.", "v": false, "e": "La conférence de consensus recommande 30 minutes pour l'épreuve initiale. Prolonger fatigue le patient. Certaines équipes allongent un peu la durée après plusieurs échecs, mais ce n'est pas une règle." }
+      ],
+      "explication": "**Trois questions avant de retirer la sonde :**\n1. Peut-il respirer seul ? L'épreuve répond oui.\n2. Peut-il protéger et dégager ses voies aériennes ? Toux, sécrétions, conscience, déglutition, test de fuite s'il y a un risque laryngé.\n3. Quel soutien après ? On le décide **avant** d'extuber.\n\n**Le rôle du bilan hydrique.** Dans un essai de 304 patients, une déplétion guidée par le dosage quotidien du BNP a raccourci le délai jusqu'à l'extubation réussie. L'effet était le plus net en cas de dysfonction du ventricule gauche. La mortalité n'a pas changé.\n\n**La suite.** Il se repose une heure sous ventilateur avant l'extubation. Dans un essai de 470 patients, ce repos a réduit les réintubations à 48 heures : 5 % contre 14 %. Extubé, il alterne VNI et haut débit pendant deux jours. Il quitte la réanimation au quatrième jour, avec un rendez-vous de cardiologie."
+    }
+  ],
+  "synthese": "- **Chaque jour**, cherche si le patient peut essayer de respirer seul : cause contrôlée, éveil, circulation stable, PaO2/FiO2 au-dessus de 150 mmHg environ.\n- **L'épreuve dure 30 minutes**, en pièce en T ou avec 7 à 8 cmH2O d'aide.\n- **Le rapport FR/VT dépend de l'aide.** Le seuil de 105 vaut pour une respiration non assistée.\n- **Critères d'arrêt** : fréquence au-dessus de 35/min, SpO2 sous 90 %, pouls ou pression artérielle qui changent de plus de 20 % environ, sueurs, agitation. On remet l'aide et la PEP sans attendre.\n- **Échec avec crépitants, pression artérielle et pouls en hausse** : pense à l'œdème pulmonaire de sevrage. Confirme par l'échographie, traite par diurétiques, puis réessaie.\n- **Cœur fragile** : fais l'épreuve sans PEP, car la PEP peut masquer l'échec.\n- **Avant d'extuber**, vérifie la toux et la conscience, et prévois la VNI préventive chez le patient à haut risque.",
+  "source": "Hors cours. Conférence de consensus sur le sevrage, Boles et al., Eur Respir J 2007;29:1033-1056 (doi 10.1183/09031936.00010206). Rapport FR/VT, Yang et Tobin, N Engl J Med 1991;324:1445-1450 (doi 10.1056/NEJM199105233242101). Comparaison des épreuves, Cabello et al., Intensive Care Med 2010;36:1171-1179 (doi 10.1007/s00134-010-1870-0) ; essai TIP-EX, Thille et al., N Engl J Med 2022;387:1843-1854 (doi 10.1056/NEJMoa2209041). Œdème de sevrage, Liu et al., Crit Care 2016;20:369 (doi 10.1186/s13054-016-1533-9) ; Shi et al., Crit Care 2025;29:140 (doi 10.1186/s13054-025-05350-6) ; Dres et al., Crit Care Med 2014;42:1882-1889 (doi 10.1097/CCM.0000000000000295) ; Dres et al., Ann Intensive Care 2021;11:99 (doi 10.1186/s13613-021-00886-6). Déplétion guidée par le BNP, Mekontso Dessap et al., Am J Respir Crit Care Med 2012;186:1256-1263 (doi 10.1164/rccm.201205-0939OC). VNI préventive, Thille et al., JAMA 2019;322:1465-1475 (doi 10.1001/jama.2019.14901). VNI une fois la détresse installée, Esteban et al., N Engl J Med 2004;350:2452-2460 (doi 10.1056/NEJMoa032736). Repos avant extubation, Fernandez et al., Intensive Care Med 2017;43:1660-1667 (doi 10.1007/s00134-017-4911-0). Références vérifiées sur PubMed."
+}

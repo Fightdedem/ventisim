@@ -1,0 +1,152 @@
+{
+  "id": "echanges-gazeux",
+  "titre": "Physiologie et physiopathologie des échanges gazeux",
+  "resume": "Comprendre pourquoi la PaO2 baisse et pourquoi la PaCO2 monte, puis choisir la bonne action. Cette fiche relie les mécanismes, les calculs utiles au lit du malade et les limites des index courants.",
+  "horsCours": false,
+  "source": "Cours Échanges gazeux (41 diapositives)",
+  "essentiel": [
+    "Cinq mécanismes expliquent l’hypoxémie : baisse de la pression inspirée en oxygène, hypoventilation alvéolaire, trouble de diffusion, shunt et zones à bas VA/Q.",
+    "Dans le SDRA, le shunt domine. Plus il est grand, moins la FiO2 agit : au-delà de 30 %, il faut agir sur le poumon et la perfusion.",
+    "La PvO2 influence directement la PaO2. Une chute du débit cardiaque, une anémie ou une fièvre peuvent faire baisser la PaO2 sans aggravation du poumon.",
+    "Une PaO2 qui augmente avec la PEP ne prouve pas le recrutement. Une PaO2 qui baisse avec la PEP doit faire chercher un foramen ovale perméable.",
+    "La PaCO2 dépend de la production de CO2 et de la ventilation alvéolaire, pas de la seule ventilation minute.",
+    "Le ratio ventilatoire se calcule sans matériel : (VE × PaCO2) / (poids prédit × 3,75), avec VE en L/min. Une valeur proche de 1 est normale.",
+    "Le rapport PaO2/FiO2 varie avec la FiO2, la PEP et le débit cardiaque. On le compare à réglages semblables.",
+    "La SpO2 a une incertitude d’environ 4 points, ne voit pas l’hyperoxie et ne surveille pas la ventilation."
+  ],
+  "sections": [
+    {
+      "titre": "Les mécanismes de l’hypoxémie",
+      "texte": "| Mécanisme | PaCO2 | Écart entre PAO2 et PaO2 | Réponse à l’oxygène |\n|---|---|---|---|\n| Baisse de la pression inspirée en O2 (altitude) | Normale ou basse | Normal | Bonne |\n| Hypoventilation alvéolaire | Élevée | Normal | Bonne, mais masque l’hypercapnie |\n| Trouble de diffusion | Normale ou basse | Augmenté | Bonne |\n| Zones à bas VA/Q | Variable | Augmenté | Bonne |\n| Shunt | Variable | Augmenté | Faible, d’autant plus que le shunt est grand |\n\nLe trouble de diffusion a un rôle mineur dans les insuffisances respiratoires aiguës. Il se rencontre surtout dans la fibrose, notamment à l’effort.\n\n**Altitude et avion.** La FiO2 reste de 21 %, mais la pression barométrique baisse. En cabine, à l’équivalent de 2000 m, la PAO2 en air ambiant passe d’environ 100 à 66 mmHg. Un patient à FiO2 40 % au sol a besoin d’environ 51 %. Au-delà de 75 à 80 % au sol, il n’y a plus de compensation possible."
+    },
+    {
+      "titre": "L’équation des gaz alvéolaires",
+      "texte": "**PAO2 = (PB − 47) × FiO2 − PaCO2 / 0,8**\n\nElle permet de séparer deux situations devant une hypoxémie avec hypercapnie. Un écart normal entre PAO2 et PaO2 désigne une hypoventilation pure. Un écart augmenté signe une maladie du poumon associée.\n\n**Exemple.** Air ambiant, PaCO2 80, PaO2 45 mmHg. PAO2 = 150 − 100 = 50 mmHg. L’écart est de 5 mmHg : il faut rétablir la ventilation, pas chercher d’abord une maladie du poumon."
+    },
+    {
+      "titre": "Shunt et réponse à la FiO2",
+      "texte": "Le sang shunté traverse le poumon sans rencontrer d’oxygène. Le sang des zones ventilées est déjà presque saturé et ne peut pas compenser.\n\nValeurs calculées pour une Hb de 12 g/dL et une différence artério-veineuse de 4 mL/dL :\n\n| Shunt | PaO2 à FiO2 60 % | PaO2 à FiO2 100 % |\n|---|---|---|\n| 10 % | 237 mmHg | 515 mmHg |\n| 20 % | 118 mmHg | 333 mmHg |\n| 30 % | 75 mmHg | 138 mmHg |\n| 50 % | 46 mmHg | 52 mmHg |\n\nLe calcul exact demande du sang veineux mêlé, prélevé dans l’artère pulmonaire, et doit compter l’oxygène dissous. Sous FiO2 100 %, l’oublier peut diviser par deux le shunt calculé."
+    },
+    {
+      "titre": "Ce que la circulation change",
+      "texte": "**PvO2.** Le sang shunté apporte au sang artériel la composition du sang veineux mêlé. Pour un shunt de 35 % sous FiO2 80 %, une PvO2 qui passe de 34 à 24 mmHg fait tomber la PaO2 de 71 à 52 mmHg.\n\n**Débit cardiaque.** Dans le SDRA, le shunt augmente avec le débit. Plusieurs mécanismes sont proposés : levée de la vasoconstriction hypoxique par la hausse de la PvO2, aggravation de l’œdème, temps de transit raccourci, redistribution vers les zones œdémateuses. Une hausse du débit a donc deux effets opposés sur la PaO2.\n\n**PEP.** Elle réduit le shunt par recrutement, mais aussi en abaissant le débit cardiaque. La corrélation entre gain de PaO2 et recrutement est modérée. On juge une PEP sur l’oxygénation, la compliance et l’hémodynamique ensemble.\n\n**Foramen ovale perméable.** Présent à l’autopsie chez environ une personne sur quatre à cinq, il est souvent méconnu. Si la PEP élève la pression de l’oreillette droite au-dessus de celle de la gauche, du sang désaturé passe directement dans la circulation systémique. On le recherche par une échographie de contraste quand la PaO2 baisse à la montée de PEP."
+    },
+    {
+      "titre": "PaCO2 et espace mort",
+      "texte": "**PaCO2 = 0,863 × VCO2 / VA**, avec **VA = (VT − VD) × FR**.\n\n- La fièvre, les frissons et l’agitation augmentent la production de CO2.\n- À ventilation minute égale, un petit VT avec une FR élevée épure moins bien le CO2, car l’espace mort est ventilé à chaque cycle.\n- L’espace mort physiologique comprend l’espace mort anatomique (bronches, sonde, filtre) et l’espace mort alvéolaire (territoires ventilés non perfusés).\n- Le rapport VD/VT est d’environ 0,3 chez le sujet sain et souvent proche de 0,6 dans le SDRA. Une valeur élevée est associée à la mortalité.\n\nLa formule de Bohr-Enghoff utilise la PECO2 du gaz expiré **mélangé**, et non l’EtCO2. Un shunt important augmente aussi la valeur obtenue.\n\n### Que faire devant une hypercapnie ?\n- Retirer l’espace mort inutile : raccord annelé, filtre échangeur remplacé par un humidificateur chauffant.\n- Augmenter la FR si l’expiration a le temps de se terminer.\n- Traiter la fièvre et l’agitation.\n- Chercher une surdistension, un bas débit ou une embolie pulmonaire.\n- Tolérer une hypercapnie modérée si le pH reste acceptable et sans contre-indication."
+    },
+    {
+      "titre": "Interpréter le ratio ventilatoire, le PaO2/FiO2 et la SpO2",
+      "texte": "**Ratio ventilatoire.** Il compare la ventilation réelle à la ventilation attendue. Il est corrélé au VD/VT de façon imparfaite et dépend aussi de la production de CO2. Son intérêt est dans le suivi. Exemple : 10,5 L/min, PaCO2 52 mmHg, poids prédit 52,4 kg, ratio 2,8.\n\n**PaO2/FiO2.** À shunt fixe de 30 %, il passe d’environ 142 (FiO2 50 %) à 128 (65 %) puis 180 (100 %). Il faut toujours noter la FiO2 et la PEP à côté du rapport.\n\n**SpO2.** Une valeur de 92 % est compatible avec une SaO2 de 88 à 96 % environ. Après une modification de la FiO2, on attend au moins 2 minutes, et une dizaine de minutes pour une valeur stable. Une SpO2 de 98 à 100 % sous oxygène doit faire envisager une baisse de la FiO2, car la PaO2 réelle est inconnue et peut être très élevée."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Pression alvéolaire en oxygène",
+      "formule": "PAO2 = (PB − 47) × FiO2 − PaCO2 / 0,8",
+      "unite": "mmHg",
+      "repere": "Environ 100 en air ambiant au niveau de la mer"
+    },
+    {
+      "nom": "Contenu en oxygène",
+      "formule": "Contenu = Hb × 1,34 × SO2 + 0,003 × PO2",
+      "unite": "mL/dL",
+      "repere": "Hb en g/dL ; artériel normal proche de 20 pour une Hb à 15"
+    },
+    {
+      "nom": "Shunt",
+      "formule": "Qs/Qt = (Cc’O2 − CaO2) / (Cc’O2 − CvO2)",
+      "unite": "%",
+      "repere": "< 5 chez le sujet sain ; sang veineux mêlé indispensable"
+    },
+    {
+      "nom": "PaCO2",
+      "formule": "PaCO2 = 0,863 × VCO2 / VA",
+      "unite": "mmHg",
+      "repere": "VCO2 en mL/min, VA en L/min"
+    },
+    {
+      "nom": "Ventilation alvéolaire",
+      "formule": "VA = (VT − VD) × FR",
+      "unite": "L/min",
+      "repere": "VD : espace mort physiologique"
+    },
+    {
+      "nom": "Espace mort (Bohr-Enghoff)",
+      "formule": "VD/VT = (PaCO2 − PECO2) / PaCO2",
+      "unite": "sans unité",
+      "repere": "Environ 0,3 chez le sujet sain"
+    },
+    {
+      "nom": "Ratio ventilatoire",
+      "formule": "VR = (VE en mL/min × PaCO2) / (poids prédit × 100 × 37,5)",
+      "unite": "sans unité",
+      "repere": "Proche de 1 chez le sujet sain"
+    },
+    {
+      "nom": "FiO2 en cabine",
+      "formule": "FiO2 cabine = FiO2 sol × 760 / PB cabine",
+      "unite": "%",
+      "repere": "PB proche de 600 mmHg à 2000 m"
+    }
+  ],
+  "pieges": [
+    "Dire que la FiO2 baisse en altitude. Elle reste de 21 % : c’est la pression inspirée en oxygène qui baisse.",
+    "Se rassurer sur une SpO2 normale chez un patient sous oxygène dont la ventilation diminue : la PaCO2 peut être très élevée.",
+    "Remplacer la PECO2 par l’EtCO2 dans la formule de l’espace mort : le résultat est faussement bas.",
+    "Augmenter la PEP devant toute baisse de PaO2 sans avoir vérifié la pression artérielle, le débit cardiaque et l’hémoglobine.",
+    "Se tromper d’un facteur 10 dans le ratio ventilatoire. Avec la ventilation en L/min, le dénominateur est poids prédit × 3,75. Un résultat de 19 ou de 0,2 signale une erreur d’unité.",
+    "Comparer deux rapports PaO2/FiO2 mesurés avec des FiO2 ou des PEP différentes."
+  ],
+  "essais": [
+    {
+      "titre": "Voir l’oxygène perdre son effet",
+      "consigne": "Départ : SDRA sévère, FiO2 60 %. Note la PaO2 (environ 67 mmHg) et le shunt (environ 33 %). Passe la FiO2 à 100 % : la PaO2 ne monte que vers 87 mmHg et le rapport PaO2/FiO2 baisse d’environ 112 à 87. Refaites la même manœuvre avec le profil au poumon sain : la PaO2 passe d’environ 300 à près de 600 mmHg.",
+      "profil": "sdra-severe",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 420,
+        "fr": 28,
+        "pep": 10,
+        "fio2": 60,
+        "debit": 60,
+        "pmax": 60
+      }
+    },
+    {
+      "titre": "Même ventilation minute, PaCO2 différente",
+      "consigne": "Départ : VT 430 mL et FR 26/min, soit environ 11 L/min. La PaCO2 est proche de 41 mmHg. Règle un VT de 280 mL et une FR de 40/min : la ventilation minute est la même, mais le VD/VT passe d’environ 0,57 à 0,70 et la PaCO2 monte vers 59 mmHg. Reviens aux réglages de départ et remplace le filtre échangeur par un humidificateur chauffant : la PaCO2 descend vers 34 mmHg sans autre changement.",
+      "profil": "sdra-modere",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 430,
+        "fr": 26,
+        "pep": 10,
+        "fio2": 70,
+        "debit": 60,
+        "pmax": 60
+      }
+    },
+    {
+      "titre": "Quand la PEP fait baisser la PaO2",
+      "consigne": "Départ : SDRA sévère avec foramen ovale perméable, PEP 5. La PaO2 est proche de 77 mmHg. Passe la PEP à 12 : la PaO2 baisse vers 67 mmHg au lieu de monter. Supprime ensuite l’antécédent de foramen ovale, toujours à PEP 12 : la PaO2 atteint environ 84 mmHg. Avec le foramen ovale, une PEP de 14 fait tomber la PaO2 vers 57 mmHg et la SpO2 sous 80 %.",
+      "profil": "sdra-severe",
+      "patient": {
+        "atcd": {
+          "fop": true
+        }
+      },
+      "reglages": {
+        "mode": "VAC",
+        "vt": 420,
+        "fr": 28,
+        "pep": 5,
+        "fio2": 90,
+        "debit": 60,
+        "pmax": 60
+      }
+    }
+  ]
+}

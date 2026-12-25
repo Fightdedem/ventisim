@@ -1,0 +1,496 @@
+[
+  {
+    "id": "assistee-sevrage-01",
+    "cours": "assistee-sevrage",
+    "theme": "Principe de l’aide inspiratoire",
+    "niveau": 1,
+    "question": "À propos de la ventilation en aide inspiratoire, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le patient déclenche les cycles, en dehors de la ventilation d’apnée",
+        "v": true,
+        "e": "Le mode est spontané assisté. Sans effort détecté, le ventilateur ne délivre rien jusqu’au délai d’apnée. Ce délai et la ventilation de secours doivent donc être vérifiés."
+      },
+      {
+        "t": "Le volume courant est garanti par le ventilateur",
+        "v": false,
+        "e": "Seule la pression est réglée. Le volume dépend du niveau d’aide, de l’effort du patient, de la compliance et de la résistance. Il faut donc surveiller le volume expiré et régler ses alarmes."
+      },
+      {
+        "t": "L’insufflation s’arrête quand le débit tombe sous un pourcentage du débit de pointe",
+        "v": true,
+        "e": "C’est le cyclage en débit, souvent réglé vers 25 % par défaut. Un temps inspiratoire maximal sert de sécurité, en particulier en cas de fuite."
+      },
+      {
+        "t": "Une pente de pressurisation très lente soulage un patient à forte demande",
+        "v": false,
+        "e": "Une montée lente laisse le patient tirer sur le circuit au début de l’effort. Une forte demande ventilatoire réclame plutôt une montée rapide, tant qu’elle reste confortable et sans pic de pression initial."
+      },
+      {
+        "t": "À aide et effort constants, une baisse de compliance réduit le volume courant",
+        "v": true,
+        "e": "La même pression déplace moins de volume dans un système plus rigide. Une chute du volume courant en aide inspiratoire peut donc révéler une aggravation pulmonaire."
+      }
+    ],
+    "explication": "En aide inspiratoire, le clinicien règle une pression, une PEP, un trigger, une pente et un seuil de cyclage. Le patient décide de la fréquence et participe au volume et à la durée du cycle. Le bon niveau d’aide donne un volume courant d’environ 6 à 8 mL/kg de poids prédit, une fréquence inférieure à 30 à 35/min et un effort modéré. Un volume courant très élevé avec une fréquence basse évoque une aide excessive.",
+    "exemple": "Simulateur, profil en sevrage, PEP 5. Aide 4 cmH2O : volume courant 6,3 mL/kg, 18/min, effort 9 cmH2O. Aide 16 cmH2O : volume courant 11,6 mL/kg, 12/min, effort inférieur à 5 cmH2O. L’aide élevée met les muscles au repos et surventile le patient.",
+    "source": "Hors cours. Surveillance respiratoire en réanimation, consensus de 16 experts, Crit Care 2012;16:219, DOI 10.1186/cc11146",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-02",
+    "cours": "assistee-sevrage",
+    "theme": "Trigger inspiratoire",
+    "niveau": 2,
+    "question": "À propos du réglage du trigger inspiratoire, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Un trigger en débit réglé à 8 L/min est plus sensible qu’un trigger réglé à 2 L/min",
+        "v": false,
+        "e": "Le chiffre est le débit que le patient doit générer. Plus il est petit, plus le trigger est sensible. À 8 L/min, un patient faible risque de ne pas être détecté."
+      },
+      {
+        "t": "Une fuite autour du ballonnet peut provoquer des cycles sans effort du patient",
+        "v": true,
+        "e": "La fuite crée une différence entre débit inspiratoire et débit expiratoire, que la machine interprète comme un appel. On traite la fuite, puis on rend le trigger un peu moins sensible si besoin."
+      },
+      {
+        "t": "Des oscillations d’origine cardiaque peuvent déclencher le ventilateur",
+        "v": true,
+        "e": "Les battements déplacent de petits volumes de gaz dans le circuit. Ce phénomène a été décrit après chirurgie cardiaque avec un trigger en débit très sensible, avec alcalose respiratoire et hyperinflation."
+      },
+      {
+        "t": "Chez un patient avec forte PEP intrinsèque, rendre le trigger plus sensible suffit à supprimer les efforts inefficaces",
+        "v": false,
+        "e": "Le patient doit d’abord annuler sa PEP intrinsèque avant que la pression ou le débit bouge au trigger. Il faut réduire le piégeage, baisser l’aide ou compenser par une PEP externe."
+      },
+      {
+        "t": "De l’eau condensée dans le circuit peut entraîner un auto-déclenchement",
+        "v": true,
+        "e": "Le mouvement de l’eau fait osciller le débit et la pression. L’aspect haché et régulier des courbes et la purge du circuit font le diagnostic."
+      }
+    ],
+    "explication": "Le trigger se règle au niveau le plus sensible qui n’entraîne pas d’auto-déclenchement, souvent 1 à 3 L/min en débit. Devant des cycles trop nombreux chez un patient calme, recherche une fuite, de l’eau ou des oscillations cardiaques. Devant des efforts visibles non suivis d’un cycle, recherche une PEP intrinsèque, une aide excessive ou une faiblesse musculaire.",
+    "exemple": "Patient en état de mort encéphalique ventilé à 14/min avec un trigger à 1 L/min. La machine affiche 22/min. Le trigger est porté à 5 L/min : la fréquence revient à 14/min. Les cycles supplémentaires étaient des auto-déclenchements d’origine cardiaque, et non une activité respiratoire.",
+    "source": "Hors cours. Auto-déclenchement par oscillations cardiaques, Crit Care Med 2000;28:402-407, DOI 10.1097/00003246-200002000-00019",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-03",
+    "cours": "assistee-sevrage",
+    "theme": "Efforts inefficaces",
+    "niveau": 2,
+    "question": "Patient BPCO en aide 20 et PEP 5 cmH2O, volume courant 11 mL/kg, fréquence affichée 12/min. Tu comptes 24 mouvements inspiratoires par minute. Sur les courbes, le débit expiratoire présente des encoches qui remontent vers zéro sans être suivies d’une insufflation. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Ces encoches correspondent à des efforts inefficaces",
+        "v": true,
+        "e": "Le patient inspire pendant l’expiration de la machine et freine le débit expiratoire, sans atteindre le seuil du trigger. L’effort est réel mais n’est pas assisté."
+      },
+      {
+        "t": "La fréquence affichée par le ventilateur est la fréquence respiratoire du patient",
+        "v": false,
+        "e": "La machine ne compte que les cycles délivrés. Ici, un effort sur deux n’est pas servi. Il faut compter les efforts sur le thorax ou sur les courbes."
+      },
+      {
+        "t": "Il faut augmenter l’aide inspiratoire pour soulager ces efforts",
+        "v": false,
+        "e": "Une aide plus forte augmente le volume courant, prolonge l’insufflation et majore le piégeage. Les efforts inefficaces deviendraient plus nombreux."
+      },
+      {
+        "t": "Baisser l’aide pour revenir vers 6 à 8 mL/kg est une première mesure logique",
+        "v": true,
+        "e": "Moins de volume à expirer signifie moins de PEP intrinsèque et une commande moins déprimée. Dans une étude physiologique, cette mesure a supprimé les efforts inefficaces chez deux tiers des patients."
+      },
+      {
+        "t": "Élever le seuil de cyclage, par exemple de 25 à 50 %, peut aider",
+        "v": true,
+        "e": "Chez l’obstructif, le débit inspiratoire décroît lentement et l’insufflation dure trop. Un seuil plus haut l’interrompt plus tôt et laisse plus de temps pour expirer."
+      }
+    ],
+    "explication": "Les efforts inefficaces sont l’asynchronie la plus fréquente. Trois mécanismes se combinent : une PEP intrinsèque à vaincre, une aide trop forte qui réduit la commande, et une insufflation qui déborde sur l’expiration neurale. La correction suit cet ordre : réduire l’aide, raccourcir l’insufflation, puis essayer une PEP externe. Au lit du malade, la fréquence affichée peut paraître rassurante alors que le patient lutte.",
+    "exemple": "Simulateur, profil BPCO éveillé, PEP 5. Aide 20 avec cyclage à 25 % : volume courant 11,6 mL/kg et environ 50 % d’asynchronies. Aide 20 avec cyclage à 50 % : 6,7 mL/kg et disparition des efforts inefficaces.",
+    "source": "Hors cours. Réduction des asynchronies en aide inspiratoire, Intensive Care Med 2008;34:1477-1486, DOI 10.1007/s00134-008-1121-9 ; réglage du cyclage expiratoire, Am J Respir Crit Care Med 2005;172:1283-1289, DOI 10.1164/rccm.200407-880OC",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-04",
+    "cours": "assistee-sevrage",
+    "theme": "Index d’asynchronie",
+    "niveau": 3,
+    "question": "Sur un enregistrement de 5 minutes en ventilation assistée, tous les cycles sont déclenchés par le patient. Tu comptes 90 cycles délivrés, 18 efforts inefficaces et 6 doubles déclenchements. Chaque double déclenchement correspond à deux cycles pour un seul effort. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "L’index d’asynchronie est d’environ 27 %",
+        "v": false,
+        "e": "Ce résultat vient de 24 / 90 : le dénominateur oublie les efforts inefficaces. Il doit réunir les cycles délivrés et les efforts non servis."
+      },
+      {
+        "t": "L’index d’asynchronie est d’environ 22 %",
+        "v": true,
+        "e": "On divise les asynchronies (18 + 6 = 24) par la somme des cycles délivrés et des efforts inefficaces (90 + 18 = 108). 24 / 108 = 22 %."
+      },
+      {
+        "t": "Un index supérieur à 10 % est le seuil habituel d’asynchronie importante",
+        "v": true,
+        "e": "Ce seuil a été associé à une durée de ventilation plus longue dans plusieurs études d’observation. C’est un repère de surveillance, pas une limite biologique stricte."
+      },
+      {
+        "t": "La fréquence neurale du patient est d’environ 20/min, supérieure aux 18/min affichés",
+        "v": true,
+        "e": "Le nombre d’efforts est 90 − 6 + 18 = 102 en 5 minutes, soit 20,4/min. La machine affiche 90 / 5 = 18/min."
+      },
+      {
+        "t": "Il est démontré que corriger les asynchronies réduit la mortalité",
+        "v": false,
+        "e": "Les données montrent une association entre asynchronies fréquentes et mortalité ou durée de ventilation. Le lien de cause à effet n’est pas établi, car les asynchronies peuvent aussi être un marqueur de gravité."
+      }
+    ],
+    "explication": "L’index d’asynchronie rapporte le nombre d’événements au nombre total de tentatives respiratoires, servies ou non. Il se calcule sur une période assez longue car les asynchronies surviennent par salves. Il ne dit pas quel type prédomine, alors que le traitement en dépend. Un index bas n’exclut pas des asynchronies dangereuses, comme des doubles déclenchements à grand volume.",
+    "exemple": "Dans une cohorte de 62 patients en ventilation assistée, 24 % avaient un index supérieur à 10 %. Leur durée médiane de ventilation était de 25,5 jours, contre 7,5 jours pour les autres.",
+    "source": "Hors cours. Asynchronies en ventilation assistée, Intensive Care Med 2006;32:1515-1522, DOI 10.1007/s00134-006-0301-8 ; asynchronies et mortalité, Intensive Care Med 2015;41:633-641, DOI 10.1007/s00134-015-3692-6",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-05",
+    "cours": "assistee-sevrage",
+    "theme": "Double déclenchement",
+    "niveau": 2,
+    "question": "Patient en SDRA, en volume assisté contrôlé, volume courant 6 mL/kg, temps d’insufflation 0,5 s, commande forte. Une deuxième insufflation suit immédiatement la première, presque sans expiration, plusieurs fois par minute. Douleur, fièvre et acidose sont déjà traitées. Quelles mesures corrigent le mécanisme en cause ?",
+    "propositions": [
+      {
+        "t": "Rendre le trigger beaucoup moins sensible, à 10 L/min",
+        "v": false,
+        "e": "Le second cycle répond à un effort réel et puissant qui dure encore. Un trigger dur gênerait tous les cycles et créerait des efforts inefficaces, sans régler la discordance de durée."
+      },
+      {
+        "t": "Augmenter la fréquence réglée de 24 à 35/min",
+        "v": false,
+        "e": "La durée de chaque insufflation resterait plus courte que l’effort du patient. Cette mesure peut réduire un peu la PaCO2, mais elle ne corrige pas le mécanisme."
+      },
+      {
+        "t": "Réduire le volume courant à 5 mL/kg avec le même débit",
+        "v": false,
+        "e": "L’insufflation deviendrait encore plus brève et le patient encore moins satisfait. Les doubles cycles risquent d’augmenter."
+      },
+      {
+        "t": "Allonger le temps d’insufflation pour le rapprocher du temps inspiratoire du patient",
+        "v": true,
+        "e": "Le double déclenchement survient quand l’effort neural dépasse la durée du cycle machine. On allonge l’insufflation par une pause courte, un mode en pression au temps réglé plus long, ou un débit un peu plus bas si la courbe de pression ne se creuse pas."
+      },
+      {
+        "t": "Ne rien changer, puisque chaque insufflation respecte 6 mL/kg",
+        "v": false,
+        "e": "Les deux volumes s’empilent sans expiration entre eux. Le poumon peut recevoir près de 12 mL/kg, ce qui annule la protection recherchée."
+      }
+    ],
+    "explication": "Dans le double déclenchement classique, l’effort du patient dure plus longtemps que l’insufflation. Il réactive le trigger dès le début de l’expiration. Après avoir traité les causes de commande élevée, on allonge le temps d’insufflation. Si cela échoue dans un SDRA sévère, on approfondit la sédation, voire on curarise pour une durée courte. Un double cycle peut aussi être induit par l’insufflation passive elle-même (entraînement réflexe) chez un patient très sédaté : la sédation ne le corrige alors pas.",
+    "exemple": "Chez 33 patients en SDRA réglés à 6,3 mL/kg, le volume réellement reçu lors des cycles empilés était de 11,3 mL/kg en médiane. La curarisation faisait presque disparaître ces cycles.",
+    "source": "Hors cours. Exposition involontaire à de grands volumes par empilement des cycles, Intensive Care Med 2016;42:1427-1436, DOI 10.1007/s00134-016-4423-3",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-06",
+    "cours": "assistee-sevrage",
+    "theme": "Cyclage tardif et précoce",
+    "niveau": 2,
+    "question": "En aide inspiratoire, la courbe de pression montre un petit pic au-dessus de la consigne en fin d’insufflation, avec une chute brutale du débit inspiratoire. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Cet aspect évoque un cyclage tardif : le patient commence à expirer pendant l’insufflation",
+        "v": true,
+        "e": "Les muscles expiratoires poussent contre la valve inspiratoire encore ouverte, ce qui élève la pression en fin de cycle. L’insufflation de la machine dépasse l’inspiration neurale."
+      },
+      {
+        "t": "Une obstruction bronchique favorise ce phénomène",
+        "v": true,
+        "e": "La constante de temps est longue et le débit inspiratoire décroît lentement. Le seuil de cyclage est atteint trop tard."
+      },
+      {
+        "t": "Abaisser le seuil de cyclage de 25 à 10 % du débit de pointe corrige l’anomalie",
+        "v": false,
+        "e": "Un seuil plus bas prolonge encore l’insufflation. Il faut l’élever, par exemple à 40 ou 50 %, ou réduire l’aide et le temps inspiratoire maximal."
+      },
+      {
+        "t": "Une fuite au masque peut empêcher le débit d’atteindre le seuil de fin d’insufflation",
+        "v": true,
+        "e": "Le ventilateur maintient la pression en compensant la fuite, donc le débit reste élevé. L’insufflation se prolonge jusqu’au temps inspiratoire maximal."
+      },
+      {
+        "t": "Chez un patient au poumon rigide, le risque inverse est un cyclage trop précoce",
+        "v": true,
+        "e": "La constante de temps est courte et le débit chute vite. L’insufflation s’arrête alors que l’effort continue, avec risque de double déclenchement. Un seuil plus bas peut être utile."
+      }
+    ],
+    "explication": "Le seuil de cyclage doit s’adapter à la mécanique du patient. Chez l’obstructif, un seuil haut raccourcit le cycle et limite la PEP intrinsèque. Chez le restrictif, un seuil bas prolonge un cycle qui serait trop court. Regarde toujours la fin de l’insufflation : un pic de pression terminal évoque un cycle trop long, une encoche de pression juste après le passage en expiration évoque un cycle trop court.",
+    "exemple": "Dix patients obstructifs en aide inspiratoire : passer le cyclage de 10 à 70 % du débit de pointe a réduit le retard de fin de cycle de 1,26 à 0,25 s et la PEP intrinsèque de 6,5 à 4,8 cmH2O.",
+    "source": "Hors cours. Réglage du cyclage expiratoire dans l’obstruction, Am J Respir Crit Care Med 2005;172:1283-1289, DOI 10.1164/rccm.200407-880OC",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-07",
+    "cours": "assistee-sevrage",
+    "theme": "P0.1",
+    "niveau": 1,
+    "question": "À propos de la P0.1 mesurée chez un patient ventilé en mode assisté, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Elle mesure la force maximale des muscles inspiratoires",
+        "v": false,
+        "e": "La force se mesure par la pression inspiratoire maximale lors d’un effort volontaire ou d’une occlusion prolongée. La P0.1 explore la commande, pas la force."
+      },
+      {
+        "t": "Elle correspond à la chute de pression pendant les 100 premières millisecondes d’un effort inspiratoire contre une valve fermée",
+        "v": true,
+        "e": "Pendant ce court délai, le patient ne perçoit pas l’occlusion et le débit est nul. La valeur reflète donc l’intensité de la commande, avec peu d’influence de la mécanique."
+      },
+      {
+        "t": "Une valeur supérieure à environ 3,5 à 4 cmH2O oriente vers une commande élevée",
+        "v": true,
+        "e": "Dans l’étude de validation, un seuil de 3,5 cmH2O détectait un effort important avec une sensibilité de 80 % et une spécificité de 77 %. Le contexte clinique reste nécessaire."
+      },
+      {
+        "t": "Une valeur inférieure ou égale à 1 cmH2O peut signaler une sur-assistance ou une sédation excessive",
+        "v": true,
+        "e": "Une commande très faible accompagne un effort insuffisant, qui expose à l’atrophie du diaphragme. On réduit alors l’aide ou la sédation."
+      },
+      {
+        "t": "Elle nécessite une sonde œsophagienne",
+        "v": false,
+        "e": "Elle se lit sur la pression des voies aériennes et la plupart des ventilateurs l’affichent. Certains l’estiment sans vraie occlusion, ce qui peut la sous-évaluer."
+      }
+    ],
+    "explication": "La P0.1 est un examen simple de la commande ventilatoire. Trop haute, elle fait craindre un effort délétère pour le poumon et le diaphragme, ou un échec de sevrage. Trop basse, elle signale un patient trop aidé ou trop sédaté. Répète la mesure sur plusieurs cycles, car elle varie beaucoup. Chez un patient très faible ou très distendu, elle peut sous-estimer la commande.",
+    "exemple": "Patient en aide 8 cmH2O, 32/min, P0.1 à 6 cmH2O. On traite la douleur, la fièvre et l’hypoxémie, puis on ajuste l’aide. La P0.1 redescend à 2,5 cmH2O et la fréquence à 22/min.",
+    "source": "Hors cours. Pression d’occlusion et effort inspiratoire, Am J Respir Crit Care Med 2020;201:1086-1098, DOI 10.1164/rccm.201907-1425OC",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-08",
+    "cours": "assistee-sevrage",
+    "theme": "Pression d’occlusion et effort",
+    "niveau": 3,
+    "question": "Patient en SDRA en cours d’amélioration, aide 10 et PEP 5 cmH2O, pression de pointe (Ppic) 15 cmH2O. Une occlusion expiratoire brève fait chuter la pression des voies aériennes de 18 cmH2O sous la PEP (ΔPocc = −18). On utilise deux formules : pression musculaire Pmus = −0,75 × ΔPocc, et pression transpulmonaire motrice dynamique ΔPL = (Ppic − PEP) − 2/3 × ΔPocc. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression musculaire estimée est d’environ 13,5 cmH2O",
+        "v": true,
+        "e": "0,75 × 18 = 13,5 cmH2O. C’est au-dessus de la zone de 5 à 10 cmH2O souvent proposée pour un effort modéré."
+      },
+      {
+        "t": "La pression transpulmonaire motrice dynamique estimée est d’environ 22 cmH2O",
+        "v": true,
+        "e": "(15 − 5) + 2/3 × 18 = 10 + 12 = 22 cmH2O. La part due à l’effort dépasse celle du ventilateur."
+      },
+      {
+        "t": "Le poumon ne subit que 10 cmH2O, puisque l’aide est à 10",
+        "v": false,
+        "e": "Le ventilateur n’affiche que sa propre contribution. L’effort du patient abaisse la pression pleurale et s’ajoute à l’aide pour distendre le poumon."
+      },
+      {
+        "t": "La manœuvre n’est interprétable que chez un patient curarisé",
+        "v": false,
+        "e": "C’est l’inverse. Sans effort, il n’y a pas de dépression à mesurer. La manœuvre explore justement l’effort inspiratoire du patient en ventilation assistée."
+      },
+      {
+        "t": "Ces estimations servent au dépistage et ne remplacent pas une mesure œsophagienne quand la valeur exacte est nécessaire",
+        "v": true,
+        "e": "Les formules reconnaissent bien un effort excessif, mais l’erreur est importante pour un patient donné. La mesure se répète et se compare dans le temps."
+      }
+    ],
+    "explication": "En ventilation assistée, la pression affichée ne dit rien de l’effort. L’occlusion d’un seul cycle, sans prévenir le patient, révèle la pression qu’il génère. Des repères proposés sont une Pmus de 5 à 10 cmH2O et une pression transpulmonaire motrice dynamique inférieure à 15 à 20 cmH2O. En cas d’excès, traite la cause de la commande élevée, ajuste l’assistance et la PEP, puis la sédation.",
+    "exemple": "Après traitement de la fièvre et ajustement de la sédation, ΔPocc passe à −9 cmH2O. Pmus = 6,75 cmH2O et ΔPL dynamique = 10 + 6 = 16 cmH2O.",
+    "source": "Hors cours. Détection non invasive d’un effort excessif par occlusion, Crit Care 2019;23:346, DOI 10.1186/s13054-019-2617-0",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-09",
+    "cours": "assistee-sevrage",
+    "theme": "Épreuve de ventilation spontanée",
+    "niveau": 1,
+    "question": "À propos de l’épreuve de ventilation spontanée chez un patient ventilé depuis 5 jours, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Elle attend la normalisation de la radiographie de thorax",
+        "v": false,
+        "e": "L’imagerie se corrige avec retard. On exige une cause en voie de guérison, une oxygénation suffisante (PaO2/FiO2 d’au moins 150 environ avec une PEP ≤ 8), une hémodynamique stable et un patient qui respire."
+      },
+      {
+        "t": "Les critères qui l’autorisent se recherchent chaque jour",
+        "v": true,
+        "e": "Le dépistage quotidien évite de prolonger une ventilation devenue inutile. Dans une grande cohorte internationale, une première tentative tardive et une sédation profonde étaient associées à l’échec du sevrage."
+      },
+      {
+        "t": "Une épreuve avec aide 8 et PEP 5 cmH2O reproduit fidèlement l’effort après extubation",
+        "v": false,
+        "e": "L’aide et la PEP soutiennent le patient. Le travail respiratoire après extubation ressemble davantage à celui d’une pièce en T ou d’un essai sans aide ni PEP."
+      },
+      {
+        "t": "Une première épreuve de 30 minutes suffit chez la plupart des patients",
+        "v": true,
+        "e": "Les recommandations proposent 30 minutes, prolongées au cas par cas chez les patients fragiles. La majorité des échecs surviennent tôt."
+      },
+      {
+        "t": "En cas d’échec, on répète l’épreuve toutes les 2 heures jusqu’à réussite",
+        "v": false,
+        "e": "Répéter l’épreuve épuise les muscles. On remet le patient sous une assistance confortable, on cherche la cause et on propose habituellement un nouvel essai le lendemain."
+      }
+    ],
+    "explication": "L’épreuve se fait en pièce en T ou avec une aide faible, d’environ 7 à 8 cmH2O. L’aide permet d’extuber plus de patients rapidement, sans augmentation démontrée des réintubations. La pièce en T est plus exigeante et reste utile quand on craint une défaillance cardiaque ou musculaire. Une heure de repos sous ventilateur après une épreuve réussie a réduit les réintubations dans un essai.",
+    "exemple": "Essai chez 1 153 patients : l’extubation a réussi chez 82,3 % après 30 minutes d’aide à 8 cmH2O, contre 74,0 % après 2 heures de pièce en T. Chez 969 patients à haut risque, un autre essai n’a pas montré de différence sur les jours vivants sans ventilateur.",
+    "source": "Hors cours. Conférence de consensus sur le sevrage, Eur Respir J 2007;29:1033-1056, DOI 10.1183/09031936.00010206 ; JAMA 2019;321:2175-2182, DOI 10.1001/jama.2019.7234 ; TIP-EX, N Engl J Med 2022;387:1843-1854, DOI 10.1056/NEJMoa2209041 ; WEAN SAFE, Lancet Respir Med 2023;11:465-476, DOI 10.1016/S2213-2600(22)00449-0",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-10",
+    "cours": "assistee-sevrage",
+    "theme": "Échec de sevrage d’origine cardiaque",
+    "niveau": 3,
+    "question": "Homme de 74 ans, cardiopathie ischémique. À la 20e minute d’une épreuve en pièce en T : 36/min, volume courant 270 mL, pression artérielle 185/95 mmHg, râles crépitants, SpO2 88 %. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le rapport fréquence sur volume courant est d’environ 133 cycles/min/L",
+        "v": true,
+        "e": "36 / 0,270 = 133. Il dépasse le seuil classique de 105, qui traduit une respiration rapide et superficielle."
+      },
+      {
+        "t": "L’épreuve est un échec : il faut l’arrêter et rétablir une assistance avec PEP",
+        "v": true,
+        "e": "Tachypnée, désaturation et poussée hypertensive sont des critères d’arrêt. Prolonger l’essai aggraverait l’œdème et l’épuisement."
+      },
+      {
+        "t": "On peut extuber sous oxygène à haut débit, car la cause est cardiaque et non pulmonaire",
+        "v": false,
+        "e": "L’échec prédit une détresse après extubation. On traite d’abord la cause, puis on refait une épreuve avant de décider."
+      },
+      {
+        "t": "L’arrêt de la pression positive augmente le retour veineux et la postcharge du ventricule gauche",
+        "v": true,
+        "e": "La pression intrathoracique redevient négative à l’inspiration et l’effort déclenche une décharge catécholaminergique. Un cœur gauche fragile peut alors se décompenser."
+      },
+      {
+        "t": "Une échographie et un dosage de peptide natriurétique aident à orienter vers une déplétion avant l’essai suivant",
+        "v": true,
+        "e": "Une élévation des pressions de remplissage pendant l’épreuve confirme l’œdème de sevrage. Le traitement associe diurétiques, vasodilatateur si le patient est hypertendu et traitement d’une ischémie."
+      }
+    ],
+    "explication": "L’œdème pulmonaire de sevrage est une cause fréquente et curable d’échec répété. Il faut y penser devant une cardiopathie, une surcharge, une BPCO ou une poussée hypertensive pendant l’épreuve. L’aide et la PEP peuvent masquer cette défaillance, d’où l’intérêt d’une pièce en T ou d’un essai sans PEP chez ces patients. Le rapport fréquence sur volume courant confirme l’impression clinique, mais il n’en donne pas la cause.",
+    "exemple": "Avant l’épreuve, sous aide 10 et PEP 8 cmH2O : 22/min et 480 mL, soit un rapport de 46. Ce chiffre rassurant était obtenu avec assistance. Il ne prédisait pas la tolérance de la respiration spontanée.",
+    "source": "Hors cours. Échec de sevrage d’origine cardiaque, Crit Care 2010;14:211, DOI 10.1186/cc8852 ; rapport f/VT, N Engl J Med 1991;324:1445-1450, DOI 10.1056/NEJM199105233242101",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-11",
+    "cours": "assistee-sevrage",
+    "theme": "Décision d’extubation",
+    "niveau": 1,
+    "question": "Une patiente ventilée 8 jours a réussi son épreuve de ventilation spontanée. Avant de l’extuber, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La réussite de l’épreuve suffit à garantir le succès de l’extubation",
+        "v": false,
+        "e": "L’épreuve teste la charge respiratoire, sonde en place. Elle n’évalue ni la toux, ni l’encombrement, ni la déglutition, ni la conscience, ni la perméabilité du larynx."
+      },
+      {
+        "t": "Un test de fuite est indiqué en présence d’un facteur de risque d’œdème laryngé",
+        "v": true,
+        "e": "Femme, sonde de gros calibre, intubation difficile ou prolongée, pression de ballonnet élevée sont des facteurs classiques. Une fuite faible ou nulle signale un risque de stridor."
+      },
+      {
+        "t": "Si la fuite est faible, une corticothérapie donnée au moment du retrait de la sonde est efficace",
+        "v": false,
+        "e": "Elle doit être débutée avant l’extubation, au moins 6 heures selon les recommandations françaises et au moins 4 heures selon les recommandations américaines."
+      },
+      {
+        "t": "La force de la toux et l’abondance des sécrétions font partie de l’évaluation",
+        "v": true,
+        "e": "Une toux faible et des aspirations très fréquentes exposent à l’encombrement et à la réintubation, même si les échanges gazeux sont bons."
+      },
+      {
+        "t": "Une fuite abondante au test de fuite élimine tout risque de réintubation",
+        "v": false,
+        "e": "Une fuite abondante rend l’œdème laryngé peu probable. Les autres causes d’échec restent possibles : encombrement, défaillance cardiaque, faiblesse, trouble de conscience."
+      }
+    ],
+    "explication": "Sépare deux questions : le patient peut-il respirer sans ventilateur, et peut-il protéger ses voies aériennes sans sonde ? L’épreuve de ventilation spontanée répond à la première. L’examen de la toux, des sécrétions, de la conscience et du larynx répond à la seconde. La réintubation concerne environ 10 à 20 % des extubations programmées et s’accompagne d’une mortalité élevée.",
+    "exemple": "Volume courant inspiré 450 mL en volume contrôlé, ballonnet dégonflé, volume expiré 420 mL. La fuite n’est que de 30 mL, soit 7 %. Le risque d’œdème laryngé est réel : on débute les corticoïdes et on diffère l’extubation d’au moins 6 heures.",
+    "source": "Hors cours. Recommandations SFAR/SRLF intubation et extubation, Ann Intensive Care 2019;9:13, DOI 10.1186/s13613-019-0483-1 ; ATS/CHEST 2017, DOI 10.1164/rccm.201610-2075ST ; décision d’extubation, DOI 10.1164/rccm.201208-1523CI",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-12",
+    "cours": "assistee-sevrage",
+    "theme": "Neuromyopathie et faiblesse diaphragmatique",
+    "niveau": 2,
+    "question": "À propos de la faiblesse musculaire et du sevrage, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Un score MRC (Medical Research Council) inférieur à 48 sur 60 définit cliniquement la faiblesse acquise en réanimation",
+        "v": true,
+        "e": "Le score cote la force de 0 à 5 sur 6 groupes musculaires de chaque côté. Il exige un patient éveillé et coopérant."
+      },
+      {
+        "t": "Une force normale des membres élimine une dysfonction du diaphragme",
+        "v": false,
+        "e": "Les deux atteintes se recoupent peu. Lors de la première épreuve de ventilation spontanée, une étude trouvait 63 % de dysfonctions diaphragmatiques et 34 % de faiblesses des membres."
+      },
+      {
+        "t": "Le sepsis, l’immobilité, l’hyperglycémie et une sédation profonde prolongée la favorisent",
+        "v": true,
+        "e": "Ces facteurs sont associés à la neuromyopathie de réanimation. La prévention repose sur leur contrôle : sédation minimale, glycémie maîtrisée, mobilisation, corticoïdes et curares limités au nécessaire."
+      },
+      {
+        "t": "Des immunoglobulines intraveineuses accélèrent la récupération",
+        "v": false,
+        "e": "Aucun traitement curatif n’est validé dans la neuromyopathie de réanimation. Les immunoglobulines traitent le syndrome de Guillain-Barré, qui est une maladie différente."
+      },
+      {
+        "t": "Dans un syndrome de Guillain-Barré, l’hypercapnie est un signe tardif",
+        "v": true,
+        "e": "La PaCO2 monte quand la réserve musculaire est presque épuisée. On surveille la capacité vitale (alerte sous 20 mL/kg), la pression inspiratoire maximale (sous 30 cmH2O) et la déglutition."
+      }
+    ],
+    "explication": "Devant un sevrage difficile, il faut examiner la force des membres et celle du diaphragme. L’échographie mesure la fraction d’épaississement et la course diaphragmatiques. La stratégie associe une assistance qui conserve un effort modéré, la mobilisation précoce et la correction des troubles hydroélectrolytiques (phosphore, potassium, magnésium). Chez un patient neuromusculaire aigu, intube avant l’hypercapnie.",
+    "exemple": "Patient de 80 kg atteint de Guillain-Barré : capacité vitale de 2,8 L le matin, puis 1,5 L le soir, soit 19 mL/kg et une baisse de 46 %. La PaCO2 est à 40 mmHg. Malgré ce gaz du sang normal, l’admission en réanimation est justifiée.",
+    "source": "Hors cours. Faiblesse acquise en réanimation, Intensive Care Med 2020;46:637-653, DOI 10.1007/s00134-020-05944-4 ; diaphragme et membres au sevrage, Am J Respir Crit Care Med 2017;195:57-66, DOI 10.1164/rccm.201602-0367OC ; Guillain-Barré, DOI 10.1001/archneur.58.6.893",
+    "horsCours": true
+  },
+  {
+    "id": "assistee-sevrage-13",
+    "cours": "assistee-sevrage",
+    "theme": "VNI et haut débit après extubation",
+    "niveau": 2,
+    "question": "À propos du support respiratoire après une extubation programmée, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Chez un patient à haut risque, une ventilation non invasive (VNI) préventive débutée dès l’extubation et alternée avec l’oxygène à haut débit réduit les réintubations",
+        "v": true,
+        "e": "Dans un essai chez 641 patients âgés ou porteurs d’une maladie cardiaque ou respiratoire, la réintubation à 7 jours passait de 18,2 à 11,8 % par rapport au haut débit seul."
+      },
+      {
+        "t": "Dans une détresse respiratoire déjà installée après extubation, la VNI de sauvetage convient à tous les patients",
+        "v": false,
+        "e": "Un essai a montré une mortalité plus élevée, avec une réintubation retardée. Les exceptions admises sont surtout la BPCO et l’œdème pulmonaire cardiogénique."
+      },
+      {
+        "t": "Chez un patient à faible risque, l’oxygène à haut débit peut être préféré à l’oxygène conventionnel",
+        "v": true,
+        "e": "Un essai a montré moins de réintubations à 72 heures (4,9 contre 12,2 %). Les recommandations européennes suggèrent ce choix chez les patients non chirurgicaux."
+      },
+      {
+        "t": "Une hypercapnie en fin d’épreuve de ventilation spontanée renforce l’intérêt d’une VNI préventive",
+        "v": true,
+        "e": "L’hypercapnie traduit une réserve ventilatoire faible. L’aide inspiratoire soutient la ventilation alvéolaire, ce que l’oxygène à haut débit fait peu."
+      },
+      {
+        "t": "Il vaut mieux attendre l’apparition de signes de détresse avant de débuter la VNI chez un patient à haut risque",
+        "v": false,
+        "e": "Le bénéfice démontré concerne la VNI préventive, commencée immédiatement. Une VNI tardive risque seulement de retarder la réintubation."
+      }
+    ],
+    "explication": "La même technique est utile en prévention et peut être dangereuse en sauvetage. On décide donc avant l’extubation : haut débit seul si le risque est faible, VNI alternée avec haut débit si l’âge dépasse 65 ans ou en cas de maladie cardiaque ou respiratoire chronique, surtout hypercapnique. Après l’extubation, une aggravation nette doit conduire à réintuber sans délai.",
+    "exemple": "Femme de 72 ans, BPCO, PaCO2 52 mmHg en fin d’épreuve. L’extubation est programmée le matin. La VNI est débutée aussitôt, par séances d’au moins 12 h cumulées par jour pendant 48 h, alternées avec le haut débit.",
+    "source": "Hors cours. JAMA 2019;322:1465-1475, DOI 10.1001/jama.2019.14901 ; JAMA 2016;315:1354-1361, DOI 10.1001/jama.2016.2711 ; N Engl J Med 2004;350:2452-2460, DOI 10.1056/NEJMoa032736 ; recommandations ERS haut débit 2022, DOI 10.1183/13993003.01574-2021",
+    "horsCours": true
+  }
+]

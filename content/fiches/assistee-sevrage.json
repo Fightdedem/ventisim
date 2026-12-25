@@ -1,0 +1,126 @@
+{
+  "id": "assistee-sevrage",
+  "titre": "Ventilation assistée, asynchronies et sevrage",
+  "resume": "Une bonne assistance laisse au patient un effort modéré, au bon moment. Le sevrage se teste chaque jour et l’extubation demande une évaluation séparée des voies aériennes.",
+  "horsCours": true,
+  "source": "Hors cours. Conférence de consensus sur le sevrage 2007 (DOI 10.1183/09031936.00010206), recommandations SFAR/SRLF 2019 (DOI 10.1186/s13613-019-0483-1), recommandations ERS haut débit 2022 (DOI 10.1183/13993003.01574-2021), études citées dans les QCM",
+  "essentiel": [
+    "En aide inspiratoire, un volume courant très élevé avec une fréquence basse évoque une aide excessive.",
+    "La fréquence affichée ne compte que les cycles délivrés. Compte les efforts sur le thorax ou sur les courbes.",
+    "Les efforts inefficaces se corrigent d’abord en réduisant l’aide et en raccourcissant l’insufflation, non en augmentant l’aide.",
+    "Le double déclenchement traduit souvent une insufflation plus courte que l’effort du patient. Le volume reçu peut presque doubler.",
+    "La P0.1 explore la commande. Une valeur supérieure à 3,5 à 4 cmH2O alerte sur un effort élevé, une valeur inférieure ou égale à 1 sur une sur-assistance.",
+    "La première épreuve de ventilation spontanée dure 30 minutes, en pièce en T ou avec une aide faible.",
+    "Réussir l’épreuve ne suffit pas pour extuber : évalue la toux, les sécrétions, la conscience et le risque laryngé.",
+    "Après extubation, la ventilation non invasive (VNI) est utile en prévention chez le patient à haut risque. En sauvetage, elle ne doit pas retarder la réintubation."
+  ],
+  "sections": [
+    {
+      "titre": "Régler l’aide inspiratoire",
+      "texte": "| Réglage | Repère de départ | Ce qu’il faut regarder |\n|---|---|---|\n| Niveau d’aide | Volume courant de 6 à 8 mL/kg de poids prédit | Fréquence, effort, volume expiré |\n| Trigger | Le plus sensible sans auto-déclenchement, souvent 1 à 3 L/min | Efforts non servis, cycles sans effort |\n| Pente | Rapide si la demande est forte | Creux ou pic de pression au début du cycle |\n| Cyclage | 25 % ; 40 à 50 % ou plus chez l’obstructif ; plus bas chez le restrictif | Fin de l’insufflation |\n| Temps inspiratoire maximal | Environ 1 à 1,5 s | Prolongation du cycle en cas de fuite |\n| Ventilation d’apnée | Toujours active | Délai et réglages de secours |\n\nLe volume courant n’est **pas garanti**. Règle les alarmes de volume expiré et de ventilation minute."
+    },
+    {
+      "titre": "Reconnaître et corriger les asynchronies",
+      "texte": "| Asynchronie | Aspect des courbes | Causes | Première correction |\n|---|---|---|---|\n| Effort inefficace | Encoche du débit expiratoire sans cycle | PEP intrinsèque, aide excessive, trigger dur, faiblesse | Baisser l’aide, raccourcir l’insufflation |\n| Double déclenchement | Deux insufflations presque sans expiration | Insufflation trop courte, commande élevée | Allonger l’insufflation, traiter la cause |\n| Auto-déclenchement | Cycles sans effort, réguliers ou anarchiques | Fuite, eau, battements cardiaques | Traiter la fuite, purger, réduire la sensibilité |\n| Cyclage tardif | Pic de pression en fin d’insufflation | Obstruction, fuite, aide excessive | Élever le seuil de cyclage |\n| Cyclage précoce | Encoche de pression au début de l’expiration | Poumon rigide, seuil trop haut | Abaisser le seuil de cyclage |\n| Débit insuffisant | Courbe de pression creusée en volume contrôlé | Demande forte, débit réglé trop bas | Augmenter le débit ou passer en pression |\n\nAvant de modifier la machine, cherche une douleur, une fièvre, une acidose, une hypoxémie ou une anxiété. L’index d’asynchronie dépasse le seuil habituel à partir de 10 %. Son association avec la mortalité ne prouve pas un lien causal."
+    },
+    {
+      "titre": "Mesurer la commande et l’effort",
+      "texte": "**P0.1** : dépression pendant les 100 premières millisecondes d’un effort contre une valve fermée. Elle mesure la commande et non la force.\n\n**ΔPocc** : dépression maximale pendant l’occlusion d’un cycle entier. Elle permet d’estimer l’effort musculaire et la pression transpulmonaire motrice dynamique.\n\nRepères proposés : une pression musculaire de 5 à 10 cmH2O est un effort modéré. Une pression transpulmonaire motrice dynamique supérieure à 15 à 20 cmH2O fait craindre une lésion induite par l’effort.\n\nCes mesures dépistent un excès. Elles ne remplacent pas la pression œsophagienne quand une valeur précise est nécessaire. Répète-les sur plusieurs cycles."
+    },
+    {
+      "titre": "Conduire le sevrage",
+      "texte": "**Critères pour tester**, recherchés chaque jour :\n- cause de la ventilation en voie de guérison ;\n- PaO2/FiO2 d’au moins 150 environ, avec FiO2 ≤ 40 à 50 % et PEP ≤ 8 cmH2O ;\n- pas ou peu de vasopresseurs ;\n- patient éveillé ou facilement éveillable, avec des efforts inspiratoires.\n\n**Épreuve** : 30 minutes, en pièce en T ou avec une aide de 7 à 8 cmH2O.\n\n**Critères d’arrêt** :\n- fréquence supérieure à 35/min, tirage, sueurs ;\n- SpO2 inférieure à 90 % ;\n- fréquence cardiaque ou pression artérielle modifiée de plus de 20 % environ ;\n- agitation ou somnolence.\n\n**Après un échec** : reposer le patient, chercher la cause, réessayer le lendemain. Les causes principales sont la charge mécanique, la défaillance cardiaque, la faiblesse musculaire, la sédation et les troubles métaboliques."
+    },
+    {
+      "titre": "Causes d’échec à ne pas manquer",
+      "texte": "**Œdème pulmonaire de sevrage.** L’arrêt de la pression positive augmente le retour veineux et la postcharge du ventricule gauche. Pense-y devant une poussée hypertensive, des crépitants et un antécédent cardiaque. Une déplétion est souvent nécessaire avant l’essai suivant.\n\n**Faiblesse acquise en réanimation.** Un score MRC inférieur à 48 sur 60 la définit. Il n’existe pas de traitement curatif validé. La prévention associe une sédation minimale, une mobilisation précoce, un contrôle de la glycémie et un usage limité des curares.\n\n**Dysfonction du diaphragme.** Elle peut exister avec une force des membres normale. L’échographie aide à la reconnaître.\n\n**Maladie neuromusculaire aiguë.** L’hypercapnie est tardive. Une capacité vitale inférieure à 20 mL/kg ou en chute rapide doit alerter."
+    },
+    {
+      "titre": "Extuber et soutenir après l’extubation",
+      "texte": "1. Vérifier la toux, l’abondance des sécrétions, la conscience et la déglutition.\n2. Faire un test de fuite s’il existe un facteur de risque d’œdème laryngé. Si la fuite est faible, débuter les corticoïdes au moins 6 heures avant l’extubation.\n3. Laisser le patient se reposer environ une heure sous ventilateur après l’épreuve réussie.\n4. Choisir le support **avant** de retirer la sonde.\n\n| Situation | Support proposé |\n|---|---|\n| Risque faible | Oxygène à haut débit plutôt qu’oxygène conventionnel |\n| Plus de 65 ans, maladie cardiaque ou respiratoire | VNI préventive, alternée avec le haut débit |\n| Hypercapnie en fin d’épreuve | VNI préventive |\n| Détresse déjà installée | Réintubation sans délai, sauf BPCO ou œdème cardiogénique avec essai court et surveillé |"
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Rapport fréquence sur volume courant",
+      "formule": "FR / VT",
+      "unite": "cycles/min/L",
+      "repere": "Mesuré en respiration spontanée non assistée ; plus de 105 : échec probable"
+    },
+    {
+      "nom": "Index d’asynchronie",
+      "formule": "événements / (cycles délivrés + efforts inefficaces) × 100",
+      "unite": "%",
+      "repere": "Plus de 10 % : asynchronie importante"
+    },
+    {
+      "nom": "Pression musculaire estimée",
+      "formule": "Pmus = −0,75 × ΔPocc",
+      "unite": "cmH2O",
+      "repere": "5 à 10 : effort modéré"
+    },
+    {
+      "nom": "Pression transpulmonaire motrice dynamique estimée",
+      "formule": "ΔPL = (Ppic − PEP) − 2/3 × ΔPocc",
+      "unite": "cmH2O",
+      "repere": "Rester sous 15 à 20 ; ΔPocc est négative"
+    },
+    {
+      "nom": "Fuite au test du ballonnet",
+      "formule": "(VTi − VTe) / VTi × 100",
+      "unite": "%",
+      "repere": "Seuils variables, souvent moins de 110 mL ou de 10 à 15 % du volume courant"
+    }
+  ],
+  "pieges": [
+    "Augmenter l’aide devant une tachypnée apparente ou des efforts inefficaces, sans avoir regardé les courbes.",
+    "Croire que la fréquence affichée est celle du patient.",
+    "Interpréter le rapport fréquence sur volume courant sous une aide élevée : il devient faussement rassurant.",
+    "Accuser le trigger quand le problème est la PEP intrinsèque.",
+    "Prendre un auto-déclenchement pour une activité respiratoire, notamment en cas de suspicion de mort encéphalique.",
+    "Attendre l’hypercapnie pour intuber un syndrome de Guillain-Barré.",
+    "Poursuivre une VNI de sauvetage qui ne marche pas."
+  ],
+  "essais": [
+    {
+      "titre": "Trop ou pas assez d’aide",
+      "consigne": "Patient en sevrage. Avec une aide de 4 cmH2O, le volume courant est proche de 430 mL, la fréquence de 18/min et l’effort de 9 cmH2O. Monte l’aide à 8, 12 puis 20. À 20, le volume courant dépasse 900 mL, la fréquence tombe à 10/min et l’effort est inférieur à 5 cmH2O. Cherche le niveau qui donne 6 à 8 mL/kg.",
+      "profil": "sevrage",
+      "patient": {},
+      "reglages": {
+        "mode": "AI",
+        "ai": 4,
+        "pep": 5,
+        "fio2": 35
+      }
+    },
+    {
+      "titre": "Faire disparaître les efforts inefficaces",
+      "consigne": "BPCO éveillé avec une aide de 20 et un cyclage à 25 %. La fréquence affichée est proche de 7/min alors que le patient fait environ 13 efforts. Repère les encoches sur le débit expiratoire. Monte le cyclage à 50 % : les efforts inefficaces disparaissent et le volume courant passe d’environ 790 à 420 mL. Reviens à 25 % et baisse l’aide à 12 : ils disparaissent aussi, mais la PaCO2 monte vers 70 mmHg.",
+      "profil": "bpco",
+      "patient": {
+        "curare": false,
+        "rass": -1
+      },
+      "reglages": {
+        "mode": "AI",
+        "ai": 20,
+        "cyclage": 25,
+        "pep": 5,
+        "fio2": 35
+      }
+    },
+    {
+      "titre": "Ce que masque l’aide pendant l’épreuve",
+      "consigne": "Commence l’épreuve avec une aide de 8 et une PEP de 5 : 15/min, environ 550 mL, effort proche de 7 cmH2O. Passe en VS-PEP avec une PEP à 0 pour te rapprocher d’une pièce en T : 22/min, 340 mL, effort proche de 13 cmH2O. Le rapport fréquence sur volume courant passe d’environ 27 à 65. Le patient est le même.",
+      "profil": "sevrage",
+      "patient": {},
+      "reglages": {
+        "mode": "AI",
+        "ai": 8,
+        "pep": 5,
+        "fio2": 35
+      }
+    }
+  ]
+}

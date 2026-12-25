@@ -1,0 +1,161 @@
+{
+  "id": "pression-oeso",
+  "titre": "Pression œsophagienne et pression transpulmonaire",
+  "resume": "Séparer la contrainte subie par le poumon de celle absorbée par la paroi thoracique. Cette fiche décrit la pose, la vérification, les calculs et l’usage de la mesure pour régler la PEP et limiter la surdistension.",
+  "horsCours": false,
+  "source": "Cours Pression œsophagienne (41 diapositives)",
+  "essentiel": [
+    "La pression qui distend le poumon est la pression transpulmonaire : PL = Paw − pression pleurale. Au lit du malade, on approche la pression pleurale par la pression œsophagienne.",
+    "Le ballonnet se place dans le tiers inférieur de l’œsophage. Aucune valeur ne doit être utilisée avant une manœuvre d’occlusion satisfaisante.",
+    "Toutes les mesures se font à débit nul : occlusion télé-expiratoire pour la PLe, occlusion télé-inspiratoire pour la PLi.",
+    "La PLe oriente le réglage de la PEP. Une valeur négative suggère un collapsus de fin d’expiration, surtout chez l’obèse.",
+    "La PLi calculée par le ratio d’élastance (plateau × EL/Ers) évalue la surdistension. Le repère discuté est de 20 à 22 cmH2O.",
+    "Mesure directe et ratio d’élastance donnent des chiffres différents, car ils décrivent des régions différentes du poumon.",
+    "Chez l’obèse, l’anomalie dominante est une pression œsophagienne de fin d’expiration élevée, plus qu’une paroi rigide.",
+    "Aucun essai n’a démontré de bénéfice de survie à guider systématiquement la PEP par cette mesure. Elle sert à individualiser les cas difficiles."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi mesurer la pression transpulmonaire",
+      "texte": "La Paw est appliquée à l’ensemble formé par le poumon et la paroi. Un même plateau de 30 cmH2O peut correspondre à deux situations opposées :\n\n| Situation | Part du poumon | Part de la paroi |\n|---|---|---|\n| Poumon rigide, paroi souple | 25 cmH2O | 5 cmH2O |\n| Poumon souple, paroi rigide | 15 cmH2O | 15 cmH2O |\n\nUne Paw très élevée peut donc être sans danger pour le poumon. Un trompettiste atteint 150 cmH2O dans les alvéoles, mais sa pression pleurale est de 140 : la PL n’est que de 10 cmH2O.\n\nÀ l’inverse, un patient qui fait de grands efforts abaisse sa pression pleurale. Sa PL augmente alors que la Paw affichée reste rassurante."
+    },
+    {
+      "titre": "Poser et vérifier le cathéter",
+      "texte": "- Descendre jusqu’à l’estomac : les déflexions sont **positives** à l’inspiration chez un patient qui respire.\n- Retirer par paliers : les déflexions deviennent **négatives** et des oscillations cardiaques apparaissent.\n- Placer le ballonnet dans le tiers inférieur de l’œsophage et contrôler le volume de gonflage.\n- Rechercher avant la pose une contre-indication : maladie, lésion ou chirurgie récente de l’œsophage, varices œsophagiennes, hémorragie digestive haute active, trouble sévère de l’hémostase, et toute contre-indication à une sonde gastrique, comme une fracture de la base du crâne pour la voie nasale (complément hors diapositives).\n\n### Manœuvre d’occlusion (Baydur)\nPendant une occlusion télé-expiratoire, le volume ne varie presque pas. Les variations de Paw et de pression œsophagienne doivent donc être proches.\n- Patient actif : on compare les déflexions négatives produites par ses efforts.\n- Patient passif : on compare les déflexions positives produites par des pressions manuelles douces sur le thorax.\n\nLe rapport des deux variations est habituellement accepté entre 0,8 et 1,2. **Exemple :** 11,5 / 13,5 = 0,85, position correcte."
+    },
+    {
+      "titre": "Les quatre pressions et les calculs",
+      "texte": "Deux occlusions suffisent. Exemple chez un patient en SDRA, VT 420 mL :\n\n| | Fin d’inspiration | Fin d’expiration | Différence |\n|---|---|---|---|\n| Paw | 30 | 10 | 20 |\n| Pression œsophagienne | 17 | 12 | 5 |\n| PL (mesure directe) | 13 | −2 | 15 |\n\n- CL = 420 / 15 = 28 mL/cmH2O et Ccw = 420 / 5 = 84 mL/cmH2O.\n- EL/Ers = 15 / 20 = 0,75.\n- PLi calculée = 30 × 0,75 = 22,5 cmH2O, contre 13 en mesure directe.\n\nL’écart entre 13 et 22,5 n’est pas une erreur. La valeur absolue de la pression œsophagienne subit le poids du médiastin, l’abdomen et l’élastance du ballonnet. La mesure directe reflète la région proche de l’œsophage. Le ratio d’élastance n’utilise que des variations et se rapproche des régions non dépendantes, les plus distendues."
+    },
+    {
+      "titre": "Régler la PEP avec la PLe",
+      "texte": "Si la PLe est négative, la pression autour du poumon dépasse la pression alvéolaire et des territoires peuvent se fermer. On augmente la PEP jusqu’à une PLe nulle ou légèrement positive, puis on **remesure**, car la pression œsophagienne monte un peu avec la PEP.\n\nÀ chaque palier, on contrôle le plateau, la pression motrice, l’oxygénation et la pression artérielle.\n\n### Ce que montrent les essais\n- Premier essai (61 patients) : meilleure oxygénation et meilleure compliance. Mortalité à J28 de 17 contre 39 %, différence non significative (p = 0,055).\n- Deuxième essai (200 patients) : pas de différence de survie face à une table à PEP haute. Les niveaux de PEP étaient proches dans les deux groupes.\n- Analyses secondaires : survie meilleure quand la PLe est proche de 0 (± 2 cmH2O), et chez l’obèse quand elle est positive ou nulle. Il s’agit d’associations, pas de preuves."
+    },
+    {
+      "titre": "Limiter la surdistension avec la PLi",
+      "texte": "On utilise la PLi **calculée** : plateau × EL/Ers. Elle est surtout utile chez les patients les plus sévères, avec une pression motrice supérieure à 14 cmH2O environ.\n\nLe repère de 20 à 22 cmH2O est physiologique. Certains auteurs acceptent jusqu’à 25 cmH2O. Aucun essai n’a démontré qu’un seuil précis améliore la survie.\n\nSi la PLi calculée est trop élevée, on réduit d’abord le VT, puis la PEP si elle n’est pas nécessaire au maintien du recrutement, et on envisage le décubitus ventral. Si le plateau est élevé mais la PLi basse, la cause est dans la paroi ou l’abdomen, et c’est elle qu’il faut traiter."
+    },
+    {
+      "titre": "Obésité et abdomen tendu",
+      "texte": "Chez l’obèse, la relation entre volume et pression œsophagienne est décalée vers des pressions plus hautes, avec une pente voisine de celle du sujet non obèse. La conséquence principale est une PLe négative avec une PEP usuelle.\n\nEn pratique :\n- installer le patient en proclive ;\n- augmenter la PEP par paliers, avec un contrôle de la pression artérielle ;\n- accepter, après mesure, un plateau un peu supérieur à 30 cmH2O si la PLi reste basse.\n\nQuand la pression abdominale est élevée, la paroi devient en plus moins compliante et le plateau surestime encore davantage la contrainte sur le poumon."
+    },
+    {
+      "titre": "Patient qui respire : l’effort et le P-SILI",
+      "texte": "Les lésions induites par la ventilation existent aussi en ventilation spontanée ou assistée. De grands efforts augmentent le VT et la PL, déplacent du gaz entre régions (pendelluft) et favorisent l’œdème. L’atteinte s’aggrave, la commande augmente et le cercle vicieux se referme.\n\nLa pression œsophagienne mesure directement l’intensité de l’effort. Sans elle, les signes d’alerte sont un VT élevé, une tachypnée, une P0.1 élevée et une forte déflexion de la Paw pendant une occlusion."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Pression transpulmonaire",
+      "formule": "PL = Paw − Peso",
+      "unite": "cmH2O",
+      "repere": "À débit nul, pendant une occlusion"
+    },
+    {
+      "nom": "PL de fin d’expiration",
+      "formule": "PLe = PEPtot − Peso télé-expiratoire",
+      "unite": "cmH2O",
+      "repere": "Viser une valeur positive ou nulle, proche de 0"
+    },
+    {
+      "nom": "PL de fin d’inspiration, mesure directe",
+      "formule": "PLi = Pplat − Peso télé-inspiratoire",
+      "unite": "cmH2O",
+      "repere": "Reflète la région proche de l’œsophage"
+    },
+    {
+      "nom": "Ratio d’élastance",
+      "formule": "EL/Ers = ΔPL / (Pplat − PEPtot)",
+      "unite": "sans unité",
+      "repere": "Le plus souvent 0,6 à 0,8 dans le SDRA"
+    },
+    {
+      "nom": "PL de fin d’inspiration, calculée",
+      "formule": "PLi = Pplat × EL/Ers",
+      "unite": "cmH2O",
+      "repere": "Repère discuté : < 20 à 22"
+    },
+    {
+      "nom": "Compliance pulmonaire",
+      "formule": "CL = VT / (PLi − PLe)",
+      "unite": "mL/cmH2O",
+      "repere": "Avec les valeurs mesurées directement"
+    },
+    {
+      "nom": "Compliance de paroi",
+      "formule": "Ccw = VT / (Peso inspiratoire − Peso expiratoire)",
+      "unite": "mL/cmH2O",
+      "repere": "Patient passif uniquement"
+    },
+    {
+      "nom": "Rapport de Baydur",
+      "formule": "ΔPeso / ΔPaw pendant une occlusion",
+      "unite": "sans unité",
+      "repere": "0,8 à 1,2"
+    }
+  ],
+  "pieges": [
+    "Utiliser une valeur de pression œsophagienne sans avoir vérifié la position et le gonflage du ballonnet.",
+    "Croire que la manœuvre de Baydur mesure la compliance : elle valide seulement le signal.",
+    "Mélanger les deux méthodes : une PLi mesurée de 13 et une PLi calculée de 22 peuvent coexister chez le même patient. Il faut toujours préciser laquelle on utilise.",
+    "Viser une PLe très positive. Dans l’analyse secondaire disponible, les valeurs supérieures à +2 cmH2O étaient moins favorables que celles proches de zéro.",
+    "Attribuer à l’obèse une paroi forcément rigide. C’est surtout la pression de départ qui est élevée.",
+    "Se rassurer sur une Paw basse chez un patient assisté qui fait de grands efforts."
+  ],
+  "essais": [
+    {
+      "titre": "Corriger une PL expiratoire négative",
+      "consigne": "Départ : patiente obèse, PEP 8, cathéter œsophagien en place. La PL de fin d’expiration est négative (environ −2 cmH2O), car la pression œsophagienne est proche de 10 à 11 cmH2O. Monte la PEP à 12 : la PL expiratoire revient vers 0 et la compliance s’améliore un peu, mais la pression artérielle moyenne baisse d’environ 3 mmHg. Reviens à PEP 8 et installe la patiente en proclive : la PL expiratoire revient aussi près de 0, sans baisse de la pression artérielle.",
+      "profil": "obese",
+      "patient": {
+        "peso": true
+      },
+      "reglages": {
+        "mode": "VAC",
+        "vt": 400,
+        "fr": 18,
+        "pep": 8,
+        "fio2": 50,
+        "debit": 60,
+        "pmax": 60
+      }
+    },
+    {
+      "titre": "Un plateau qui monte sans distendre davantage le poumon",
+      "consigne": "Départ : SDRA sévère, pression intra-abdominale normale. Note le plateau (environ 28 cmH2O), la PL inspiratoire mesurée (environ 15) et la PL expiratoire (environ +1). Porte la pression intra-abdominale à 20 mmHg : le plateau monte vers 29, mais la PL inspiratoire mesurée baisse vers 12 et la PL expiratoire devient négative, proche de −3 cmH2O. Le ratio d’élastance diminue, car la paroi absorbe une plus grande part de la pression.",
+      "profil": "sdra-severe",
+      "patient": {
+        "peso": true
+      },
+      "reglages": {
+        "mode": "VAC",
+        "vt": 420,
+        "fr": 28,
+        "pep": 10,
+        "fio2": 90,
+        "debit": 60,
+        "pmax": 60
+      }
+    },
+    {
+      "titre": "L’effort caché derrière une Paw stable",
+      "consigne": "Départ : aide inspiratoire 10 cmH2O, PEP 7, effort manuel faible (2 cmH2O). Le VT est proche de 325 mL. Augmente l’effort à 10 puis à 15 cmH2O sans toucher au ventilateur. La Paw maximale reste à 17 cmH2O, mais le VT monte vers 510 puis 610 mL et la PL inspiratoire statique passe d’environ 7,5 à plus de 12 cmH2O.",
+      "profil": "sdra-leger",
+      "patient": {
+        "curare": false,
+        "rass": -1,
+        "effortAuto": false,
+        "pmus": 2,
+        "frPat": 24,
+        "peso": true
+      },
+      "reglages": {
+        "mode": "AI",
+        "ai": 10,
+        "pep": 7,
+        "fio2": 50,
+        "cyclage": 25
+      }
+    }
+  ]
+}

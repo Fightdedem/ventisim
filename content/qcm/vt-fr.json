@@ -1,0 +1,496 @@
+[
+  {
+    "id": "vt-fr-01",
+    "cours": "vt-fr",
+    "theme": "Poids prédit par la taille",
+    "niveau": 1,
+    "question": "À propos du poids prédit par la taille, utilisé pour choisir le volume courant, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Il se calcule à partir du sexe et de la taille.",
+        "v": true,
+        "e": "La taille du poumon sain dépend de la taille du corps et du sexe. La formule est 50 (homme) ou 45,5 (femme) + 0,91 × (taille en cm − 152,4)."
+      },
+      {
+        "t": "Chez un patient obèse, on ajoute une fraction de l'excès de poids au calcul.",
+        "v": false,
+        "e": "La masse grasse ne fait pas grandir le poumon. Utiliser un poids ajusté conduit à un volume courant trop grand chez un patient dont le volume pulmonaire est souvent déjà réduit."
+      },
+      {
+        "t": "À taille égale, il est plus élevé de 4,5 kg chez l'homme que chez la femme.",
+        "v": true,
+        "e": "Les deux formules ont la même pente et ne diffèrent que par la constante (50 contre 45,5). À 6 mL/kg, cela représente 27 mL d'écart."
+      },
+      {
+        "t": "La taille déclarée par la famille suffit pour le calculer.",
+        "v": false,
+        "e": "Les tailles déclarées ou estimées à l'œil exposent à des erreurs. Il faut mesurer le patient allongé avec un mètre ruban, car 10 cm d'erreur changent le volume courant d'environ 55 mL."
+      },
+      {
+        "t": "Un volume courant de 6 mL par kilogramme de ce poids est un point de départ à réévaluer selon la mécanique.",
+        "v": true,
+        "e": "Ce poids estime la taille du poumon sain, pas celle du poumon malade. Après le premier réglage, on mesure le plateau et la pression motrice pour vérifier que le volume convient à ce patient."
+      }
+    ],
+    "explication": "Le volume courant initial se règle sur la taille, mesurée, et sur le sexe. Ce calcul évite une erreur classique, qui est l'utilisation du poids réel. Les femmes, surtout de petite taille, reçoivent en pratique les volumes par kilogramme les plus élevés : c'est chez elles qu'il faut être le plus attentif.",
+    "exemple": "Homme de 180 cm : 50 + 0,91 × (180 − 152,4) = 75,1 kg, soit 6 × 75,1 = 451 mL. Femme de 165 cm : 45,5 + 0,91 × (165 − 152,4) = 57,0 kg, soit 342 mL. Leurs poids réels n'interviennent pas.",
+    "source": "Cours VT et FR dans le SDRA, p. 4-6, 11, 37",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-02",
+    "cours": "vt-fr",
+    "theme": "Strain et normalisation du volume courant",
+    "niveau": 1,
+    "question": "À propos du volume courant et de la taille du poumon au cours du SDRA, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le strain dynamique est le rapport entre le volume courant et le volume pulmonaire de fin d'expiration.",
+        "v": true,
+        "e": "C'est la déformation relative du poumon à chaque cycle. Le même volume courant déforme beaucoup plus un petit poumon qu'un grand."
+      },
+      {
+        "t": "La pression motrice rapporte le volume courant à la compliance, donc à la taille du poumon aéré.",
+        "v": true,
+        "e": "La compliance est à peu près proportionnelle au nombre d'unités ventilées. Diviser le volume courant par la compliance revient à l'adapter au poumon malade réellement disponible."
+      },
+      {
+        "t": "Perdre la moitié des unités ventilées divise à peu près par deux la compliance du poumon.",
+        "v": true,
+        "e": "Chaque unité ouverte ajoute sa part de compliance. La baisse s'explique par le nombre d'unités perdues, sans que les unités restantes soient devenues rigides."
+      },
+      {
+        "t": "Le volume courant en mL/kg de poids prédit tient compte de la taille du poumon malade.",
+        "v": false,
+        "e": "Il tient compte de la taille théorique du poumon sain. Deux patients de même taille reçoivent le même volume à 6 mL/kg, alors que leur poumon aéré peut varier du simple au triple."
+      },
+      {
+        "t": "À volume courant identique, le strain double si le volume de fin d'expiration est divisé par deux.",
+        "v": true,
+        "e": "Le volume de fin d'expiration est au dénominateur. Par exemple 420/1 200 = 0,35 et 420/600 = 0,70."
+      }
+    ],
+    "explication": "Il existe deux façons de normaliser le volume courant. Le rapport au poids prédit utilise la taille du poumon sain : il est simple et disponible dès l'admission. Le rapport à la compliance, c'est-à-dire la pression motrice, utilise la taille du poumon aéré du moment. Les deux sont complémentaires : le premier donne le réglage initial, le second dit s'il convient.",
+    "exemple": "Un volume courant de 420 mL dans un poumon sain dont la capacité résiduelle est de 2 400 mL donne un strain de 0,18. Dans un poumon de SDRA contenant 800 mL en fin d'expiration, le même volume donne un strain de 0,53, soit trois fois plus.",
+    "source": "Cours VT et FR dans le SDRA, p. 7-11, 14, 22",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-03",
+    "cours": "vt-fr",
+    "theme": "Déterminants de la PaCO2",
+    "niveau": 1,
+    "question": "À propos des déterminants de la PaCO2 sous ventilation mécanique, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "À ventilation minute constante, réduire le volume courant et augmenter la fréquence laisse la PaCO2 inchangée.",
+        "v": false,
+        "e": "L'espace mort est ventilé à chaque cycle. Avec un volume courant plus petit, sa part augmente : la ventilation alvéolaire diminue et la PaCO2 monte, même si la ventilation minute est la même."
+      },
+      {
+        "t": "À production de CO2 constante, doubler la ventilation alvéolaire double la PaCO2.",
+        "v": false,
+        "e": "La relation est inverse. La PaCO2 est proportionnelle à la production de CO2 divisée par la ventilation alvéolaire : doubler cette ventilation divise la PaCO2 par deux."
+      },
+      {
+        "t": "Augmenter la fréquence compense sans limite la baisse du volume courant.",
+        "v": false,
+        "e": "Quand le volume courant s'approche du volume de l'espace mort, chaque cycle devient peu efficace. En outre, une fréquence élevée raccourcit l'expiration, peut créer une PEP intrinsèque et augmente la puissance mécanique."
+      },
+      {
+        "t": "Remplacer le filtre échangeur de chaleur et d'humidité par un humidificateur chauffant réduit l'espace mort instrumental.",
+        "v": true,
+        "e": "Le filtre ajoute un volume placé entre la pièce en Y et la sonde, traversé dans les deux sens. L'humidificateur est sur la branche inspiratoire : il n'ajoute pas d'espace mort."
+      },
+      {
+        "t": "Une fièvre élevée peut augmenter la PaCO2 à réglages constants.",
+        "v": true,
+        "e": "La fièvre et l'agitation augmentent la production de CO2. Chez un patient passif, la ventilation ne s'adapte pas : la PaCO2 monte."
+      }
+    ],
+    "explication": "La relation à retenir est : PaCO2 = 0,863 × production de CO2 / ventilation alvéolaire, avec ventilation alvéolaire = (volume courant − espace mort) × fréquence. Quand on réduit le volume courant, le premier geste est de réduire l'espace mort. Augmenter la fréquence vient ensuite, dans une limite raisonnable.",
+    "exemple": "Production de CO2 220 mL/min, espace mort total 200 mL, ventilation minute 10,5 L/min dans les deux cas. À 420 mL × 25 : ventilation alvéolaire 5,5 L/min et PaCO2 de 35 mmHg. À 350 mL × 30 : ventilation alvéolaire 4,5 L/min et PaCO2 de 42 mmHg.",
+    "source": "Cours VT et FR dans le SDRA, p. 30-31, 37",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-04",
+    "cours": "vt-fr",
+    "theme": "Cibles de fréquence et de PaCO2",
+    "niveau": 1,
+    "question": "Quels repères sont proposés pour régler la fréquence respiratoire et accepter une PaCO2 au cours du SDRA ?",
+    "propositions": [
+      {
+        "t": "Une fréquence de 25 à 30 cycles par minute au début de la prise en charge.",
+        "v": true,
+        "e": "C'est le repère donné par les experts français dans le commentaire de leurs recommandations de 2019. Il limite l'hypercapnie induite par le petit volume courant, tout en évitant les fréquences très élevées."
+      },
+      {
+        "t": "Une PaCO2 tolérée jusqu'à 50 mmHg environ chez un patient sans complication cardiaque ou neurologique.",
+        "v": true,
+        "e": "Les mêmes experts la jugent généralement acceptable. Il s'agit d'un repère et non d'une recommandation gradée. Au-dessus, l'association avec le cœur pulmonaire aigu et la mortalité incite à chercher une solution, d'abord sur l'espace mort."
+      },
+      {
+        "t": "La même tolérance vis-à-vis de l'hypercapnie en cas d'hypertension intracrânienne.",
+        "v": false,
+        "e": "L'hypercapnie dilate les artères cérébrales et augmente la pression intracrânienne. On vise alors une PaCO2 normale : 45 mmHg est une limite haute, et on reste plutôt dans le bas de la normale (35 à 40 mmHg) si la pression intracrânienne est élevée."
+      },
+      {
+        "t": "Une fréquence de 40 à 45 cycles par minute dès que la PaCO2 dépasse 45 mmHg.",
+        "v": false,
+        "e": "L'essai ARMA limitait la fréquence à 35 par minute. Au-delà, on augmente la puissance mécanique et le risque de PEP intrinsèque, pour un gain faible sur la ventilation alvéolaire."
+      },
+      {
+        "t": "Des cibles de PaCO2 et de pH plus strictes en cas de cœur pulmonaire aigu.",
+        "v": true,
+        "e": "L'hypercapnie et l'acidose augmentent les résistances vasculaires pulmonaires. Quand le ventricule droit est déjà dilaté, on cherche une PaCO2 proche de 40 à 45 mmHg, en acceptant mieux une légère hausse de fréquence."
+      }
+    ],
+    "explication": "Ces repères sont des compromis et plusieurs sont discutés. Une fréquence élevée apporte de l'énergie au poumon. Une hypercapnie marquée agit sur le cerveau, la circulation pulmonaire et le ventricule droit. On accepte donc une hypercapnie modérée par défaut, et on devient plus strict quand le cerveau ou le ventricule droit sont menacés.",
+    "exemple": "SDRA avec volume courant de 6 mL/kg, fréquence 28, PaCO2 49 mmHg, pH 7,33, échocardiographie normale : aucun changement n'est nécessaire. Même patient avec un traumatisme crânien grave : on installe un humidificateur chauffant et on ajuste la fréquence pour revenir à une PaCO2 normale, au plus à 45 mmHg, avec un contrôle par capnographie et gaz du sang.",
+    "source": "Cours VT et FR dans le SDRA, p. 30-31, 35, 37 ; recommandations françaises 2019, DOI 10.1186/s13613-019-0540-9 ; consensus européen sur le cérébrolésé ventilé, DOI 10.1007/s00134-020-06283-0",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-05",
+    "cours": "vt-fr",
+    "theme": "Six mL/kg pour tous ?",
+    "niveau": 2,
+    "question": "Le volume courant de 6 mL/kg de poids prédit est la référence dans le SDRA. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Dans l'essai ARMA, 6 mL/kg ont réduit la mortalité par rapport à 12 mL/kg.",
+        "v": true,
+        "e": "La mortalité hospitalière était de 31,0 % contre 39,8 %, dans un essai de 861 patients. Le groupe témoin recevait un volume que l'on considère aujourd'hui comme excessif."
+      },
+      {
+        "t": "Dans une étude portant sur 50 patients à 6 mL/kg, la majorité avait une pression motrice entre 12 et 14 cmH2O.",
+        "v": false,
+        "e": "Seuls 10 % des patients étaient dans cette zone. La pression motrice était inférieure à 12 cmH2O chez 72 % et supérieure à 14 cmH2O chez 18 % : une même dose donne des contraintes très différentes."
+      },
+      {
+        "t": "Le bénéfice attendu d'une réduction du volume courant est plus grand quand l'élastance est élevée.",
+        "v": true,
+        "e": "Une élastance élevée signifie un petit poumon aéré, donc un strain important. Les analyses secondaires d'essais montrent un bénéfice qui augmente avec l'élastance, et un bénéfice incertain quand la compliance est haute."
+      },
+      {
+        "t": "Un patient dont la compliance est de 20 mL/cmH2O peut dépasser 15 cmH2O de pression motrice malgré 6 mL/kg.",
+        "v": true,
+        "e": "Avec un poids prédit de 65 kg, le volume courant est de 390 mL et la pression motrice de 390/20 = 19,5 cmH2O."
+      },
+      {
+        "t": "Des essais randomisés ont démontré qu'adapter le volume courant à la pression motrice réduit la mortalité.",
+        "v": false,
+        "e": "Le gain démontré concerne la puissance mécanique, dans une étude physiologique où chaque patient recevait successivement les deux stratégies. Les quatre petits essais qui ont cherché à limiter la pression motrice ne montrent pas de baisse de mortalité quand on les regroupe (465 patients, odds ratio 1,01). Un essai de phase III pose la question à plus grande échelle ; aucun résultat n'était publié fin 2026."
+      }
+    ],
+    "explication": "La règle des 6 mL/kg repose sur un essai solide, mais elle ignore la taille du poumon malade. Les patients dont le poumon aéré est très petit peuvent rester exposés à une contrainte excessive. À l'inverse, d'autres ont une pression motrice basse et supporteraient peut-être un volume un peu plus grand avec une fréquence plus faible. Cette individualisation reste une piste de recherche et non une recommandation.",
+    "exemple": "Deux patients de même poids prédit (65 kg) reçoivent 390 mL. Avec une compliance de 55 mL/cmH2O, la pression motrice est de 7 cmH2O. Avec une compliance de 20 mL/cmH2O, elle est de 19,5 cmH2O.",
+    "source": "Cours VT et FR dans le SDRA, p. 4, 12-13, 18, 23, 25-28 ; étude physiologique, DOI 10.1186/s13054-022-04054-5 ; méta-analyse, DOI 10.1186/s13054-025-05722-y",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-06",
+    "cours": "vt-fr",
+    "theme": "Pression motrice et mortalité",
+    "niveau": 2,
+    "question": "Une analyse poolée de neuf essais randomisés a étudié le lien entre réglages et mortalité dans le SDRA, à l'aide de sous-groupes appariés. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "À pression motrice égale, une PEP plus élevée était associée à une mortalité plus basse.",
+        "v": false,
+        "e": "À pression motrice constante, une hausse conjointe de la PEP et du plateau n'était pas associée à un changement du risque. La PEP semble utile surtout quand elle s'accompagne d'une baisse de la pression motrice."
+      },
+      {
+        "t": "À plateau égal, une pression motrice plus basse était associée à une mortalité plus basse.",
+        "v": true,
+        "e": "Pour un même plateau, une pression motrice plus basse correspond à une PEP plus haute et à un volume courant mieux adapté à la compliance. C'est la variable qui portait l'information pronostique."
+      },
+      {
+        "t": "Un plateau élevé était toujours associé à un sur-risque, quelle que soit la pression motrice.",
+        "v": false,
+        "e": "Quand le plateau montait seulement parce que la PEP montait, à pression motrice constante, le risque ne changeait pas. Le plateau reste cependant à limiter à 30 cmH2O par sécurité."
+      },
+      {
+        "t": "Cette analyse établit une association et ne démontre pas qu'abaisser la pression motrice sauve des vies.",
+        "v": true,
+        "e": "Les patients n'étaient pas randomisés selon la pression motrice. Une pression motrice haute peut aussi être le marqueur d'un poumon plus malade."
+      },
+      {
+        "t": "À plateau égal, baisser le volume courant en mL/kg de poids prédit suffisait à réduire le risque.",
+        "v": false,
+        "e": "Dans cette analyse, le volume courant rapporté au poids prédit n'était pas associé au risque à plateau égal. Le volume rapporté à la compliance, c'est-à-dire la pression motrice, l'était."
+      }
+    ],
+    "explication": "La pression motrice résume mieux le risque que le volume courant par kilogramme ou le plateau pris isolément, parce qu'elle tient compte de la taille du poumon aéré. L'enseignement pratique est le suivant : un changement de PEP ou de volume courant est probablement favorable s'il fait baisser la pression motrice sans créer de recrutement courant. La démonstration de causalité manque encore.",
+    "exemple": "Deux patients ont un plateau à 28 cmH2O. Le premier a une PEP totale de 8, donc une pression motrice de 20 cmH2O. Le second a une PEP totale de 15, donc une pression motrice de 13 cmH2O. Dans cette analyse, le second profil était associé à un risque plus faible.",
+    "source": "Cours VT et FR dans le SDRA, p. 15-17",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-07",
+    "cours": "vt-fr",
+    "theme": "Pression motrice déjà basse",
+    "niveau": 2,
+    "question": "SDRA modéré, poids prédit 68 kg, patient passif. Volume courant 410 mL (6 mL/kg), pression motrice 9 cmH2O, PEP totale 10 cmH2O, fréquence 32/min, PaCO2 44 mmHg. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Réduire le volume courant à 4 mL/kg est la priorité.",
+        "v": false,
+        "e": "La pression motrice est déjà bien inférieure à 15 cmH2O et le gain d'une nouvelle baisse n'est pas démontré. Il faudrait augmenter encore la fréquence ou accepter une hypercapnie, sans bénéfice attendu."
+      },
+      {
+        "t": "Une pression motrice de 9 cmH2O garantit que le poumon se gonfle de façon homogène.",
+        "v": false,
+        "e": "Même au point où la pression motrice est la plus basse, l'imagerie montre que du recrutement courant et de la surdistension persistent dans certaines régions. Le chiffre est une moyenne pour l'ensemble du poumon."
+      },
+      {
+        "t": "Augmenter un peu le volume courant pour baisser la fréquence est une piste de recherche, pas une conduite recommandée.",
+        "v": true,
+        "e": "Le cours présente l'idée avec un point d'interrogation : sous 12 cmH2O de pression motrice, un volume courant plus grand permettrait une fréquence plus basse. Seule une baisse de la puissance mécanique est démontrée. Les recommandations françaises de 2019 suggèrent au contraire de ne pas augmenter le volume courant quand le plateau est bas, sauf hypercapnie marquée qui persiste malgré la réduction de l'espace mort et la hausse de la fréquence."
+      },
+      {
+        "t": "La fréquence de 32/min contribue de façon notable à la puissance mécanique.",
+        "v": true,
+        "e": "L'énergie de chaque cycle est multipliée par la fréquence. Chez ce patient dont la pression motrice est basse, la fréquence devient le premier levier pour réduire l'énergie délivrée."
+      },
+      {
+        "t": "Aucun essai randomisé n'a établi une valeur minimale de pression motrice à respecter.",
+        "v": true,
+        "e": "Les arguments pour une limite inférieure sont animaux, observationnels ou issus de modèles. La valeur de 10 à 12 cmH2O est un repère de raisonnement et non une recommandation forte."
+      }
+    ],
+    "explication": "La limite haute de la pression motrice est consensuelle, la limite basse ne l'est pas. Quand la pression motrice est déjà basse, réduire encore le volume courant oblige à monter la fréquence. L'échange peut alors devenir défavorable. Le raisonnement consiste à comparer deux réglages complets, à ventilation alvéolaire égale, et non une seule variable. En pratique, on garde ici 6 mL/kg et on cherche à baisser la fréquence en réduisant l'espace mort avec un humidificateur chauffant.",
+    "exemple": "Compliance = 410/9,1 = 45 mL/cmH2O, espace mort 180 mL. À 410 mL × 32, la ventilation alvéolaire est de 7,4 L/min. À 544 mL (8 mL/kg), une fréquence de 20 donne presque la même valeur (7,3 L/min). La pression motrice passe de 9 à 12 cmH2O, le plateau de 19 à 22. L'index 4 × pression motrice + fréquence reste à 68, et la puissance mécanique passe de 34 à 30 J/min (pression résistive de 12 cmH2O). Ce calcul montre pourquoi la question est étudiée. Il ne suffit pas à justifier 8 mL/kg au lit du malade.",
+    "source": "Cours VT et FR dans le SDRA, p. 17-21, 24, 37 ; recommandations françaises 2019, DOI 10.1186/s13613-019-0540-9",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-08",
+    "cours": "vt-fr",
+    "theme": "Hypercapnie permissive ou imposée",
+    "niveau": 2,
+    "question": "À propos de l'hypercapnie au cours du SDRA, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Elle augmente le débit sanguin cérébral et peut aggraver une hypertension intracrânienne.",
+        "v": true,
+        "e": "Le CO2 dilate les artérioles cérébrales. Le volume sanguin intracrânien augmente, ce qui devient dangereux quand la compliance cérébrale est diminuée."
+      },
+      {
+        "t": "L'hypercapnie dite permissive est celle que l'on accepte en échange d'une ventilation plus protectrice que le groupe comparé.",
+        "v": true,
+        "e": "Dans cette situation, les patients hypercapniques ont une mortalité plus basse. Le bénéfice vient du petit volume courant, pas du CO2."
+      },
+      {
+        "t": "Entre deux groupes ventilés de façon protectrice, le groupe hypercapnique a une mortalité plus basse.",
+        "v": false,
+        "e": "C'est l'inverse dans une méta-analyse de 2022 (29 études) : l'hypercapnie dite imposée est associée à une mortalité plus élevée (odds ratio 1,54). La gravité du poumon peut expliquer une partie de cette association."
+      },
+      {
+        "t": "Elle dilate les artères pulmonaires et soulage le ventricule droit.",
+        "v": false,
+        "e": "L'hypercapnie et l'acidose provoquent une vasoconstriction pulmonaire. La pression artérielle pulmonaire et la postcharge du ventricule droit augmentent."
+      },
+      {
+        "t": "Son association avec la mortalité change de sens selon la stratégie ventilatoire du groupe comparé.",
+        "v": true,
+        "e": "Odds ratio de 0,26 quand le groupe sans hypercapnie est ventilé de façon non protectrice, et de 1,54 quand les deux groupes sont protégés. L'interaction est significative."
+      }
+    ],
+    "explication": "L'hypercapnie n'est pas un traitement. Elle est parfois le prix à payer pour protéger le poumon, et ce prix est acceptable s'il permet de réduire vraiment la contrainte. À stratégie protectrice égale, rien n'indique qu'il soit utile d'avoir une PaCO2 élevée. On commence donc par réduire l'espace mort et la production de CO2.",
+    "exemple": "PaCO2 à 58 mmHg avec un filtre échangeur, une fréquence de 26 et une fièvre à 39,5 °C : ici l'hypercapnie est en partie évitable. Humidificateur chauffant, contrôle de la température et fréquence à 30 permettent souvent de repasser sous 50 mmHg sans toucher au volume courant.",
+    "source": "Cours VT et FR dans le SDRA, p. 31-34",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-09",
+    "cours": "vt-fr",
+    "theme": "Cœur pulmonaire aigu",
+    "niveau": 2,
+    "question": "SDRA secondaire à une pneumonie bactérienne. PaO2/FiO2 130 mmHg, pression motrice 19 cmH2O, PaCO2 45 mmHg. On calcule le score de risque de cœur pulmonaire aigu (1 point par item). Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le score est de 3 sur 4.",
+        "v": true,
+        "e": "Les items sont : pneumonie comme cause, pression motrice d'au moins 18 cmH2O, PaO2/FiO2 inférieur à 150 mmHg, PaCO2 d'au moins 48 mmHg. Les trois premiers sont présents."
+      },
+      {
+        "t": "Augmenter fortement la PEP protège toujours le ventricule droit.",
+        "v": false,
+        "e": "Une PEP qui recrute peut réduire les résistances vasculaires pulmonaires. Une PEP qui surdistend comprime les capillaires et augmente la postcharge du ventricule droit. L'effet doit être vérifié par l'échocardiographie."
+      },
+      {
+        "t": "Le seuil de pression motrice du score est le même que la limite de protection pulmonaire.",
+        "v": false,
+        "e": "La limite usuelle de protection est de 15 cmH2O. L'item du score est positif à partir de 18 cmH2O. Il faut distinguer ces deux valeurs."
+      },
+      {
+        "t": "Une PaCO2 à 52 mmHg ferait passer le score à 4.",
+        "v": true,
+        "e": "Le quatrième item est positif à partir de 48 mmHg. En analyse multivariée, cet item est associé de façon indépendante au cœur pulmonaire aigu (odds ratio 2,39)."
+      },
+      {
+        "t": "Une pression artérielle normale rend l'échocardiographie inutile.",
+        "v": false,
+        "e": "La dilatation du ventricule droit peut précéder le choc. Avec un score élevé, l'échocardiographie est justifiée pour adapter les réglages avant la défaillance."
+      }
+    ],
+    "explication": "Le ventricule droit supporte mal quatre agressions : la pneumonie, la contrainte mécanique, l'hypoxémie et l'hypercapnie. Dans une cohorte de 752 patients atteints de SDRA modéré à sévère et ventilés de façon protectrice, 22 % avaient un cœur pulmonaire aigu. Le score aide à choisir qui explorer en priorité. Trois des quatre items peuvent être améliorés par les réglages ou par le décubitus ventral.",
+    "exemple": "Conduite pour ce patient : réduire le volume courant pour ramener la pression motrice sous 15 cmH2O, installer un humidificateur chauffant pour éviter une hausse de PaCO2, faire une échocardiographie et organiser le décubitus ventral, indiqué ici par le PaO2/FiO2 inférieur à 150 mmHg.",
+    "source": "Cours VT et FR dans le SDRA, p. 21, 35",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-10",
+    "cours": "vt-fr",
+    "theme": "Ultra-petit volume courant",
+    "niveau": 2,
+    "question": "Un essai randomisé français a comparé, dans le SDRA lié au COVID-19, un volume courant très bas (cible 4 mL/kg, environ 4,9 mL/kg obtenus) à un volume courant de 6 mL/kg. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La mortalité à 90 jours a été réduite par le volume courant très bas.",
+        "v": false,
+        "e": "La mortalité était de 44 % contre 39 %, sans différence significative. L'essai ne soutient pas l'utilisation systématique d'un volume courant très bas."
+      },
+      {
+        "t": "La PaCO2 était identique dans les deux groupes grâce à la hausse de fréquence.",
+        "v": false,
+        "e": "La fréquence était plus élevée (environ 29 contre 25), mais la PaCO2 est restée plus haute (environ 56 contre 46 mmHg). La part de l'espace mort augmente quand le volume courant diminue."
+      },
+      {
+        "t": "Le score cognitif à distance était meilleur dans le groupe à volume courant très bas.",
+        "v": false,
+        "e": "Il était au contraire légèrement plus bas à un an dans ce groupe. Les auteurs évoquent un lien possible avec l'exposition à une PaCO2 plus élevée."
+      },
+      {
+        "t": "Les acidoses respiratoires sévères étaient plus fréquentes dans le groupe à volume courant très bas.",
+        "v": true,
+        "e": "Elles touchaient 33 % des patients contre 13 %. C'est la conséquence directe de la baisse de ventilation alvéolaire."
+      },
+      {
+        "t": "Ces résultats interdisent de descendre sous 6 mL/kg chez un patient dont la pression motrice atteint 20 cmH2O.",
+        "v": false,
+        "e": "L'essai a testé une réduction systématique, quel que soit l'état mécanique. Chez un patient dont la pression motrice reste élevée, une réduction vers 4 à 5 mL/kg reste envisageable, avec un contrôle strict de la PaCO2 et du pH."
+      }
+    ],
+    "explication": "Réduire le volume courant a un effet dose : passer de 12 à 6 mL/kg protège, mais aller systématiquement plus bas n'a pas montré de gain et ajoute une hypercapnie. La bonne question n'est donc pas de savoir si 4 mL/kg vaut mieux que 6. Elle est de savoir si ce patient, avec sa mécanique, est encore exposé à une contrainte excessive à 6 mL/kg.",
+    "exemple": "Volume courant de 340 mL, fréquence 29, espace mort de 180 mL : ventilation alvéolaire = 160 × 29 = 4,6 L/min. À 430 mL et 25 par minute : 250 × 25 = 6,3 L/min. La ventilation minute est presque la même (9,9 contre 10,8 L/min), mais la ventilation alvéolaire diminue d'un quart.",
+    "source": "Cours VT et FR dans le SDRA, p. 36",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-11",
+    "cours": "vt-fr",
+    "theme": "Calcul chez une patiente obèse",
+    "niveau": 3,
+    "question": "Patiente de 160 cm pesant 110 kg, intubée pour un SDRA. Le ventilateur est réglé sur un volume courant de 480 mL. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Son poids prédit est d'environ 52 kg.",
+        "v": true,
+        "e": "45,5 + 0,91 × (160 − 152,4) = 45,5 + 6,9 = 52,4 kg."
+      },
+      {
+        "t": "Le réglage actuel correspond à environ 9 mL/kg de poids prédit.",
+        "v": true,
+        "e": "480/52,4 = 9,2 mL/kg. Le volume est supérieur de moitié à la dose protectrice, ce que le chiffre absolu de 480 mL ne laisse pas voir."
+      },
+      {
+        "t": "Un volume courant de 660 mL serait justifié par sa corpulence.",
+        "v": false,
+        "e": "660 mL correspondent à 6 mL/kg de poids réel, soit 12,6 mL/kg de poids prédit. C'est l'ordre de grandeur du groupe à grand volume de l'essai ARMA."
+      },
+      {
+        "t": "Le volume courant initial recommandé est d'environ 315 mL.",
+        "v": true,
+        "e": "6 × 52,4 = 314 mL. On ajuste ensuite selon le plateau et la pression motrice."
+      },
+      {
+        "t": "Une erreur de 10 cm sur sa taille modifierait le volume courant recommandé d'environ 55 mL.",
+        "v": true,
+        "e": "0,91 × 10 × 6 = 54,6 mL. À 170 cm, on aurait calculé 369 mL, soit 17 % de trop."
+      }
+    ],
+    "explication": "Chez une femme petite et obèse, trois erreurs s'additionnent : utiliser le poids réel, estimer la taille à l'œil et trouver normal un volume qui serait correct pour un homme grand. Le réflexe est de mesurer la taille, de calculer le poids prédit puis d'afficher le volume courant en mL/kg de poids prédit. Le plateau s'interprète ensuite avec prudence, car la paroi peut absorber une partie de la pression.",
+    "exemple": "Le volume passe de 480 à 315 mL. Avec une compliance de 28 mL/cmH2O, la pression motrice passe de 17 à 11 cmH2O. Pour limiter l'hypercapnie, on retire le filtre échangeur au profit d'un humidificateur chauffant et on règle la fréquence entre 25 et 30.",
+    "source": "Cours VT et FR dans le SDRA, p. 5-6, 11, 37",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-12",
+    "cours": "vt-fr",
+    "theme": "Échanger volume courant contre fréquence",
+    "niveau": 3,
+    "question": "Patient passif, compliance 28 mL/cmH2O. Réglage A : volume courant 420 mL, fréquence 24. Réglage B : 336 mL, fréquence 32. Réglage C : 280 mL, fréquence 45. On les compare avec l'index 4 × pression motrice + fréquence. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le réglage C a l'index le plus favorable puisque sa pression motrice est la plus basse.",
+        "v": false,
+        "e": "Sa pression motrice est de 10 cmH2O, mais sa fréquence de 45 donne un index de 40 + 45 = 85, le plus élevé des trois. Le gain sur la pression est annulé par la fréquence."
+      },
+      {
+        "t": "Le réglage B a un index de 80.",
+        "v": true,
+        "e": "Pression motrice = 336/28 = 12 cmH2O. Index = 4 × 12 + 32 = 80, le plus bas des trois."
+      },
+      {
+        "t": "Le réglage A a un index de 84.",
+        "v": true,
+        "e": "Pression motrice = 420/28 = 15 cmH2O. Index = 4 × 15 + 24 = 84."
+      },
+      {
+        "t": "Cet index a été validé comme cible thérapeutique par un essai randomisé.",
+        "v": false,
+        "e": "Il provient d'une analyse secondaire de 4 549 patients issus d'essais et d'une cohorte. Il aide à comparer des réglages, il ne définit pas une cible."
+      },
+      {
+        "t": "Baisser la pression motrice de 1 cmH2O compense une hausse de fréquence de 4 cycles par minute au plus.",
+        "v": true,
+        "e": "C'est la lecture directe de la formule. De A à B, on gagne 3 cmH2O (12 points) pour 8 cycles de plus : l'échange est favorable. De B à C, on gagne 2 cmH2O (8 points) pour 13 cycles : il est défavorable."
+      }
+    ],
+    "explication": "L'échange entre volume courant et fréquence n'est pas toujours gagnant. Il est d'autant plus intéressant que la compliance est basse, car chaque millilitre retiré fait alors baisser davantage la pression motrice. Quand la pression motrice est déjà modérée, la fréquence nécessaire coûte plus qu'elle ne rapporte. L'index ne dit rien de la PaCO2, qu'il faut estimer séparément.",
+    "exemple": "Avec un espace mort de 170 mL, la ventilation alvéolaire est de 6,0 L/min en A, 5,3 L/min en B et 5,0 L/min en C. Le réglage C combine donc l'index le plus élevé et la PaCO2 la plus haute.",
+    "source": "Cours VT et FR dans le SDRA, p. 17-20",
+    "horsCours": false
+  },
+  {
+    "id": "vt-fr-13",
+    "cours": "vt-fr",
+    "theme": "Conduite devant une pression motrice élevée",
+    "niveau": 3,
+    "question": "Homme de 178 cm (poids prédit 73 kg), SDRA sévère, patient passif. Volume courant 440 mL, fréquence 28, pression motrice 19 cmH2O, PaCO2 52 mmHg, pH 7,30, filtre échangeur de chaleur et d'humidité. Échocardiographie normale, pas de lésion cérébrale. Quelles mesures sont adaptées en premier ?",
+    "propositions": [
+      {
+        "t": "Porter la fréquence à 40/min pour normaliser la PaCO2 avant tout autre changement.",
+        "v": false,
+        "e": "Cela augmenterait la puissance mécanique de plus de 40 % sans rien changer à la pression motrice, qui est le problème principal. La fréquence dépasserait aussi la limite usuelle de 35/min."
+      },
+      {
+        "t": "Réduire le volume courant vers 5 mL/kg de poids prédit ou un peu moins.",
+        "v": true,
+        "e": "Compliance = 440/19 = 23 mL/cmH2O. À 370 mL, la pression motrice est d'environ 16 cmH2O. À 330 mL (4,5 mL/kg), elle est d'environ 14 cmH2O. La limite basse habituelle est de 4 mL/kg."
+      },
+      {
+        "t": "Remplacer le filtre échangeur par un humidificateur chauffant.",
+        "v": true,
+        "e": "C'est le premier geste sur la PaCO2 : on retire 50 à 60 mL d'espace mort à chaque cycle, sans ajouter d'énergie. Le gain relatif est d'autant plus grand que le volume courant est petit."
+      },
+      {
+        "t": "Tolérer une hypercapnie modérée, avec une surveillance du pH et du ventricule droit.",
+        "v": true,
+        "e": "En l'absence d'hypertension intracrânienne et de cœur pulmonaire aigu, une PaCO2 autour de 50 mmHg avec un pH proche de 7,30 est acceptable. La surveillance échographique est justifiée car plusieurs facteurs de risque sont présents."
+      },
+      {
+        "t": "Augmenter le volume courant à 8 mL/kg pour corriger l'acidose respiratoire.",
+        "v": false,
+        "e": "À compliance égale, la pression motrice atteindrait 25 cmH2O. On corrigerait un pH à 7,30, qui est tolérable, au prix d'une contrainte mécanique dangereuse."
+      }
+    ],
+    "explication": "L'ordre des décisions est le suivant : traiter d'abord la contrainte mécanique, puis compenser l'effet sur le CO2 en réduisant l'espace mort, et en dernier recours augmenter la fréquence dans la limite de 30 à 35 par minute. Dans un SDRA sévère, le décubitus ventral fait partie de la prise en charge : il améliore l'oxygénation, homogénéise la ventilation et réduit la mortalité.",
+    "exemple": "Espace mort total de 200 mL avec le filtre. À 440 mL × 28, la ventilation alvéolaire est de 6,7 L/min et la PaCO2 de 52. À 370 mL sans autre changement : 4,8 L/min, PaCO2 attendue de 73 mmHg. Avec un humidificateur chauffant (espace mort 140 mL) : 6,4 L/min, PaCO2 attendue de 54 mmHg à la même fréquence.",
+    "source": "Cours VT et FR dans le SDRA, p. 16, 30-32, 37",
+    "horsCours": false
+  }
+]

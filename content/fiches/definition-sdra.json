@@ -1,0 +1,121 @@
+{
+  "id": "definition-sdra",
+  "titre": "Définition du SDRA",
+  "resume": "Reconnaître un SDRA, c'est réunir quatre critères : délai, imagerie, origine de l'œdème, hypoxémie. La définition de Berlin reste la base, la définition globale de 2023 l'élargit aux patients non intubés et aux régions aux ressources limitées.",
+  "horsCours": false,
+  "source": "Cours Définition du SDRA (53 diapositives)",
+  "essentiel": [
+    "Quatre critères définissent le SDRA selon Berlin : début en moins d'une semaine, opacités bilatérales, œdème que le cœur ou la surcharge n'explique pas seul, PaO2/FiO2 d'au plus 300 mmHg sous PEP d'au moins 5 cmH2O.",
+    "La gravité suit le PaO2/FiO2 : léger entre 200 et 300 mmHg, modéré entre 100 et 200, sévère à 100 ou moins.",
+    "Un patient insuffisant cardiaque peut avoir un SDRA. Sans facteur de risque, il faut éliminer objectivement un œdème hydrostatique.",
+    "Il n'existe pas de test diagnostique. Un tiers seulement des SDRA sont reconnus d'emblée et environ 40 % ne le sont jamais.",
+    "La définition globale de 2023 accepte l'oxygène à haut débit, le SpO2/FiO2 si la SpO2 est d'au plus 97 %, et l'échographie pulmonaire. La PEP n'est pas exigée si les ressources sont limitées.",
+    "Le PaO2/FiO2 dépend aussi de la FiO2 et de la PEP. On le note toujours avec ces deux réglages.",
+    "La gravité se réévalue à 24 heures puis chaque jour : près de la moitié des formes légères s'aggravent la première semaine.",
+    "Le petit volume courant se règle dès l'intubation, sans attendre la confirmation du diagnostic."
+  ],
+  "sections": [
+    {
+      "titre": "De 1994 à 2023 : trois définitions",
+      "texte": "La définition de 1994 demandait un début « aigu », sans délai précis, et une pression artérielle pulmonaire d'occlusion d'au plus 18 mmHg si elle était mesurée. Elle ignorait la PEP. Le terme ALI (acute lung injury) créait une confusion avec les formes légères.\n\nBerlin a corrigé ces défauts en 2012. La définition globale de 2023 l'élargit.\n\n| Critère | Berlin | Définition globale |\n|---|---|---|\n| Délai | Moins d'une semaine | Moins d'une semaine |\n| Imagerie | Radiographie ou scanner | Radiographie, scanner ou échographie |\n| Origine | Pas uniquement cardiaque ni par surcharge | Identique, avec un facteur de risque déclenchant |\n| Support | PEP ou CPAP d'au moins 5 cmH2O | Idem, ou oxygène à haut débit d'au moins 30 L/min |\n| Oxygénation | PaO2/FiO2 ≤ 300 mmHg | PaO2/FiO2 ≤ 300 mmHg ou SpO2/FiO2 ≤ 315 |\n| Ressources limitées | Non prévu | PEP, débit et appareil non exigés |"
+    },
+    {
+      "titre": "Classer la gravité",
+      "texte": "| Forme (patient intubé) | PaO2/FiO2 (mmHg) | SpO2/FiO2 |\n|---|---|---|\n| Légère | 200 à 300 | 235 à 315 |\n| Modérée | 100 à 200 | 148 à 235 |\n| Sévère | 100 ou moins | 148 ou moins |\n\nLe SpO2/FiO2 se calcule avec la SpO2 en pour cent et la FiO2 en fraction. **Exemple** : SpO2 92 % sous FiO2 0,50 donne 184, forme modérée.\n\nLe rapport n'a pas de sens au-dessus de 97 % de SpO2, car la courbe de dissociation de l'hémoglobine devient plate. Il faut alors baisser la FiO2 avant de calculer."
+    },
+    {
+      "titre": "Reconnaître : les difficultés pratiques",
+      "texte": "**La reconnaissance.** Dans LUNG SAFE, environ un tiers des SDRA étaient identifiés dès que les critères étaient réunis, et 60 % à un moment du séjour. Les formes légères étaient les plus souvent manquées. La reconnaissance était associée à une PEP plus élevée et à plus de curares et de décubitus ventral.\n\n**La radiographie.** L'accord entre lecteurs est modéré, avec un kappa d'environ 0,4 à 0,55. Une formation courte n'a pas nettement amélioré la concordance dans un essai de grande taille. Devant un cliché équivoque, on revient au contexte et on complète par une échographie ou un scanner.\n\n**L'atteinte unilatérale.** Elle sort de la définition, mais elle n'est pas bénigne. À deux quadrants atteints, la mortalité est comparable à celle d'un SDRA de même étendue. C'est le nombre de quadrants, trois ou quatre, qui augmente le risque."
+    },
+    {
+      "titre": "Oxygène à haut débit et définition globale",
+      "texte": "Un patient sous oxygène humidifié à haut débit ne peut pas remplir Berlin, faute de PEP mesurée. Ses marqueurs biologiques de lésion pulmonaire ressemblent pourtant à ceux des patients ventilés.\n\nLe haut débit agit par plusieurs effets : lavage de l'espace mort des voies aériennes supérieures, gaz chaud et humide, FiO2 plus stable, légère pression positive. Dans un essai, chez les patients dont le PaO2/FiO2 était d'au plus 200 mmHg, le taux d'intubation à J28 était de 35 % sous haut débit, 53 % sous oxygène standard et 58 % sous ventilation non invasive.\n\nDans une cohorte récente, 44 % des SDRA selon la définition globale ont rempli Berlin à un moment. Les autres avaient tout de même une mortalité de 26,7 %, en partie liée à des décisions de limitation des traitements. **La comparaison des deux groupes est brute** : elle ne prouve pas un effet du support utilisé."
+    },
+    {
+      "titre": "Quand évaluer la gravité",
+      "texte": "Le premier gaz du sang est souvent trompeur. Parmi les SDRA légers de LUNG SAFE, 18 % s'amélioraient, 36 % restaient stables et 46 % s'aggravaient dans la première semaine. Les mortalités étaient de 10, 30 et 37 %.\n\nDans une autre cohorte, les patients étaient répartis selon le PaO2/FiO2 (seuil 150 mmHg) et la PEP (seuil 10 cmH2O). À l'inclusion, les mortalités des groupes étaient proches. À 24 heures, elles allaient de 23 à 60 %.\n\nEn pratique, on note chaque jour le PaO2/FiO2, la PEP, la FiO2 et la pression motrice. Un rapport inchangé sous une PEP plus élevée n'est pas une stabilité."
+    },
+    {
+      "titre": "De la définition au traitement",
+      "texte": "Les recommandations françaises de 2019 organisent le traitement par paliers.\n\n| Situation | Mesure |\n|---|---|\n| Toute ventilation invasive avec sédation | Volume courant proche de 6 mL/kg de poids prédit, sauf acidose métabolique profonde ; rechercher les critères de SDRA |\n| SDRA confirmé | Pression de plateau < 30 cmH2O, PEP > 5 cmH2O, surveiller l'hypercapnie |\n| PaO2/FiO2 < 200 mmHg | PEP plus élevée si elle améliore l'oxygénation |\n| PaO2/FiO2 < 150 mmHg | Curarisation continue et décubitus ventral |\n| PaO2/FiO2 < 80 mmHg | Discuter une ECMO veino-veineuse |\n\nUne figure plus ancienne plaçait le décubitus ventral sous 100 mmHg. Le seuil actuel est de **150 mmHg**. L'oscillation à haute fréquence n'a plus sa place dans le SDRA de l'adulte. Les recommandations européennes de 2023 déconseillent la curarisation continue systématique hors COVID-19. La stratégie est réévaluée au moins toutes les 24 heures."
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Rapport PaO2/FiO2",
+      "formule": "P/F = PaO2 / FiO2 (FiO2 en fraction)",
+      "unite": "mmHg",
+      "repere": "SDRA si ≤ 300 sous PEP ≥ 5 cmH2O ; sévère si ≤ 100"
+    },
+    {
+      "nom": "Rapport SpO2/FiO2",
+      "formule": "S/F = SpO2 (%) / FiO2 (fraction)",
+      "unite": "sans unité",
+      "repere": "Seuil 315 ; valable seulement si SpO2 ≤ 97 %"
+    },
+    {
+      "nom": "Poids prédit, homme",
+      "formule": "PPT = 50 + 0,91 × (taille en cm − 152,4)",
+      "unite": "kg",
+      "repere": "170 cm : 66 kg, soit 396 mL à 6 mL/kg"
+    },
+    {
+      "nom": "Poids prédit, femme",
+      "formule": "PPT = 45,5 + 0,91 × (taille en cm − 152,4)",
+      "unite": "kg",
+      "repere": "160 cm : 52,4 kg, soit 314 mL à 6 mL/kg"
+    }
+  ],
+  "pieges": [
+    "Écarter un SDRA parce que le patient est insuffisant cardiaque. La question est de savoir si le cœur explique tout.",
+    "Calculer un SpO2/FiO2 avec une SpO2 à 99 ou 100 %. Le résultat classe à tort le patient comme plus grave.",
+    "Comparer deux PaO2/FiO2 obtenus avec des PEP ou des FiO2 différentes et conclure à une aggravation ou à une guérison.",
+    "Se rassurer devant un SDRA léger à l'admission. Près de la moitié s'aggravent dans la semaine.",
+    "Attendre le diagnostic pour réduire le volume courant, ou le calculer sur le poids mesuré.",
+    "Appliquer au patient sous haut débit, sans nuance, des recommandations établies chez le patient intubé."
+  ],
+  "essais": [
+    {
+      "titre": "Changer de classe sans changer de poumon",
+      "consigne": "Avec une PEP fixe de 5 cmH2O, règle la FiO2 à 30, puis 50, puis 100 %, et note le PaO2/FiO2. Il vaut environ 236, puis 177, puis 252 mmHg, alors que le shunt reste à 21 %. La même patiente passe donc de légère à modérée, puis à légère. Le rapport dépend de la FiO2 : on le compare à réglages identiques.",
+      "profil": "sdra-leger",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 360,
+        "fr": 22,
+        "pep": 5,
+        "fio2": 30,
+        "debit": 55
+      }
+    },
+    {
+      "titre": "Tester la validité du SpO2/FiO2",
+      "consigne": "Calcule SpO2/FiO2 à chaque palier. Sous FiO2 30 %, SpO2 92 % : 307, forme légère, comme avec le PaO2/FiO2. Sous FiO2 50 %, SpO2 96 % : 192, forme modérée, comme avec le PaO2/FiO2. Sous FiO2 100 %, SpO2 100 % : 100, ce qui indiquerait une forme sévère, alors que le PaO2/FiO2 est proche de 250 mmHg. Au-dessus de 97 % de SpO2, le rapport n'est plus interprétable.",
+      "profil": "sdra-leger",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 360,
+        "fr": 22,
+        "pep": 5,
+        "fio2": 100,
+        "debit": 55
+      }
+    },
+    {
+      "titre": "Mesurer l'effet de la PEP sur la classe de gravité",
+      "consigne": "Pars d'une PEP de 5 cmH2O : PaO2/FiO2 proche de 114 mmHg, shunt 28 %. Monte la PEP à 14 cmH2O sans changer la FiO2. Le rapport atteint environ 146 mmHg, le shunt descend à 21 % et la pression motrice baisse de 12 à 10 cmH2O. Regarde aussi le prix hémodynamique : la pression artérielle moyenne et l'index cardiaque baissent un peu. Note toujours la PEP à côté du PaO2/FiO2.",
+      "profil": "sdra-modere",
+      "patient": {},
+      "reglages": {
+        "mode": "VAC",
+        "vt": 430,
+        "fr": 26,
+        "pep": 5,
+        "fio2": 70,
+        "debit": 60
+      }
+    }
+  ]
+}

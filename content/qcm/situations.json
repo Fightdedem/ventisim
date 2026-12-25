@@ -1,0 +1,420 @@
+[
+  {
+    "id": "situations-01",
+    "cours": "situations",
+    "theme": "Volume courant et obésité",
+    "niveau": 1,
+    "question": "Une femme de 165 cm et 135 kg est intubée pour une pneumonie. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Son poids prédit est d’environ 57 kg",
+        "v": true,
+        "e": "45,5 + 0,91 × (165 − 152,4) = 57 kg. Il dépend de la taille et du sexe, pas du poids mesuré."
+      },
+      {
+        "t": "Un volume courant de 6 à 8 mL/kg de poids réel, soit 810 à 1 080 mL, est adapté",
+        "v": false,
+        "e": "Le poumon ne grandit pas avec le poids. 1 080 mL représentent 19 mL/kg de poids prédit, un volume dangereux."
+      },
+      {
+        "t": "Un volume courant de 340 à 455 mL correspond à 6 à 8 mL/kg de poids prédit",
+        "v": true,
+        "e": "6 × 57 = 342 mL et 8 × 57 = 456 mL. On choisit la partie basse de l’intervalle si un SDRA est présent."
+      },
+      {
+        "t": "L’obésité augmente la capacité résiduelle fonctionnelle",
+        "v": false,
+        "e": "Elle la diminue, surtout en décubitus dorsal, par le poids du thorax et de l’abdomen. La désaturation pendant l’apnée est donc rapide."
+      },
+      {
+        "t": "La position proclive ou demi-assise améliore souvent la mécanique et l’oxygénation",
+        "v": true,
+        "e": "Elle réduit la pression de l’abdomen sur le diaphragme et la fermeture des petites voies aériennes. Elle est utile à la préoxygénation, pendant la ventilation et au sevrage."
+      }
+    ],
+    "explication": "L’erreur la plus fréquente chez le patient obèse est de régler le volume courant sur le poids réel. Mesure la taille, calcule le poids prédit, puis ajuste sur la pression motrice. La consommation d’oxygène et la production de CO2 sont augmentées, donc la ventilation minute nécessaire est souvent plus haute. On l’obtient plutôt par la fréquence que par le volume courant.",
+    "exemple": "IMC = 135 / 1,65² = 49,6 kg/m². Réglage de départ proposé : 400 mL (7 mL/kg), 20/min, PEP 8 à 10 cmH2O, tête surélevée à 30°, puis mesure du plateau et de la pression motrice.",
+    "source": "Hors cours. Ventilation du patient obèse en réanimation, Intensive Care Med 2020;46:2423-2435, DOI 10.1007/s00134-020-06286-x",
+    "horsCours": true
+  },
+  {
+    "id": "situations-02",
+    "cours": "situations",
+    "theme": "PEP et obésité",
+    "niveau": 2,
+    "question": "À propos de la PEP chez le patient obèse ventilé, quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Une partie de la pression de plateau élevée peut provenir de la paroi et de l’abdomen",
+        "v": true,
+        "e": "La pression pleurale est plus haute chez beaucoup de patients obèses. Un plateau de 30 cmH2O peut donc correspondre à une pression transpulmonaire modérée, ce que seule la pression œsophagienne permet de vérifier."
+      },
+      {
+        "t": "Un collapsus complet des voies aériennes en fin d’expiration est plus fréquent quand l’IMC est très élevé",
+        "v": true,
+        "e": "Dans une cohorte de SDRA, il touchait 65 % des patients du tercile d’IMC le plus haut. Une courbe pression-volume à bas débit le révèle par une pression d’ouverture."
+      },
+      {
+        "t": "Une manœuvre de recrutement doit être faite systématiquement toutes les 4 heures",
+        "v": false,
+        "e": "Une pratique systématique n’est pas recommandée. Le recrutement se discute au cas par cas, après contrôle de l’hémodynamique, et seulement s’il est suivi d’une PEP adaptée."
+      },
+      {
+        "t": "Au bloc, une PEP de 12 cmH2O avec recrutements n’a pas réduit les complications pulmonaires par rapport à une PEP de 4",
+        "v": true,
+        "e": "Un grand essai chez des patients obèses opérés trouvait 21,3 contre 23,6 % de complications, sans différence significative. L’hypoxémie peropératoire était en revanche moins fréquente."
+      },
+      {
+        "t": "Augmenter la PEP impose de surveiller la pression artérielle, même si l’oxygénation s’améliore",
+        "v": true,
+        "e": "La PEP réduit le retour veineux et peut augmenter la postcharge du ventricule droit. Un gain de PaO2 obtenu au prix d’une chute du débit cardiaque ne sert pas les tissus."
+      }
+    ],
+    "explication": "Le patient obèse a souvent besoin d’une PEP plus haute, car sa pression pleurale tend à fermer les alvéoles dépendantes. Une valeur unique n’existe pas. Augmente par paliers et garde le palier qui abaisse la pression motrice sans dégrader la pression artérielle. Au bloc, une PEP haute systématique n’a pas montré de bénéfice sur les complications après l’opération.",
+    "exemple": "Simulateur, profil obèse, volume courant 400 mL. PEP 5 : pression motrice 11,3 cmH2O, P/F 210, pression artérielle moyenne 66 mmHg. PEP 15 : 10,0 cmH2O, P/F 245, mais 60 mmHg. Une position proclive avec PEP 8 donne 10,3 cmH2O, P/F 231 et 68 mmHg.",
+    "source": "Hors cours. PROBESE, JAMA 2019;321:2292-2305, DOI 10.1001/jama.2019.7505 ; fermeture des voies aériennes et IMC, Anesthesiology 2020;133:867-878, DOI 10.1097/ALN.0000000000003444 ; DOI 10.1007/s00134-020-06286-x",
+    "horsCours": true
+  },
+  {
+    "id": "situations-03",
+    "cours": "situations",
+    "theme": "Interactions cœur-poumon",
+    "niveau": 2,
+    "question": "Quels sont les effets hémodynamiques de la pression positive intrathoracique ?",
+    "propositions": [
+      {
+        "t": "Elle diminue le retour veineux vers l’oreillette droite",
+        "v": true,
+        "e": "Elle augmente la pression auriculaire droite et réduit le gradient de retour veineux. L’effet est marqué en cas d’hypovolémie ou de vasoplégie."
+      },
+      {
+        "t": "Elle augmente la postcharge du ventricule gauche",
+        "v": false,
+        "e": "C’est l’inverse. Elle réduit la pression transmurale du ventricule gauche, donc sa postcharge. C’est une des raisons de son efficacité dans l’œdème pulmonaire cardiogénique."
+      },
+      {
+        "t": "Une surdistension pulmonaire augmente la postcharge du ventricule droit",
+        "v": true,
+        "e": "Les capillaires alvéolaires sont comprimés et la résistance vasculaire pulmonaire monte. Le ventricule droit se dilate et peut gêner le remplissage du ventricule gauche."
+      },
+      {
+        "t": "Une PEP qui recrute le poumon peut au contraire réduire la résistance vasculaire pulmonaire",
+        "v": true,
+        "e": "Rouvrir des alvéoles lève la vasoconstriction hypoxique et redresse les vaisseaux extra-alvéolaires. L’effet final dépend du bilan entre recrutement et distension."
+      },
+      {
+        "t": "Le débit cardiaque baisse toujours quand on applique une PEP",
+        "v": false,
+        "e": "Il baisse surtout si le débit dépend du remplissage. Chez un insuffisant cardiaque gauche congestif, la baisse de la postcharge peut maintenir ou améliorer le débit."
+      }
+    ],
+    "explication": "La pression positive agit sur deux ventricules de façon opposée. Elle gêne le remplissage du cœur droit et facilite l’éjection du cœur gauche. L’effet dominant dépend de la volémie, de la fonction des deux ventricules et du volume pulmonaire. Après intubation, une hypotension fait donc penser à une hypovolémie, à une dysfonction droite ou à une distension excessive.",
+    "exemple": "Pression ventriculaire gauche systolique 120 mmHg. Avec une pression pleurale de −10 mmHg, la pression transmurale est de 130 mmHg. Avec une pression pleurale de +5 mmHg, elle est de 115 mmHg. Le ventricule éjecte contre une charge plus faible.",
+    "source": "Hors cours. Ventilation en pression positive en réanimation cardiologique, J Am Coll Cardiol 2018;72:1532-1553, DOI 10.1016/j.jacc.2018.06.074",
+    "horsCours": true
+  },
+  {
+    "id": "situations-04",
+    "cours": "situations",
+    "theme": "OAP cardiogénique et VNI",
+    "niveau": 1,
+    "question": "Un patient conscient a un œdème pulmonaire cardiogénique hypertensif : 34/min, SpO2 86 % sous oxygène, pression artérielle 190/100 mmHg. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Une pression positive continue (CPAP) ou une ventilation non invasive (VNI) à deux niveaux de pression est indiquée",
+        "v": true,
+        "e": "Les recommandations européennes et américaines les proposent toutes les deux. Elles réduisent le travail respiratoire et le recours à l’intubation dans les synthèses des essais."
+      },
+      {
+        "t": "La VNI à deux niveaux a une mortalité nettement plus faible que la CPAP",
+        "v": false,
+        "e": "Un essai chez plus de 1 000 patients n’a montré aucune différence entre les deux techniques. Une hypercapnie ou un épuisement font souvent préférer une aide inspiratoire."
+      },
+      {
+        "t": "La pression positive peut être débutée avant l’arrivée à l’hôpital",
+        "v": true,
+        "e": "Une utilisation préhospitalière est suggérée si l’équipe est formée et équipée. Le soulagement est souvent rapide."
+      },
+      {
+        "t": "Un état de choc cardiogénique est une bonne indication de VNI prolongée",
+        "v": false,
+        "e": "L’instabilité hémodynamique et les troubles de conscience exposent à l’échec. L’intubation est discutée tôt, avec un support circulatoire prêt avant l’induction."
+      },
+      {
+        "t": "Elle s’associe au traitement vasodilatateur et diurétique, qu’elle ne remplace pas",
+        "v": true,
+        "e": "La pression positive soulage les échanges et la mécanique. Le vasodilatateur corrige la postcharge et le diurétique traite la congestion, sous surveillance de la pression artérielle."
+      }
+    ],
+    "explication": "Dans l’œdème pulmonaire cardiogénique, la pression positive recrute des alvéoles, réduit le travail inspiratoire et abaisse la postcharge du ventricule gauche. CPAP et VNI sont toutes deux valables : la meilleure est celle que l’équipe maîtrise et installe vite. Une absence d’amélioration dans la première heure fait reconsidérer le diagnostic et l’intubation. Cherche toujours le facteur déclenchant, en particulier un syndrome coronarien.",
+    "exemple": "CPAP à 8 cmH2O et dérivé nitré. À 45 minutes : 22/min, SpO2 96 % avec FiO2 40 %, pression artérielle 145/80 mmHg. Le traitement est efficace. On réduit progressivement la pression.",
+    "source": "Hors cours. Recommandations ERS/ATS sur la VNI, Eur Respir J 2017;50:1602426, DOI 10.1183/13993003.02426-2016 ; 3CPO, N Engl J Med 2008;359:142-151, DOI 10.1056/NEJMoa0707992 ; recommandations ESC 2021, DOI 10.1093/eurheartj/ehab368",
+    "horsCours": true
+  },
+  {
+    "id": "situations-05",
+    "cours": "situations",
+    "theme": "Cibles chez le traumatisé crânien",
+    "niveau": 1,
+    "question": "Quelles cibles sont adaptées à un traumatisé crânien grave ventilé, sans signe d’engagement ?",
+    "propositions": [
+      {
+        "t": "Une PaCO2 entre 25 et 30 mmHg pendant les premières 24 heures, à titre préventif",
+        "v": false,
+        "e": "L’hypocapnie provoque une vasoconstriction et un risque d’ischémie cérébrale, surtout au début. Une hyperventilation prophylactique prolongée est déconseillée."
+      },
+      {
+        "t": "Une PaCO2 entre 35 et 45 mmHg",
+        "v": true,
+        "e": "La normocapnie évite la vasodilatation, qui augmente la pression intracrânienne, et la vasoconstriction, qui réduit le débit sanguin cérébral. Le capnogramme continu aide à la maintenir."
+      },
+      {
+        "t": "Une PaO2 entre 80 et 120 mmHg",
+        "v": true,
+        "e": "L’hypoxémie aggrave les lésions secondaires et une hyperoxie marquée n’apporte pas de bénéfice démontré. Cette cible est proposée par un consensus d’experts."
+      },
+      {
+        "t": "Une pression de perfusion cérébrale autour de 60 à 70 mmHg",
+        "v": true,
+        "e": "Elle est égale à la pression artérielle moyenne moins la pression intracrânienne. Trop basse, elle expose à l’ischémie. L’élever de force au-dessus de 70 par remplissage et vasopresseurs augmente le risque respiratoire."
+      },
+      {
+        "t": "Une hypercapnie permissive avec un pH à 7,20, comme dans l’asthme",
+        "v": false,
+        "e": "L’hypercapnie dilate les vaisseaux cérébraux et augmente la pression intracrânienne. Elle est à éviter dans l’agression cérébrale aiguë."
+      }
+    ],
+    "explication": "Chez le patient cérébrolésé, la ventilation protège d’abord le cerveau contre l’hypoxémie, l’hypocapnie et l’hypercapnie. L’hyperventilation brève est réservée au signe d’engagement, le temps d’un traitement spécifique. Contrôle l’écart entre PaCO2 et EtCO2 sur un gaz du sang, car la seule EtCO2 peut sous-estimer la PaCO2.",
+    "exemple": "Pression artérielle moyenne 85 mmHg et pression intracrânienne 18 mmHg : la pression de perfusion cérébrale vaut 67 mmHg. EtCO2 34 et PaCO2 41 mmHg : l’écart est de 7. On vise une EtCO2 de 30 à 36 mmHg pour rester normocapnique, tant que cet écart est stable.",
+    "source": "Hors cours. Consensus ESICM sur la ventilation du patient cérébrolésé, Intensive Care Med 2020;46:2397-2410, DOI 10.1007/s00134-020-06283-0 ; Brain Trauma Foundation, Neurosurgery 2017;80:6-15, DOI 10.1227/NEU.0000000000001432 ; recommandations françaises 2018, DOI 10.1016/j.accpm.2017.12.001",
+    "horsCours": true
+  },
+  {
+    "id": "situations-06",
+    "cours": "situations",
+    "theme": "Hypertension intracrânienne et ventilation",
+    "niveau": 3,
+    "question": "Traumatisme crânien grave. Volume courant 500 mL, 13/min, PEP 5 cmH2O, plateau 17. PaCO2 52 mmHg, pression artérielle moyenne (PAM) 82 mmHg, pression intracrânienne (PIC) 28 mmHg, pupilles symétriques et réactives. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression de perfusion cérébrale est de 54 mmHg, donc trop basse",
+        "v": true,
+        "e": "82 − 28 = 54 mmHg. La cible habituelle est de 60 à 70 mmHg. On agit à la fois sur la PIC et sur la pression artérielle."
+      },
+      {
+        "t": "Pour ramener la PaCO2 à 38 mmHg, une fréquence d’environ 18/min est nécessaire à volume courant égal",
+        "v": true,
+        "e": "La ventilation minute passe de 6,5 à 6,5 × 52 / 38 = 8,9 L/min, soit 8,9 / 0,5 = 17,8 cycles/min. Le calcul suppose un espace mort et une production de CO2 stables."
+      },
+      {
+        "t": "Il faut viser d’emblée une PaCO2 à 25 mmHg pour faire baisser la PIC",
+        "v": false,
+        "e": "La PIC baisserait, mais au prix d’une vasoconstriction et d’un risque d’ischémie. Un consensus propose 32 à 35 mmHg en deuxième palier et déconseille en routine moins de 30 mmHg. Un autre n’a pas pu trancher en l’absence d’engagement."
+      },
+      {
+        "t": "Toute PEP supérieure à 0 est contre-indiquée tant que la PIC dépasse 22 mmHg",
+        "v": false,
+        "e": "Une PEP modérée est habituellement bien tolérée si la pression artérielle et la volémie sont maintenues. On surveille la PIC et la pression de perfusion à chaque palier."
+      },
+      {
+        "t": "L’augmentation de la fréquence doit s’accompagner d’une recherche de PEP intrinsèque",
+        "v": true,
+        "e": "Un temps expiratoire plus court peut créer un piégeage. La hausse de pression intrathoracique gêne le retour veineux cérébral et diminue la pression artérielle."
+      }
+    ],
+    "explication": "Ici, l’hypercapnie est une cause simple et rapidement réversible d’hypertension intracrânienne. La correction se fait par la fréquence, avec un contrôle du gaz du sang après 20 à 30 minutes. Vérifie en parallèle la tête à 30°, l’axe du cou, la sédation, la température et la natrémie. Si une PIC élevée persiste, le traitement suit une stratégie par paliers.",
+    "exemple": "Simulateur, profil avec hypertension intracrânienne, volume courant 500 mL. Fréquence 10 : PaCO2 58, PIC 38, perfusion 45 mmHg. Fréquence 13 : 45, 24 et 56 mmHg. Fréquence 17 : 34, 17 et 62 mmHg.",
+    "source": "Hors cours. Consensus SIBICC, Intensive Care Med 2019;45:1783-1794, DOI 10.1007/s00134-019-05805-9 ; consensus ESICM 2020, DOI 10.1007/s00134-020-06283-0",
+    "horsCours": true
+  },
+  {
+    "id": "situations-07",
+    "cours": "situations",
+    "theme": "Poumon sain au bloc",
+    "niveau": 2,
+    "question": "Homme de 60 ans, 175 cm, 78 kg, poumons sains, laparotomie de 4 heures. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Un volume courant de 10 à 12 mL/kg de poids prédit sans PEP prévient les atélectasies",
+        "v": false,
+        "e": "Cette stratégie était moins bonne que la ventilation protectrice dans un essai en chirurgie abdominale. Un grand volume étire les zones ouvertes et l’absence de PEP laisse se fermer les bases."
+      },
+      {
+        "t": "Un volume courant de 6 à 8 mL/kg de poids prédit, soit environ 425 à 565 mL, est recommandé",
+        "v": true,
+        "e": "Poids prédit : 50 + 0,91 × (175 − 152,4) = 70,6 kg. 6 × 70,6 = 423 mL et 8 × 70,6 = 565 mL."
+      },
+      {
+        "t": "Une PEP initiale de 5 cmH2O est proposée, puis adaptée au patient",
+        "v": true,
+        "e": "Un consensus international recommande d’éviter une PEP nulle, puis de l’individualiser. La PEP adaptée limite la hausse de la pression motrice pendant l’intervention."
+      },
+      {
+        "t": "Il est prouvé que le seul passage de 10 à 6 mL/kg réduit les complications, même à PEP identique",
+        "v": false,
+        "e": "Un essai comparant ces deux volumes avec une PEP de 5 dans les deux groupes n’a pas montré de différence (38 contre 39 %). Le bénéfice des essais antérieurs venait d’une stratégie complète."
+      },
+      {
+        "t": "Une FiO2 de 100 % pendant toute l’intervention limite les atélectasies",
+        "v": false,
+        "e": "L’oxygène pur favorise les atélectasies de résorption : le gaz est absorbé derrière les petites bronches fermées. On utilise la FiO2 la plus basse qui maintient une SpO2 satisfaisante."
+      }
+    ],
+    "explication": "Un poumon sain peut être lésé par plusieurs heures de ventilation mal réglée. La stratégie associe un volume courant modéré sur le poids prédit, une PEP d’environ 5 cmH2O, une FiO2 limitée et une surveillance de la pression motrice. Les recrutements ne sont pas systématiques. S’ils sont utiles, ils se font à la pression et à la durée minimales efficaces.",
+    "exemple": "Dans un essai chez 400 patients opérés de l’abdomen, une stratégie complète (6 à 8 mL/kg, PEP de 6 à 8 cmH2O et recrutements) a réduit les complications majeures de 27,5 à 10,5 % par rapport à 10 à 12 mL/kg sans PEP.",
+    "source": "Hors cours. IMPROVE, N Engl J Med 2013;369:428-437, DOI 10.1056/NEJMoa1301082 ; JAMA 2020;324:848-858, DOI 10.1001/jama.2020.12866 ; consensus sur la ventilation peropératoire, Br J Anaesth 2019;123:898-913, DOI 10.1016/j.bja.2019.08.017",
+    "horsCours": true
+  },
+  {
+    "id": "situations-08",
+    "cours": "situations",
+    "theme": "Cœlioscopie",
+    "niveau": 3,
+    "question": "Cholécystectomie par cœlioscopie, patient curarisé, volume courant 450 mL, PEP 5 cmH2O, débit constant. Après l’insufflation péritonéale, le plateau passe de 15 à 27 cmH2O et la pression de pointe de 24 à 36 cmH2O. SpO2 98 %, pression artérielle stable, EtCO2 de 35 à 42 mmHg. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La compliance mesurée est passée de 45 à environ 20 mL/cmH2O",
+        "v": true,
+        "e": "Avant : 450 / (15 − 5) = 45. Après : 450 / (27 − 5) = 20,5. La paroi, poussée par l’abdomen, devient beaucoup plus rigide."
+      },
+      {
+        "t": "L’aggravation est d’abord liée à un bronchospasme",
+        "v": false,
+        "e": "L’écart entre pointe et plateau est resté à 9 cmH2O. La résistance n’a pas changé."
+      },
+      {
+        "t": "Une partie de la hausse de pression ne distend pas le poumon",
+        "v": true,
+        "e": "La pression pleurale augmente avec la pression abdominale. La pression transpulmonaire monte donc moins que le plateau. Cela n’autorise pas à ignorer une pression motrice élevée."
+      },
+      {
+        "t": "La hausse de l’EtCO2 vient en partie de l’absorption du CO2 péritonéal",
+        "v": true,
+        "e": "Le CO2 diffuse dans le sang et s’ajoute à la production métabolique. On augmente modérément la fréquence, en vérifiant l’absence de piégeage."
+      },
+      {
+        "t": "Si la SpO2 chutait ensuite, une intubation sélective serait à rechercher",
+        "v": true,
+        "e": "Le pneumopéritoine et la position tête en bas déplacent la carène vers le haut. Une sonde bien placée peut alors entrer dans une bronche souche."
+      }
+    ],
+    "explication": "Le pneumopéritoine repousse le diaphragme, réduit le volume pulmonaire et rigidifie la paroi. Une hausse parallèle de la pointe et du plateau est attendue. Demande la pression d’insufflation péritonéale la plus basse compatible avec la chirurgie, vérifie la curarisation et ajuste la PEP. Une aggravation brutale secondaire fait chercher une intubation sélective, un pneumothorax ou une embolie gazeuse.",
+    "exemple": "EtCO2 42 mmHg avec 14/min. En première approximation, une cible de 36 demande une ventilation augmentée de 42 / 36 = 1,17 fois. La fréquence passe à 16 ou 17/min, puis on recontrôle.",
+    "source": "Hors cours. Consensus sur la ventilation peropératoire, Br J Anaesth 2019;123:898-913, DOI 10.1016/j.bja.2019.08.017 ; Respir Care 2014;59:1773-1794, DOI 10.4187/respcare.03410",
+    "horsCours": true
+  },
+  {
+    "id": "situations-09",
+    "cours": "situations",
+    "theme": "Fibrose pulmonaire",
+    "niveau": 3,
+    "question": "Exacerbation d’une fibrose pulmonaire idiopathique, patient intubé, volume courant 380 mL. Avec une PEP de 5 cmH2O, le plateau est à 24. Avec une PEP de 12, il est à 38 cmH2O, la PaO2 est inchangée et la pression artérielle baisse. Il n’y a pas de PEP intrinsèque. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La PEP de 12 a recruté, il faut poursuivre jusqu’à 18 cmH2O",
+        "v": false,
+        "e": "Un recrutement utile abaisserait la pression motrice et améliorerait la PaO2. Ici, la pression motrice passe de 19 à 26 cmH2O : le poumon est surdistendu."
+      },
+      {
+        "t": "La PEP de 12 surdistend un poumon peu recrutable : il faut revenir à une PEP basse et garder un petit volume courant",
+        "v": true,
+        "e": "La compliance chute de 20 à 14,6 mL/cmH2O. Le poumon fibreux contient peu d’alvéoles à rouvrir et les zones restantes sont étirées par la PEP."
+      },
+      {
+        "t": "Il faut porter le volume courant à 10 mL/kg pour compenser la fibrose",
+        "v": false,
+        "e": "Le poumon fonctionnel est réduit, comme dans le SDRA. Un grand volume augmente la contrainte et le risque de pneumothorax."
+      },
+      {
+        "t": "La hausse du plateau est liée à une augmentation de la résistance bronchique",
+        "v": false,
+        "e": "Le plateau est mesuré à débit nul et ne contient pas la composante résistive. Sa hausse traduit une rigidité ou une distension plus grande."
+      },
+      {
+        "t": "Le pronostic étant favorable sous ventilation invasive, la discussion des objectifs de soins peut attendre",
+        "v": false,
+        "e": "La mortalité hospitalière est élevée dans l’exacerbation aiguë sous ventilation. Les objectifs, les causes réversibles et l’accès éventuel à une transplantation se discutent tôt, si possible avant l’intubation."
+      }
+    ],
+    "explication": "Le poumon fibreux est rigide, peu recrutable et fragile. La PEP y est donc surtout un facteur de distension, contrairement au SDRA avec poumon recrutable. On garde un petit volume courant, une PEP basse, une fréquence plus élevée si nécessaire et une hypercapnie modérée si elle est tolérée. La réponse à chaque changement se juge sur la pression motrice et l’état circulatoire.",
+    "exemple": "PEP 5 : 380 / (24 − 5) = 20 mL/cmH2O. PEP 12 : 380 / (38 − 12) = 14,6 mL/cmH2O. Dans une cohorte de pneumopathies interstitielles ventilées, une PEP élevée était associée à une mortalité plus forte, mais il s’agit d’une étude d’observation.",
+    "source": "Hors cours. Ventilation des exacerbations de fibrose pulmonaire, Crit Care 2018;22:80, DOI 10.1186/s13054-018-2002-4 ; pneumopathies interstitielles ventilées, Chest 2008;133:1113-1119, DOI 10.1378/chest.07-1481",
+    "horsCours": true
+  },
+  {
+    "id": "situations-10",
+    "cours": "situations",
+    "theme": "Indications et échec de la VNI",
+    "niveau": 2,
+    "question": "À propos des indications et de la surveillance de la ventilation non invasive (VNI), quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Dans l’insuffisance respiratoire hypoxémique de novo, un volume expiré supérieur à 9,5 mL/kg de poids prédit annonce un risque d’échec",
+        "v": true,
+        "e": "Chez les patients dont le P/F était ≤ 200, ce seuil prédisait l’échec avec une sensibilité de 82 % et une spécificité de 87 %. Le grand volume traduit une commande forte et expose à une lésion pulmonaire."
+      },
+      {
+        "t": "Un coma avec vomissements est une situation adaptée à la VNI",
+        "v": false,
+        "e": "Les voies aériennes ne sont pas protégées et le risque d’inhalation est majeur. Une encéphalopathie purement hypercapnique peut faire l’objet d’un essai court, sous surveillance étroite et sans vomissements."
+      },
+      {
+        "t": "Dans l’hypoxémie de novo, les recommandations européennes et américaines de 2017 n’ont pas pu conclure en faveur de la VNI",
+        "v": true,
+        "e": "Le niveau de preuve était insuffisant. L’oxygène à haut débit est souvent proposé en première intention, avec une surveillance qui évite de retarder l’intubation."
+      },
+      {
+        "t": "Une VNI bien réglée peut être poursuivie 24 heures avant d’être réévaluée",
+        "v": false,
+        "e": "La réponse se juge dès la première ou la deuxième heure. Une fréquence, un P/F ou un pH qui ne s’améliorent pas doivent faire discuter l’intubation."
+      },
+      {
+        "t": "L’immunodépression n’est pas une contre-indication à un essai précoce de VNI",
+        "v": true,
+        "e": "Un essai précoce est proposé avec un niveau de preuve modéré. Il exige une surveillance en réanimation, car l’échec tardif aggrave le pronostic."
+      }
+    ],
+    "explication": "La VNI donne ses meilleurs résultats quand la cause est vite réversible : décompensation de BPCO avec acidose et œdème pulmonaire cardiogénique. Dans l’hypoxémie de novo, le risque est de laisser un patient respirer trop fort pendant trop longtemps. Fixe à l’avance les critères d’arrêt et l’heure de réévaluation. Un trouble de conscience, un choc ou un encombrement non contrôlé conduisent à l’intubation.",
+    "exemple": "Pneumonie, homme de 70 kg de poids prédit, P/F 160. Sous VNI avec aide 8 et PEP 6, le volume expiré est de 800 mL, soit 11,4 mL/kg, avec 32/min. Le risque d’échec est élevé. On réduit l’aide, on réévalue vite et on prépare l’intubation.",
+    "source": "Hors cours. Volume courant et échec de la VNI, Crit Care Med 2016;44:282-290, DOI 10.1097/CCM.0000000000001379 ; recommandations ERS/ATS 2017, DOI 10.1183/13993003.02426-2016 ; recommandations ERS haut débit 2022, DOI 10.1183/13993003.01574-2021",
+    "horsCours": true
+  },
+  {
+    "id": "situations-11",
+    "cours": "situations",
+    "theme": "Fuites et réglages en VNI",
+    "niveau": 2,
+    "question": "Sous ventilation non invasive (VNI, aide 14 et PEP 5 cmH2O), un patient BPCO a des insufflations qui durent près de 2 s, alors qu’il cherche à expirer. La fuite est de 45 L/min. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le débit de fuite empêche le débit inspiratoire de descendre jusqu’au seuil de cyclage",
+        "v": true,
+        "e": "Le ventilateur continue d’insuffler pour maintenir la pression malgré la fuite. L’insufflation ne s’arrête qu’au temps inspiratoire maximal."
+      },
+      {
+        "t": "La première mesure est de serrer le masque le plus fort possible",
+        "v": false,
+        "e": "Un serrage excessif provoque douleur et escarre du nez, sans toujours supprimer la fuite. On vérifie d’abord la taille, la position et le type d’interface, et on tolère une fuite modérée."
+      },
+      {
+        "t": "Augmenter l’aide à 22 cmH2O est la solution logique",
+        "v": false,
+        "e": "Une pression plus forte augmente la fuite, l’insufflation gastrique et le volume à expirer. Une baisse prudente de l’aide réduit au contraire souvent la fuite."
+      },
+      {
+        "t": "Limiter le temps inspiratoire maximal vers 1 s ou élever le seuil de cyclage améliore la synchronisation",
+        "v": true,
+        "e": "Le cycle s’arrête plus près de la fin de l’effort du patient. Chez l’obstructif, cela préserve aussi le temps d’expiration."
+      },
+      {
+        "t": "Un algorithme de compensation des fuites rend inutile la vérification du masque",
+        "v": false,
+        "e": "Ces algorithmes réduisent les asynchronies de façon variable d’une machine à l’autre. Une fuite importante dépasse leur capacité et la cause doit être traitée."
+      }
+    ],
+    "explication": "La fuite est la première cause d’asynchronie en VNI. Elle provoque un auto-déclenchement, une fin d’insufflation tardive et une mesure fausse du volume courant. L’ordre des mesures est simple : interface, position, pressions, puis trigger, cyclage et temps inspiratoire maximal. Le confort est une condition d’efficacité, pas un détail.",
+    "exemple": "Débit de pointe 80 L/min et cyclage à 25 % : l’insufflation s’arrête à 20 L/min. Avec une fuite de 45 L/min, ce seuil n’est jamais atteint. Il faudrait un seuil supérieur à 56 %, ou un temps inspiratoire maximal réglé à 1 s, en plus de la réduction de la fuite.",
+    "source": "Hors cours. Fuites et synchronisation en VNI, Chest 2009;136:448-456, DOI 10.1378/chest.08-3018",
+    "horsCours": true
+  }
+]

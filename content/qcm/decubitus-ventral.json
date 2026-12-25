@@ -1,0 +1,458 @@
+[
+  {
+    "id": "decubitus-ventral-01",
+    "cours": "decubitus-ventral",
+    "theme": "Indication et modalités",
+    "niveau": 1,
+    "question": "Un patient est intubé pour un SDRA. Les réglages ont été optimisés : petit volume courant et PEP adaptée. Quelles propositions correspondent aux recommandations européennes de 2023 sur le décubitus ventral (DV) ?",
+    "propositions": [
+      {
+        "t": "Le DV est indiqué si le rapport PaO2/FiO2 reste inférieur à 150 mmHg malgré l'optimisation du ventilateur.",
+        "v": true,
+        "e": "C'est la population dans laquelle le bénéfice de survie a été démontré. Le rapport se juge après une phase de stabilisation, pas sur le premier gaz du sang qui suit l'intubation."
+      },
+      {
+        "t": "Le rapport PaO2/FiO2 doit être évalué sous une PEP d'au moins 5 cmH2O.",
+        "v": true,
+        "e": "Sans PEP, une partie de l'hypoxémie vient d'un collapsus facilement réversible. Exiger une PEP minimale évite de retourner un patient dont l'oxygénation se corrigerait par le seul réglage du ventilateur."
+      },
+      {
+        "t": "L'objectif premier du DV est d'améliorer l'oxygénation pour pouvoir baisser la FiO2.",
+        "v": false,
+        "e": "L'objectif premier est de réduire la mortalité. La hausse de la PaO2 est fréquente et utile, mais elle ne résume pas le bénéfice : le DV rend surtout la ventilation moins agressive."
+      },
+      {
+        "t": "Il est préférable d'attendre plusieurs jours d'échec des autres traitements avant la première séance.",
+        "v": false,
+        "e": "Il faut débuter tôt après l'intubation, dès que la phase de stabilisation est terminée. Dans PROSEVA, les patients étaient inclus dans les 36 premières heures. Attendre prolonge l'exposition à une ventilation lésionnelle."
+      },
+      {
+        "t": "Chaque séance doit durer au moins 16 heures consécutives.",
+        "v": true,
+        "e": "PROSEVA, l'essai qui a montré une baisse de mortalité, utilisait des séances d'environ 17 heures. Des séances de 7 à 9 heures, comme dans les premiers essais, n'ont pas montré de bénéfice de survie."
+      }
+    ],
+    "explication": "Trois chiffres suffisent à poser l'indication : PaO2/FiO2 inférieur à 150 mmHg, PEP d'au moins 5 cmH2O, séances d'au moins 16 heures d'affilée. La recommandation est forte et son niveau de preuve est élevé. Elle s'applique aussi au SDRA lié au COVID-19. La raison d'agir est la baisse de mortalité, et cette raison explique pourquoi on ne se décourage pas si la PaO2 monte peu.",
+    "exemple": "Homme de 60 ans, intubé depuis 8 heures pour une pneumonie bilatérale. VT 6 mL/kg de poids prédit, PEP 10 cmH2O, FiO2 0,70, PaO2 84 mmHg. PaO2/FiO2 = 84 / 0,70 = 120 mmHg. Les réglages sont déjà optimisés et le rapport reste inférieur à 150 : on organise une séance d'au moins 16 heures le jour même.",
+    "source": "Cours Décubitus ventral, p. 05-09, 30-31",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-02",
+    "cours": "decubitus-ventral",
+    "theme": "Preuves cliniques",
+    "niveau": 3,
+    "question": "Dans l'essai PROSEVA, la mortalité à J28 était de 16,0 % dans le groupe décubitus ventral (DV) et de 32,8 % dans le groupe décubitus dorsal (DD). Quelles conclusions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Il faut traiter environ 17 patients par DV pour éviter un décès à J28.",
+        "v": false,
+        "e": "17 est la réduction absolue du risque en points de pourcentage, pas le nombre de sujets à traiter. Celui-ci est l'inverse de la réduction absolue : 1 / 0,168, soit environ 6 patients."
+      },
+      {
+        "t": "La réduction absolue du risque de décès est de 16,8 points.",
+        "v": true,
+        "e": "On soustrait les deux risques : 32,8 − 16,0 = 16,8 points de pourcentage. Cette valeur renseigne sur l'effet réel au lit du malade, car elle tient compte du risque de base."
+      },
+      {
+        "t": "Les essais antérieurs, ouverts aux patients dont le PaO2/FiO2 allait jusqu'à 300 mmHg, avaient déjà montré une baisse globale de mortalité.",
+        "v": false,
+        "e": "Aucun n'avait montré de réduction globale significative. Leurs patients étaient moins graves et, dans plusieurs essais, les séances étaient plus courtes et les volumes courants plus élevés."
+      },
+      {
+        "t": "Le risque relatif de décès est d'environ 0,49.",
+        "v": true,
+        "e": "On divise les deux risques : 16,0 / 32,8 = 0,49. Le risque de mourir à J28 est donc réduit à peu près de moitié sous DV dans cette population."
+      },
+      {
+        "t": "Le nombre de sujets à traiter pour éviter un décès à J28 est d'environ 6.",
+        "v": true,
+        "e": "1 / 0,168 = 5,95, soit 6 patients. C'est un effet majeur pour une intervention de réanimation, et il s'obtient sans nouveau médicament ni machine coûteuse."
+      }
+    ],
+    "explication": "Trois calculs simples résument un essai : la réduction absolue du risque (différence), le risque relatif (quotient) et le nombre de sujets à traiter (inverse de la réduction absolue). Ces résultats valent pour la population étudiée : SDRA précoce, PaO2/FiO2 inférieur à 150 mmHg sous PEP d'au moins 5 cmH2O et FiO2 d'au moins 0,6, séances longues et ventilation protectrice associée. On ne peut pas les étendre aux formes légères.",
+    "exemple": "Sur 100 patients comparables traités en DD, on attend environ 33 décès à J28. Avec le DV, on en attend 16. On évite donc près de 17 décès pour 100 patients retournés, soit 1 décès évité pour 6 patients (100 / 16,8 = 5,95).",
+    "source": "Cours Décubitus ventral, p. 07, 28-30",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-03",
+    "cours": "decubitus-ventral",
+    "theme": "Préparation du retournement",
+    "niveau": 1,
+    "question": "L'équipe prépare la première séance de décubitus ventral (DV) d'une patiente intubée. Quelles mesures font partie d'une préparation correcte ?",
+    "propositions": [
+      {
+        "t": "Suspendre la sédation juste avant le retournement pour surveiller la tolérance neurologique.",
+        "v": false,
+        "e": "Le réveil brutal expose à la toux, aux asynchronies et à l'arrachement de la sonde pendant la manœuvre. Le confort et la sédation sont vérifiés avant, puis surveillés pendant la séance avec une échelle de sédation (RASS, Richmond Agitation-Sedation Scale) et une échelle de douleur (BPS, Behavioral Pain Scale)."
+      },
+      {
+        "t": "Aspirer les sécrétions avant la manœuvre et disposer d'un système d'aspiration clos.",
+        "v": true,
+        "e": "Le DV draine les sécrétions vers les grosses bronches et peut obstruer la sonde. Le système clos permet d'aspirer vite, sans débrancher le circuit ni perdre la PEP."
+      },
+      {
+        "t": "Protéger les yeux et anticiper les points d'appui.",
+        "v": true,
+        "e": "Les lésions oculaires et les escarres de la face, du thorax et du bassin sont des complications directes de la position. Elles se préviennent avant et pendant la séance, avec mobilisation régulière de la tête."
+      },
+      {
+        "t": "Noter le repère de la sonde d'intubation et sécuriser les cathéters artériel et veineux.",
+        "v": true,
+        "e": "Un déplacement de la sonde de quelques centimètres suffit à intuber une seule bronche. Le repère noté avant la manœuvre permet de vérifier la position juste après. Une ligne arrachée peut interrompre la noradrénaline."
+      },
+      {
+        "t": "Deux soignants entraînés suffisent, à condition d'être rapides.",
+        "v": false,
+        "e": "Il faut au moins trois personnes, dont une consacrée à la tête et à la sonde. La sécurité de la manœuvre dépend de la répartition des rôles, pas de la vitesse."
+      }
+    ],
+    "explication": "Le retournement est un moment à risque. La plupart des accidents graves concernent la sonde et les cathéters, et ils se préviennent par une liste de vérification : au moins trois personnes, aspiration préalable, système clos, repère de sonde, lignes sécurisées, yeux protégés, appuis vérifiés, électrodes repositionnées. La manœuvre suit trois temps : translation sur le bord du lit, passage en décubitus latéral, puis installation sur le ventre avec les coussins.",
+    "exemple": "Avant la manœuvre, la sonde est repérée à 23 cm aux arcades dentaires. Après le retournement, le repère est à 26 cm et la SpO2 baisse. L'écart de 3 cm oriente aussitôt vers une intubation sélective : on ramène la sonde à 23 cm et on ausculte les deux champs.",
+    "source": "Cours Décubitus ventral, p. 22, 35-36",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-04",
+    "cours": "decubitus-ventral",
+    "theme": "Échanges gazeux",
+    "niveau": 2,
+    "question": "Une heure après la mise en décubitus ventral (DV), le PaO2/FiO2 d'un patient passe de 110 à 180 mmHg sans changement de réglage. Quels mécanismes expliquent cette amélioration ?",
+    "propositions": [
+      {
+        "t": "La perfusion pulmonaire bascule en grande partie vers les régions sternales.",
+        "v": false,
+        "e": "La perfusion change très peu : environ 70 % du débit reste destiné aux régions dorsales, sur le dos comme sur le ventre. Le facteur dominant est le déplacement de la ventilation, pas celui du sang."
+      },
+      {
+        "t": "Les régions dorsales se rouvrent et reçoivent une plus grande part de la ventilation.",
+        "v": true,
+        "e": "Libérées du poids du poumon œdémateux, du cœur et de l'abdomen, elles s'aèrent à nouveau. La part dorsale de la ventilation passe d'environ la moitié à environ deux tiers dans une étude par tomographie d'impédance."
+      },
+      {
+        "t": "L'augmentation constante du débit cardiaque enrichit le sang veineux en oxygène.",
+        "v": false,
+        "e": "Le débit cardiaque n'augmente que chez certains patients, ceux qui ont une réserve de précharge. Ce n'est donc pas le mécanisme principal du gain d'oxygénation."
+      },
+      {
+        "t": "La fraction de shunt diminue, car le sang qui irrigue le dos rencontre à nouveau des alvéoles ventilées.",
+        "v": true,
+        "e": "Le shunt correspond aux zones perfusées mais non ventilées. Rendre du gaz aux régions les mieux perfusées corrige la cause principale de l'hypoxémie du SDRA."
+      },
+      {
+        "t": "La baisse de la PaCO2, qui accompagne toujours le DV, élève la pression alvéolaire en oxygène.",
+        "v": false,
+        "e": "L'effet du DV sur la PaCO2 et l'espace mort est variable d'une étude à l'autre, et la PaCO2 peut même monter. De plus, à FiO2 élevée, quelques mmHg de CO2 changent peu la pression alvéolaire en oxygène."
+      }
+    ],
+    "explication": "Sur le dos, les régions dorsales reçoivent beaucoup de sang et peu de gaz. Sur le ventre, elles gardent leur perfusion et retrouvent leur ventilation. Les rapports ventilation/perfusion s'améliorent là où passe la majeure partie du débit, donc le shunt baisse. Cet effet est souvent rapide, en 30 minutes environ, et il se perd en partie au retour sur le dos. La baisse du shunt est l'effet le plus régulièrement observé. L'effet sur la PaCO2 varie d'un patient à l'autre.",
+    "exemple": "Tomographie d'impédance sous PEP 12 cmH2O : la part dorsale de la ventilation passe de 49 % à 68 %, celle de la perfusion de 70 % à 71 %. Avec 49 % de la ventilation pour 70 % de la perfusion, le rapport relatif dorsal vaut 0,70. En DV, il devient 68 / 71 = 0,96, donc presque équilibré.",
+    "source": "Cours Décubitus ventral, p. 19-21, 48",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-05",
+    "cours": "decubitus-ventral",
+    "theme": "Mécanique régionale",
+    "niveau": 2,
+    "question": "En décubitus ventral (DV), l'aération gagnée dans le dos dépasse en général l'aération perdue en avant. Quels éléments l'expliquent ?",
+    "propositions": [
+      {
+        "t": "La masse pulmonaire est plus importante dans la moitié dorsale que dans la moitié ventrale du thorax.",
+        "v": true,
+        "e": "Sur le dos, environ 60 % de la masse pulmonaire se trouve en zone déclive. Rouvrir cette zone rapporte donc plus de tissu aéré que n'en coûte le tassement d'une zone ventrale plus petite."
+      },
+      {
+        "t": "Les régions sternales, devenues déclives, sont totalement protégées du collapsus.",
+        "v": false,
+        "e": "Elles peuvent perdre de l'aération, puisqu'elles supportent à leur tour le poids du poumon. Le bilan reste favorable parce que cette région est plus petite que la région dorsale."
+      },
+      {
+        "t": "Le cœur repose sur le sternum et comprime moins les lobes inférieurs.",
+        "v": true,
+        "e": "Sur le dos, le cœur et l'abdomen appuient sur les régions dorsales. Sur le ventre, cette contrainte se reporte vers l'avant et le poumon dorsal peut se déployer."
+      },
+      {
+        "t": "Le gradient de pression pleurale entre le sternum et les vertèbres devient moins marqué.",
+        "v": true,
+        "e": "La pression transpulmonaire est alors plus uniforme. L'inflation est mieux répartie, avec moins de surdistension en haut et moins de collapsus en bas."
+      },
+      {
+        "t": "L'appui sur le lit rend la paroi antérieure moins compliante, ce qui dirige la ventilation vers le dos.",
+        "v": true,
+        "e": "La paroi antérieure est la partie la plus mobile du thorax sur le dos. Une fois bloquée par le matelas, elle laisse le volume courant se distribuer davantage vers les régions dorsales."
+      }
+    ],
+    "explication": "Le DV n'est pas un simple échange entre l'avant et l'arrière. La forme du poumon, plus volumineux en arrière, rend l'échange avantageux. Le cœur et l'abdomen compriment moins le dos, la paroi antérieure devient plus rigide et la pression pleurale varie moins du sternum aux vertèbres. L'aération devient alors plus homogène, avec moins de zones surdistendues et moins de zones non aérées.",
+    "exemple": "Raisonnement chiffré simplifié pour un poumon de 1 000 g. Sur le dos, 600 g sont en zone dorsale et 400 g en zone ventrale. Si le DV rouvre 30 % de la zone dorsale (180 g) et ferme 20 % de la zone ventrale (80 g), le gain net est de 100 g de tissu aéré.",
+    "source": "Cours Décubitus ventral, p. 11-13, 16, 48",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-06",
+    "cours": "decubitus-ventral",
+    "theme": "Prévention des lésions induites",
+    "niveau": 2,
+    "question": "Pourquoi dit-on que le décubitus ventral (DV) rend la ventilation plus protectrice ?",
+    "propositions": [
+      {
+        "t": "Il limite la surdistension des régions ventrales.",
+        "v": true,
+        "e": "Sur le dos, les alvéoles sternales reçoivent une part excessive du volume courant. Une ventilation plus homogène diminue ce volume local, donc l'étirement des parois alvéolaires."
+      },
+      {
+        "t": "Son bénéfice sur la survie est proportionnel au gain de PaO2/FiO2 obtenu pendant la séance.",
+        "v": false,
+        "e": "Le bénéfice sur la mortalité ne se résume pas à la réponse de l'oxygénation. Un patient dont la PaO2 ne monte pas peut quand même profiter d'une ventilation moins lésionnelle."
+      },
+      {
+        "t": "Il réduit les ouvertures et fermetures répétées des alvéoles instables.",
+        "v": true,
+        "e": "Ce phénomène, l'atélectraumatisme, crée des forces de cisaillement à chaque cycle. En stabilisant les régions dorsales, le DV diminue la quantité de poumon qui s'ouvre et se ferme."
+      },
+      {
+        "t": "À volume courant égal, il diminue le strain, car le volume pulmonaire aéré augmente.",
+        "v": true,
+        "e": "Le strain est le rapport entre le volume insufflé et le volume pulmonaire de repos. Si le dénominateur augmente, la déformation imposée aux alvéoles diminue pour un même volume courant."
+      },
+      {
+        "t": "Il autorise à remonter le volume courant entre 8 et 10 mL/kg de poids prédit pendant la séance.",
+        "v": false,
+        "e": "Le DV s'ajoute à la ventilation protectrice, il ne la remplace pas. Dans PROSEVA, le volume courant restait à 6 mL/kg de poids prédit et la pression de plateau inférieure à 30 cmH2O."
+      }
+    ],
+    "explication": "Le DV agit sur les principaux mécanismes des lésions induites par la ventilation : surdistension, atélectraumatisme, stress et strain régionaux. Le volume aéré augmente, donc la compliance monte et la pression motrice baisse souvent un peu. C'est cette protection mécanique qui rend plausible le gain de survie, plus que la correction de la PaO2. Il faut donc maintenir un petit volume courant pendant toute la séance.",
+    "exemple": "Volume courant 420 mL, volume pulmonaire de fin d'expiration 800 mL : strain = 420 / 800 = 0,53. Si le DV porte ce volume à 1 100 mL, le strain devient 420 / 1 100 = 0,38, soit une baisse de 27 % sans toucher au ventilateur.",
+    "source": "Cours Décubitus ventral, p. 14-18, 22-23, 30",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-07",
+    "cours": "decubitus-ventral",
+    "theme": "Hémodynamique et ventricule droit",
+    "niveau": 2,
+    "question": "Un patient en SDRA sévère a un ventricule droit (VD) dilaté à l'échographie. Tu discutes le décubitus ventral (DV). Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Le cœur pulmonaire aigu fait partie des contre-indications au DV.",
+        "v": false,
+        "e": "C'est au contraire une situation où le DV peut aider, car il décharge le VD. Il faut surveiller la pression artérielle pendant la manœuvre, sans renoncer pour ce motif."
+      },
+      {
+        "t": "L'index cardiaque augmente chez tous les patients placés en DV.",
+        "v": false,
+        "e": "L'augmentation s'observe seulement en présence d'une réserve de précharge. Sans cette réserve, l'index cardiaque reste à peu près stable malgré la baisse des résistances pulmonaires."
+      },
+      {
+        "t": "Le DV diminue les résistances vasculaires pulmonaires, donc la postcharge du VD.",
+        "v": true,
+        "e": "Trois effets s'additionnent : meilleure oxygénation, moindre compression des capillaires par des alvéoles surdistendues et réouverture de territoires collabés. L'éjection du VD devient plus facile."
+      },
+      {
+        "t": "Un rapport des surfaces télédiastoliques du VD et du ventricule gauche (VD/VG) à 0,4 traduit une dilatation du VD.",
+        "v": false,
+        "e": "0,4 est une valeur normale. La dilatation est retenue au-dessus de 0,6. Associée à une dyskinésie du septum, elle fait évoquer un cœur pulmonaire aigu."
+      },
+      {
+        "t": "Chez un patient qui a une réserve de précharge, le débit cardiaque peut augmenter en DV.",
+        "v": true,
+        "e": "Le DV élève la pression abdominale et mobilise du sang veineux vers le cœur. Si le cœur se trouve sur la partie ascendante de la courbe de fonction cardiaque, ce retour supplémentaire augmente le débit."
+      }
+    ],
+    "explication": "Il faut séparer deux effets. La baisse des résistances vasculaires pulmonaires est observée chez la plupart des patients : elle soulage le VD. La hausse du débit cardiaque dépend, elle, de la réserve de précharge. Un VD dilaté dans le SDRA traduit souvent une ventilation trop agressive ou une vasoconstriction hypoxique et hypercapnique. Le DV agit sur ces causes, c'est pourquoi il fait partie du traitement du cœur pulmonaire aigu du SDRA.",
+    "exemple": "Échographie avant DV : surface télédiastolique du VD 21 cm², du VG 26 cm². Rapport = 21 / 26 = 0,81, avec septum paradoxal : cœur pulmonaire aigu. Après 18 heures de DV, 13 / 27 = 0,48 : le VD a repris une taille normale.",
+    "source": "Cours Décubitus ventral, p. 22-25",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-08",
+    "cours": "decubitus-ventral",
+    "theme": "Réponse et arrêt des séances",
+    "niveau": 3,
+    "question": "Un patient a terminé sa deuxième séance de décubitus ventral (DV), qui a duré 17 heures. Quelques heures après le retour en décubitus dorsal (DD), il a une PaO2 de 84 mmHg, une FiO2 à 0,70 et une PEP à 12 cmH2O. Avant cette séance, son PaO2/FiO2 en DD était de 115 mmHg. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Une nouvelle séance est indiquée, car le PaO2/FiO2 en DD reste inférieur à 150 mmHg.",
+        "v": true,
+        "e": "84 / 0,70 = 120 mmHg. Le patient garde l'indication initiale. On reprend une séance d'au moins 16 heures tant que les critères d'arrêt ne sont pas réunis."
+      },
+      {
+        "t": "Le patient est non répondeur en oxygénation, il faut donc abandonner le DV.",
+        "v": false,
+        "e": "L'absence de gain d'oxygénation n'est pas un critère d'arrêt. Le DV protège le poumon même quand la PaO2 bouge peu. Seule une nette aggravation, rare, fait interrompre la stratégie."
+      },
+      {
+        "t": "La décision d'arrêter les séances se prend sur le gaz du sang prélevé en fin de séance, sur le ventre.",
+        "v": false,
+        "e": "Le gaz du sang en DV surestime l'état du poumon une fois sur le dos, car une partie du gain disparaît au retour. Les critères d'arrêt se jugent en DD."
+      },
+      {
+        "t": "Un PaO2/FiO2 de 165 mmHg en DD, sous FiO2 0,70 et PEP 14 cmH2O, suffirait pour arrêter les séances.",
+        "v": false,
+        "e": "Le rapport est bon, mais au prix d'un support élevé. Les trois critères doivent être réunis : PaO2/FiO2 supérieur à 150 mmHg, FiO2 inférieure à 0,6 et PEP d'au plus 10 cmH2O."
+      },
+      {
+        "t": "Un PaO2/FiO2 de 190 mmHg en DD, sous FiO2 0,45 et PEP 8 cmH2O, permettrait d'arrêter les séances.",
+        "v": true,
+        "e": "Les trois conditions sont remplies en même temps et dans la bonne position. Le poumon garde son aération sur le dos avec un support modéré."
+      }
+    ],
+    "explication": "Deux erreurs fréquentes font arrêter le DV trop tôt. La première est de juger l'efficacité sur la seule PaO2. La seconde est de lire les critères d'arrêt sur le ventre, ou un par un. La bonne lecture est simple : patient en DD depuis quelques heures, PaO2/FiO2 supérieur à 150 mmHg, avec une FiO2 inférieure à 0,6 et une PEP d'au plus 10 cmH2O, les trois ensemble.",
+    "exemple": "Calcul du cas : 84 / 0,70 = 120 mmHg, contre 115 mmHg avant la séance, soit un gain de 5 mmHg seulement. La FiO2 est à 0,70 et la PEP à 12 cmH2O. Aucun des trois critères d'arrêt n'est rempli : la troisième séance est programmée.",
+    "source": "Cours Décubitus ventral, p. 20, 30-31",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-09",
+    "cours": "decubitus-ventral",
+    "theme": "Contre-indications",
+    "niveau": 1,
+    "question": "Parmi les situations suivantes, laquelle ou lesquelles constituent, selon le cours, une contre-indication absolue au décubitus ventral (DV) ?",
+    "propositions": [
+      {
+        "t": "Une grossesse au troisième trimestre.",
+        "v": false,
+        "e": "La contre-indication est relative. Le DV reste possible avec un appui adapté qui libère l'abdomen et un monitorage fœtal, après avis obstétrical."
+      },
+      {
+        "t": "Une trachéotomie réalisée la veille.",
+        "v": false,
+        "e": "Le risque est le déplacement de la canule sur un orifice récent, difficile à récupérer sur le ventre. La contre-indication est relative et se discute selon la gravité de l'hypoxémie."
+      },
+      {
+        "t": "Un abdomen ouvert avec pansement aspiratif en place.",
+        "v": false,
+        "e": "Le DV est envisageable si le système aspiratif protège les viscères et si les appuis épargnent l'abdomen. La balance entre bénéfice et risque se discute avec le chirurgien."
+      },
+      {
+        "t": "Une fracture instable du rachis.",
+        "v": true,
+        "e": "Le retournement et la position peuvent déplacer le foyer de fracture et léser la moelle. Le dommage serait irréversible : c'est la seule contre-indication retenue comme absolue dans le cours."
+      },
+      {
+        "t": "Une hypertension intracrânienne modérée et monitorée.",
+        "v": false,
+        "e": "La contre-indication est relative : la rotation de la tête et la hausse de la pression abdominale peuvent élever la pression intracrânienne (PIC). Un DV reste possible sous monitorage de la PIC et de la pression de perfusion cérébrale. Une fiche pratique citée dans le cours l'exclut quand la PIC atteint 30 mmHg ou quand la pression de perfusion cérébrale est d'au plus 60 mmHg."
+      }
+    ],
+    "explication": "La liste des contre-indications absolues est très courte. Les autres situations demandent d'évaluer le bénéfice et le risque. Un PaO2/FiO2 à 70 mmHg justifie d'accepter plus de contraintes qu'un rapport à 145 mmHg. Pour la plupart des contre-indications relatives, une précaution réduit le risque : monitorage de la PIC et de la pression de perfusion cérébrale, monitorage fœtal, pansement aspiratif, fixation renforcée de la canule.",
+    "exemple": "Femme enceinte de 31 semaines, SDRA grippal, PaO2/FiO2 à 85 mmHg malgré une ventilation optimisée. Le bénéfice attendu est majeur pour la mère et pour l'enfant. Le DV est réalisé avec des coussins thoracique et pelvien qui laissent l'abdomen libre, et un enregistrement du rythme cardiaque fœtal.",
+    "source": "Cours Décubitus ventral, p. 33, 36",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-10",
+    "cours": "decubitus-ventral",
+    "theme": "Complications",
+    "niveau": 1,
+    "question": "Quels événements indésirables ont été plus fréquents en décubitus ventral (DV) qu'en décubitus dorsal (DD) dans le grand essai randomisé français de 2004 ?",
+    "propositions": [
+      {
+        "t": "Le pneumothorax.",
+        "v": false,
+        "e": "Il n'était pas plus fréquent en DV : 0,38 contre 0,54 pour 100 jours-patients. L'aération plus homogène ne crée pas de surpression supplémentaire."
+      },
+      {
+        "t": "L'obstruction de la sonde d'intubation.",
+        "v": true,
+        "e": "0,59 contre 0,23 pour 100 jours-patients. Le DV mobilise les sécrétions vers la trachée et peut plicaturer la sonde. D'où l'intérêt d'une humidification efficace et d'un système d'aspiration clos."
+      },
+      {
+        "t": "L'extubation accidentelle.",
+        "v": false,
+        "e": "Les taux étaient proches, avec 0,76 en DV contre 0,91 en DD pour 100 jours-patients. Une manœuvre préparée, avec une personne à la tête, évite ce risque redouté."
+      },
+      {
+        "t": "L'intubation sélective.",
+        "v": true,
+        "e": "Elle est rare, mais elle n'a été observée qu'en DV. La flexion ou l'extension de la tête déplace l'extrémité de la sonde, qui peut entrer dans la bronche souche droite."
+      },
+      {
+        "t": "Les escarres.",
+        "v": true,
+        "e": "3,61 contre 3,03 pour 100 jours-patients. Les zones exposées changent : face, menton, thorax, crêtes iliaques et genoux. La prévention repose sur les coussins et la mobilisation de la tête."
+      }
+    ],
+    "explication": "Les complications propres au DV touchent la sonde et la peau. Les événements que l'on redoute le plus, comme l'extubation accidentelle, le pneumothorax ou l'arrêt cardiaque, n'étaient pas plus fréquents. Dans PROSEVA, les arrêts cardiaques étaient même moins nombreux en DV (6,8 % contre 13,5 %). D'autres lésions sont à prévenir : plexus brachial, yeux et œdème de la face.",
+    "exemple": "Obstruction de sonde : 0,59 contre 0,23 pour 100 jours-patients. Rapport = 0,59 / 0,23 = 2,6. Pour 1 000 jours de ventilation, on attend environ 6 obstructions en DV contre 2 en DD. Le risque absolu reste faible, mais chaque épisode peut être mortel s'il n'est pas reconnu.",
+    "source": "Cours Décubitus ventral, p. 07, 35-36",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-11",
+    "cours": "decubitus-ventral",
+    "theme": "Incident pendant la séance",
+    "niveau": 3,
+    "question": "Vingt minutes après un retournement, la SpO2 chute de 95 à 83 %. Le patient est curarisé, en volume contrôlé à débit constant de 60 L/min. La pression de crête passe de 34 à 48 cmH2O et la pression de plateau de 24 à 25 cmH2O. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "L'augmentation de l'écart entre pression de crête et pression de plateau indique une hausse des résistances.",
+        "v": true,
+        "e": "L'écart passe de 10 à 23 cmH2O pour un débit inchangé de 1 L/s. La résistance passe donc de 10 à 23 cmH2O/L/s. Le problème se situe dans la sonde ou les bronches, pas dans le parenchyme."
+      },
+      {
+        "t": "Une intubation sélective est l'hypothèse la plus probable.",
+        "v": false,
+        "e": "Elle envoie tout le volume courant dans un seul poumon : la compliance chute et la pression de plateau monte nettement. Ici, le plateau est stable. L'intubation sélective reste à vérifier, mais elle n'est pas la première hypothèse."
+      },
+      {
+        "t": "Il faut augmenter la PEP à 16 cmH2O pour corriger l'hypoxémie.",
+        "v": false,
+        "e": "La PEP ne traite pas un obstacle. Elle élèverait encore les pressions et pourrait faire chuter le débit cardiaque. Le traitement est de lever l'obstruction."
+      },
+      {
+        "t": "Le premier geste est de remettre le patient sur le dos avant toute vérification de la sonde.",
+        "v": false,
+        "e": "La sonde se vérifie et s'aspire sur le ventre, en quelques secondes. Le retour sur le dos demande une équipe et du temps. Il se justifie si la cause n'est pas corrigée rapidement, ou en cas d'instabilité majeure."
+      },
+      {
+        "t": "Il faut mettre la FiO2 à 1, vérifier le repère et la plicature de la sonde, puis passer une sonde d'aspiration.",
+        "v": true,
+        "e": "Ces gestes traitent les causes les plus fréquentes : bouchon mobilisé par la position, plicature, déplacement. L'aspiration a aussi une valeur diagnostique : si la sonde d'aspiration bute, l'obstacle est dans la sonde d'intubation."
+      }
+    ],
+    "explication": "En débit constant chez un patient passif, la pression de crête dépend des résistances et de la compliance, la pression de plateau de la compliance et de la PEP totale. Crête élevée et plateau stable signifient obstacle à l'écoulement : bouchon, plicature, morsure ou bronchospasme. Crête et plateau élevés ensemble orientent vers une intubation sélective, un pneumothorax ou une atélectasie. Cette lecture prend quelques secondes et guide le bon geste.",
+    "exemple": "Résistance = (crête − plateau) / débit, avec 60 L/min = 1 L/s. Avant : (34 − 24) / 1 = 10 cmH2O/L/s. Après : (48 − 25) / 1 = 23 cmH2O/L/s. L'aspiration ramène un bouchon épais. La crête revient à 35 cmH2O et la SpO2 à 95 % en deux minutes.",
+    "source": "Cours Décubitus ventral, p. 22, 35-36",
+    "horsCours": false
+  },
+  {
+    "id": "decubitus-ventral-12",
+    "cours": "decubitus-ventral",
+    "theme": "DV vigile",
+    "niveau": 2,
+    "question": "Un patient non intubé, atteint d'une pneumonie à SARS-CoV-2, est hypoxémique sous oxygène à haut débit. Quelles propositions sur le décubitus ventral (DV) vigile sont exactes ?",
+    "propositions": [
+      {
+        "t": "Dans le grand essai groupé de 2021, qui réunit six essais randomisés, le DV vigile a réduit de façon significative la mortalité à J28.",
+        "v": false,
+        "e": "L'effet sur la mortalité n'y était pas significatif : rapport de risque instantané (HR) 0,87, intervalle de confiance à 95 % de 0,68 à 1,11. Une méta-analyse de 2025 (14 essais, 3 019 patients) trouve une mortalité hospitalière plus basse, avec un odds ratio de 0,77 (0,63 à 0,95). Un bénéfice sur la survie est donc possible, mais il reste discuté."
+      },
+      {
+        "t": "Le recours à l'intubation est réduit.",
+        "v": true,
+        "e": "Dans cet essai groupé, le HR était de 0,75, intervalle de confiance à 95 % de 0,62 à 0,91. C'est le bénéfice le mieux établi, avec environ 14 patients à traiter pour éviter une intubation."
+      },
+      {
+        "t": "Les patients intubés après un essai de DV vigile meurent nettement plus que les autres patients intubés.",
+        "v": false,
+        "e": "Les mortalités étaient semblables : 43 % contre 44 %. L'essai de DV vigile ne paraît donc pas nuire, à condition de surveiller le patient et de ne pas retarder une intubation nécessaire."
+      },
+      {
+        "t": "Les preuves sont insuffisantes pour recommander le DV vigile dans les pneumonies d'une autre cause.",
+        "v": true,
+        "e": "Les recommandations européennes de 2023 ne se prononcent pas hors COVID-19, faute d'essais suffisants. Dans le COVID-19, la recommandation est faible, fondée sur un niveau de preuve faible."
+      },
+      {
+        "t": "La durée réellement passée sur le ventre est en général bien plus courte que chez les patients intubés.",
+        "v": true,
+        "e": "La durée médiane était de 5 heures par jour dans l'essai groupé, contre au moins 16 heures d'affilée chez l'intubé. L'inconfort limite la tolérance, d'où l'importance d'un accompagnement régulier."
+      }
+    ],
+    "explication": "Il ne faut pas transposer au patient vigile les preuves obtenues chez l'intubé. Chez l'intubé en SDRA modéré à sévère, le DV réduit la mortalité et la recommandation est forte. Chez le patient vigile atteint du COVID-19, il réduit les intubations. Son effet sur la mortalité reste discuté : non significatif dans le grand essai de 2021, favorable dans une méta-analyse de 2025. La recommandation européenne de 2023 est faible. La surveillance reste la priorité : l'aggravation de l'effort respiratoire ou de l'hypoxémie doit conduire à l'intubation sans délai.",
+    "exemple": "Échec du traitement (intubation ou décès) dans l'essai groupé : 223 patients sur 564 en DV vigile (39,5 %) contre 257 sur 557 en soins standard (46,1 %). Différence = 6,6 points, soit 1 / 0,066 = 15 patients à traiter pour éviter un échec.",
+    "source": "Cours Décubitus ventral, p. 38-46 ; complément : méta-analyse sur données individuelles, JAMA Intern Med 2025 (doi 10.1001/jamainternmed.2025.0011)",
+    "horsCours": false
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "id": "sdra-pep",
+  "ordre": 2,
+  "titre": "Quelle PEP pour ce poumon ?",
+  "theme": "SDRA",
+  "niveau": 2,
+  "horsCours": false,
+  "duree": 20,
+  "resume": "Un homme de 47 ans a un syndrome de détresse respiratoire aiguë (SDRA) sur pancréatite : choisir la PEP au premier jour, puis la rechoisir au neuvième.",
+  "histoire": "**Un homme de 47 ans** (180 cm, 84 kg) est hospitalisé pour une pancréatite aiguë grave. Il est intubé depuis ce matin.\n\n### Antécédents\nLithiase vésiculaire connue. Pas de maladie respiratoire ni cardiaque.\n\n### Histoire\nDouleur abdominale brutale il y a trois jours, avec lipase très élevée. Dyspnée progressive depuis la veille, puis détresse respiratoire malgré l'oxygène à haut débit.\n\n### Examen\n38,3 °C. Pression artérielle moyenne (PAM) 78 mmHg sous noradrénaline 0,15 µg/kg/min. Extrémités chaudes, diurèse conservée. Pression intra-abdominale normale, mesurée par la sonde vésicale. Sédation profonde et curares.\n\n### Imagerie\n- Scanner thoracique : verre dépoli diffus et symétrique. Larges bandes de poumon collabé en arrière, le long du rachis. Pas d'épanchement important.\n- Échocardiographie : fonction des deux ventricules normale.\n\n### Ventilateur\n| Réglage | Valeur |\n|---|---|\n| Mode | volume assisté contrôlé (VAC), débit constant 60 L/min |\n| Volume courant | 450 mL |\n| Fréquence | 26/min |\n| PEP | 5 cmH2O |\n| FiO2 | 100 % |\n\nPressions mesurées : pic 34, plateau 20, PEP totale 6 cmH2O. Stress index 0,70.\n\n### Gaz du sang artériel\npH 7,39 ; PaCO2 40 mmHg ; PaO2 81 mmHg ; SaO2 95 % ; PaO2/FiO2 81 mmHg.",
+  "profil": "sdra-modere",
+  "patient": { "nom": "Homme de 47 ans", "sexe": "H", "age": 47, "taille": 180, "poids": 84, "aere": 0.19, "recrutable": 0.46, "norad": 0.15, "vasoplegie": 0.3, "temp": 38.3 },
+  "reglages": { "mode": "VAC", "vt": 450, "fr": 26, "pep": 5, "fio2": 100, "debit": 60, "pmax": 55 },
+  "etapes": [
+    {
+      "type": "qcm",
+      "question": "Le volume courant est déjà à 6 mL/kg de poids prédit. La pression motrice (ΔP) est à 14 cmH2O et le stress index à 0,70. Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "Ce stress index évoque du poumon qui s'ouvre pendant chaque insufflation.", "v": true, "e": "Sous 0,9, la courbe de pression monte de moins en moins vite : la compliance s'améliore au cours de l'insufflation. C'est la signature d'un recrutement à chaque cycle. Ces zones se referment ensuite à l'expiration, ce qui les lèse." },
+        { "t": "La pression motrice est sous 15 cmH2O, donc la PEP est bien réglée.", "v": false, "e": "Une pression motrice acceptable ne prouve pas que le poumon est ouvert. Ici, elle est flattée par le recrutement qui se produit pendant l'insufflation. La forme de la courbe et l'oxygénation disent que le poumon reste fermé à l'expiration." },
+        { "t": "Le stress index est interprétable ici parce que le débit est constant et le patient passif.", "v": true, "e": "À débit constant, chaque instant apporte le même volume. La pente de la pression traduit alors directement la compliance. Avec un débit décélérant ou un effort du patient, l'indice n'a plus de sens." },
+        { "t": "Avec une FiO2 à 100 %, l'oxygénation est traitée : la PEP devient secondaire.", "v": false, "e": "L'hypoxémie du SDRA vient surtout du shunt : du sang traverse des zones sans air. L'oxygène n'y arrive pas, quelle que soit la FiO2. Il faut rouvrir du poumon." },
+        { "t": "Augmenter la PEP peut faire baisser la pression motrice, à volume courant égal.", "v": true, "e": "Si la PEP garde ouvertes de nouvelles zones, le même volume se répartit dans un poumon plus grand. La compliance monte, donc ΔP = volume courant / compliance baisse. C'est ce qu'on attend d'un poumon recrutable." }
+      ],
+      "explication": "Trois indices suggèrent un poumon **recrutable** : un collapsus postérieur étendu au scanner, un stress index très bas, et une hypoxémie profonde sous FiO2 à 100 %.\n\nAttention au piège de la pression motrice. À 14 cmH2O, elle rassure. Mais le poumon s'ouvre et se ferme à chaque cycle, 26 fois par minute. La pression motrice est une moyenne : elle ne voit pas ce phénomène. Le stress index, lui, le montre."
+    },
+    {
+      "type": "reglage",
+      "titre": "Jour 1 : choisis la PEP",
+      "consigne": "**Trouve un niveau de PEP adapté à ce poumon, puis ajuste la FiO2.** Procède par paliers. À chaque palier, laisse passer du temps, refais les pauses, regarde la forme de la courbe et la pression artérielle.\n\nTu disposes de tous les réglages du ventilateur. Reste toutefois en volume contrôlé à débit constant : sans cela, le stress index ne se mesure plus.",
+      "traitements": [],
+      "objectifs": [
+        { "m": "si", "min": 0.9, "max": 1.1, "label": "Stress index entre 0,9 et 1,1", "poids": 3, "pourquoi": "Sous 0,9, des alvéoles s'ouvrent et se ferment à chaque cycle. Au-dessus de 1,1, le poumon se distend trop en fin d'insufflation. Entre les deux, la compliance reste stable pendant le cycle." },
+        { "m": "dp", "max": 12.5, "label": "Pression motrice abaissée à 12,5 cmH2O ou moins", "poids": 2, "pourquoi": "Elle était à 14. Si elle baisse à volume égal quand la PEP monte, c'est que le poumon aéré a grandi : la PEP recrute." },
+        { "m": "pplat", "max": 30, "label": "Plateau de 30 cmH2O au plus", "poids": 2, "pourquoi": "La PEP s'ajoute à la pression motrice. Trop haute, elle conduit le poumon déjà ouvert vers la surdistension, même si l'oxygénation progresse." },
+        { "m": "spo2", "min": 90, "max": 97.4, "label": "SpO2 entre 90 et 97 %, donc FiO2 réduite", "poids": 2, "pourquoi": "Garder 100 % de FiO2 après avoir recruté expose à l'hyperoxie sans bénéfice. Le recrutement doit servir à baisser la FiO2." },
+        { "m": "pam", "min": 65, "label": "Pression artérielle moyenne d'au moins 65 mmHg", "poids": 2, "pourquoi": "La PEP augmente la pression dans le thorax et freine le retour veineux. Un gain d'oxygénation payé par une chute de la pression artérielle n'en est pas un." },
+        { "m": "paco2", "max": 55, "label": "PaCO2 de 55 mmHg au plus", "poids": 1, "pourquoi": "Baisser fortement le volume pour réduire la pression motrice ferait monter la PaCO2 sans rien dire de la bonne PEP." }
+      ],
+      "solution": { "reglages": { "pep": 14, "fio2": 60 } },
+      "explication": "**Ce qui se passe en montant la PEP de 5 à 14 cmH2O**, à volume égal :\n- le plateau passe de 20 à 26 cmH2O, soit 6 de plus pour 9 de PEP ;\n- la pression motrice **baisse** de 14 à 11 cmH2O ;\n- la compliance passe de 33 à 42 mL/cmH2O ;\n- le stress index revient à 1 ;\n- la pression artérielle moyenne perd quelques mmHg, sans conséquence.\n\nLe plateau monte moins que la PEP : c'est la preuve mécanique d'un recrutement. L'oxygénation suit, et la FiO2 peut descendre à 60 %.\n\n**Alternatives acceptables.** Toute PEP entre 10 et 18 cmH2O convient ici, avec une FiO2 de 50 à 70 %. La PEP « idéale » n'est pas un chiffre unique : c'est une zone où la mécanique est bonne et la circulation préservée.\n\n**Pourquoi pas 8 cmH2O ?** Le stress index reste sous 0,9 : le recrutement cyclique persiste.\n\n**Pourquoi pas 20 cmH2O ou plus ?** La PaO2 monte encore, mais le plateau dépasse 30 et la pression motrice ne baisse plus. Le gain se fait au prix d'une surdistension.\n\n**Et une manœuvre de recrutement ?** Les recommandations déconseillent de la faire de façon systématique. Des paliers de PEP suffisent.\n\n**Et ensuite ?** Le PaO2/FiO2 est passé de 81 à 133 mmHg. S'il reste sous 150 mmHg après ces premières heures d'optimisation, le décubitus ventral est indiqué, même quand la PEP est bien réglée."
+    },
+    {
+      "type": "qcm",
+      "question": "Un collègue a noté les résultats de l'essai de PEP, à volume (450 mL), fréquence et FiO2 (60 %) constants :\n\n| PEP | Plateau | ΔP | Stress index | PaO2 | PAM |\n|---|---|---|---|---|---|\n| 5 | 20 | 13,8 | 0,70 | 62 | 78 |\n| 10 | 23 | 11,7 | 0,91 | 71 | 75 |\n| 14 | 26 | 10,7 | 1,01 | 80 | 72 |\n| 18 | 29 | 10,0 | 1,02 | 90 | 69 |\n| 24 | 36 | 11,1 | 1,11 | 95 | 65 |\n\nQuelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "Il faut choisir 24 cmH2O, puisque la PaO2 y est la plus haute.", "v": false, "e": "À ce palier, le plateau dépasse 30, la pression motrice remonte et le stress index passe au-dessus de 1,1. Le poumon se surdistend. Gagner 5 mmHg de PaO2 par rapport au palier de 18 n'apporte rien d'utile." },
+        { "t": "Entre 5 et 14 cmH2O, la baisse de la pression motrice traduit un recrutement.", "v": true, "e": "Le volume insufflé n'a pas changé. Si ΔP baisse alors que le stress index passe de 0,70 à 1, c'est que le même volume se distribue dans un poumon devenu plus grand." },
+        { "t": "La bonne PEP est toujours, par définition, celle qui donne la pression motrice la plus basse.", "v": false, "e": "Ce raisonnement est trop simple. Une pression motrice basse peut aussi venir d'un recrutement qui se fait pendant l'insufflation, donc d'une PEP trop basse. Il faut lire en même temps la forme de la courbe, le plateau et la circulation." },
+        { "t": "Entre 14 et 18 cmH2O, le gain mécanique est faible.", "v": true, "e": "La pression motrice ne perd que 0,7 cmH2O pour 4 cmH2O de PEP en plus. Le plateau approche de 30 et la pression artérielle baisse. On est sur le plat de la courbe : inutile d'aller plus loin." },
+        { "t": "La hausse de la PaO2 suffit à prouver que la PEP recrute.", "v": false, "e": "La PaO2 peut aussi monter parce que le débit cardiaque baisse, ce qui réduit le shunt. Dans les études au scanner, le lien entre gain de PaO2 et recrutement est réel mais très dispersé." }
+      ],
+      "explication": "La PaO2 monte à chaque palier, du premier au dernier. Elle ne signale donc jamais l'excès de PEP. Si on ne regardait qu'elle, on irait trop loin.\n\nLa mécanique dessine une courbe en U : pression motrice haute quand le poumon est fermé, basse quand il est ouvert, de nouveau haute quand il est surdistendu. La zone utile va ici de 10 à 18 cmH2O.\n\n**Règle pratique** pour garder une PEP haute : l'oxygénation s'améliore, **et** la compliance ne baisse pas, **et** la pression artérielle tient, **et** le plateau reste sous 30 cmH2O.\n\n**Exemple.** De 5 à 14, la PEP monte de 9 et le plateau de 6 : le poumon recrute. De 18 à 24, la PEP monte de 6 et le plateau de 7 : le poumon se surdistend."
+    },
+    {
+      "type": "info",
+      "texte": "### Au neuvième jour\n\nLe patient s'est d'abord amélioré : le PaO2/FiO2 est passé au-dessus de 150 mmHg dès le lendemain, et les curares ont été arrêtés. Puis il a développé une pneumonie acquise sous ventilation. Depuis hier, il a fallu reprendre une sédation profonde et des curares. Noradrénaline 0,25 µg/kg/min.\n\n**Nouveau scanner.** Les bandes de collapsus postérieur ont disparu. Il persiste des condensations denses des deux lobes inférieurs, qui ne changent pas entre l'inspiration et l'expiration. Les régions antérieures sont bien aérées.\n\n**Cette nuit**, la PEP a été montée de 10 à 16 cmH2O « parce qu'il avait bien répondu la première fois ». Volume 450 mL, 26/min, FiO2 60 %, inchangés.\n\n| | PEP 10 (hier soir) | PEP 16 (ce matin) |\n|---|---|---|\n| Plateau (cmH2O) | 25 | 34 |\n| PEP totale (cmH2O) | 11 | 17 |\n| Stress index | 1,00 | 1,18 |\n| PaO2 (mmHg) | 62 | 70 |\n| PaCO2 (mmHg) | 40 | 59 |\n| pH | 7,39 | 7,26 |\n| PAM (mmHg) | 67 | 62 |\n| Saturation veineuse en oxygène, SvO2 (%) | 54 | 49 |"
+    },
+    {
+      "type": "qcm",
+      "question": "Comment comprends-tu ce qui s'est passé cette nuit ? Quelles sont les propositions exactes ?",
+      "propositions": [
+        { "t": "La PaO2 a augmenté : la montée de PEP est donc un succès partiel, à conserver.", "v": false, "e": "Le gain est de 8 mmHg. En face, la pression motrice, la PaCO2, le pH et la pression artérielle se sont tous dégradés. Juger la PEP sur la seule PaO2 conduit ici à garder un réglage nocif." },
+        { "t": "La pression motrice est passée d'environ 14 à 17 cmH2O : le poumon aéré est surdistendu.", "v": true, "e": "25 - 11 = 14, puis 34 - 17 = 17 cmH2O pour le même volume. La compliance a baissé. Le stress index à 1,18 confirme qu'elle se dégrade au cours même de l'insufflation." },
+        { "t": "La hausse de la PaCO2 à ventilation minute constante traduit une augmentation de l'espace mort.", "v": true, "e": "Les alvéoles trop distendues compriment leurs capillaires. Elles sont ventilées mais peu perfusées. La baisse du débit cardiaque aggrave encore ce phénomène." },
+        { "t": "Il faut d'abord remplir le patient pour garder cette PEP.", "v": false, "e": "Le remplissage traiterait la conséquence, pas la cause. La baisse de pression vient de la PEP, qui gêne le retour veineux et le ventricule droit. Il ajouterait aussi de l'eau à un poumon déjà lésé." },
+        { "t": "Le transport d'oxygène a pu diminuer alors que la PaO2 augmentait.", "v": true, "e": "Le transport dépend du débit cardiaque autant que du contenu en oxygène. La SvO2 passe de 54 à 49 % : les tissus extraient davantage parce qu'ils reçoivent moins." }
+      ],
+      "explication": "Même patient, même manœuvre, résultat opposé. Au premier jour, les bases étaient **collabées** : la pression pouvait les rouvrir. Au neuvième jour, elles sont **condensées**, remplies d'exsudat : la pression ne les ouvre plus. Elle se reporte alors sur les régions antérieures, déjà ouvertes, et les surdistend.\n\nLe plateau a monté de 9 cmH2O pour 6 cmH2O de PEP. C'est l'image inverse du premier jour."
+    },
+    {
+      "type": "reglage",
+      "titre": "Jour 9 : rechoisis la PEP",
+      "consigne": "Tu reprends le patient avec les réglages de la nuit. **Adapte la ventilation à ce poumon.** Tu peux aussi modifier la noradrénaline et la volémie (onglet Traitements) si tu le juges utile.\n\nReste en volume contrôlé à débit constant. Refais les pauses et les gaz du sang avant de valider.",
+      "depart": {
+        "patient": { "aere": 0.32, "recrutable": 0.05, "norad": 0.25, "vasoplegie": 0.35, "temp": 37.8, "volemie": -0.5 },
+        "reglages": { "vt": 450, "fr": 26, "pep": 16, "fio2": 60, "pmax": 55 }
+      },
+      "traitements": ["norad", "volemie"],
+      "objectifs": [
+        { "m": "dp", "max": 14.9, "label": "Pression motrice inférieure à 15 cmH2O", "poids": 3, "pourquoi": "À volume égal, elle est montée de 14 à 17 cmH2O avec la PEP. La faire redescendre, c'est sortir de la zone de surdistension." },
+        { "m": "si", "min": 0.9, "max": 1.1, "label": "Stress index entre 0,9 et 1,1", "poids": 2, "pourquoi": "Au-dessus de 1,1, la compliance se dégrade pendant l'insufflation. C'est le signe direct d'une surdistension à chaque cycle." },
+        { "m": "pep", "min": 5, "max": 12, "label": "PEP redescendue entre 5 et 12 cmH2O", "poids": 3, "pourquoi": "Quand rien ne se recrute, une PEP haute ne fait que distendre le poumon déjà ouvert. Il faut garder une PEP d'au moins 5 cmH2O pour éviter le dérecrutement." },
+        { "m": "pam", "min": 65, "label": "Pression artérielle moyenne d'au moins 65 mmHg", "poids": 2, "pourquoi": "Baisser la PEP rétablit le retour veineux et soulage le ventricule droit. Augmenter seulement la noradrénaline masquerait le problème." },
+        { "m": "spo2", "min": 88, "max": 96, "label": "SpO2 entre 88 et 96 %", "poids": 1, "pourquoi": "On accepte une oxygénation un peu plus basse en échange d'une bien meilleure mécanique. La PaO2 ne perd que quelques mmHg." },
+        { "m": "paco2", "max": 55, "label": "PaCO2 de 55 mmHg au plus", "poids": 2, "pourquoi": "Sans toucher à la ventilation minute, la PaCO2 redescend de 59 à 40 mmHg quand l'espace mort diminue. C'est une bonne confirmation du diagnostic. Si tu as aussi réduit le volume courant, elle remonte un peu : autour de 50 mmHg, c'est acceptable." }
+      ],
+      "solution": { "reglages": { "pep": 10 } },
+      "explication": "Un seul geste corrige tout : **baisser la PEP**. À 10 cmH2O, le plateau revient à 25, la pression motrice à 14 et le stress index à 1. La PaCO2 passe de 59 à 40 mmHg sans changer la fréquence. La pression artérielle remonte sans augmenter la noradrénaline. La PaO2 ne perd que 8 mmHg.\n\n**Alternatives acceptables.** Toute PEP de 5 à 12 cmH2O. On peut y associer une baisse du volume courant, jusqu'à 380 mL (5 mL/kg de poids prédit).\n\n**Garder 16 cmH2O en réduisant le volume à 4,5 mL/kg ?** La pression motrice et le stress index se corrigent. Mais la PaCO2 reste proche de 57 mmHg malgré une fréquence à 32/min, et la PEP n'apporte toujours rien, puisque rien ne se recrute.\n\n**Remplir ou augmenter la noradrénaline ?** La pression artérielle peut remonter, mais la surdistension continue.\n\n**Que faire pour l'oxygénation ?** Le PaO2/FiO2 est autour de 105 mmHg malgré des réglages optimisés. La réponse n'est pas une PEP plus haute : c'est de discuter le décubitus ventral, indiqué sous 150 mmHg.\n\n| Montée de PEP | Jour 1 (recrutable) | Jour 9 (peu recrutable) |\n|---|---|---|\n| Plateau | monte moins que la PEP | monte plus que la PEP |\n| Pression motrice | baisse | augmente |\n| Stress index | revient vers 1 | dépasse 1,1 |\n| PaCO2 | stable | augmente |\n| Pression artérielle moyenne | baisse de 78 à 72 mmHg | baisse de 67 à 62 mmHg |\n| PaO2 | augmente | augmente un peu |"
+    }
+  ],
+  "synthese": "- **La PaO2 seule ne dit pas si la PEP est bonne.** Dans ce cas, elle augmentait que la PEP soit utile ou nocive.\n- **Poumon recrutable** : quand la PEP monte à volume égal, le plateau monte moins que la PEP, la pression motrice baisse, le stress index revient entre 0,9 et 1,1.\n- **Poumon peu recrutable** : la pression motrice et la PaCO2 montent, le stress index dépasse 1,1, la pression artérielle baisse. Il faut redescendre la PEP.\n- **Ne pas choisir la PEP sur la pression motrice la plus basse uniquement** : la lire avec la forme de la courbe, le plateau et la circulation.\n- **Le stress index** n'a de sens qu'à débit constant chez un patient passif.\n- **La recrutabilité change avec le temps.** Un essai de PEP est à refaire au moins une fois par jour, et à chaque aggravation.\n- **Si le PaO2/FiO2 reste sous 150 mmHg** avec une PEP adaptée, passer au décubitus ventral plutôt que d'augmenter encore la PEP.",
+  "source": "Cours Déterminants du VILI, p. 13, 19, 23-24, 35-38, 42-46 ; Cours Échanges gazeux, p. 13-14, 18-23 ; Cours Décubitus ventral, p. 8-9 ; Cours VT et FR dans le SDRA, p. 24, 28. Compléments vérifiés sur PubMed : recommandations françaises, Papazian et al., Ann Intensive Care 2019;9:69 (doi 10.1186/s13613-019-0540-9) ; recommandations européennes, Grasselli et al., Intensive Care Med 2023;49:727-759 (doi 10.1007/s00134-023-07050-7) ; décubitus ventral, Guérin et al., N Engl J Med 2013;368:2159-2168 (doi 10.1056/NEJMoa1214103)"
+}

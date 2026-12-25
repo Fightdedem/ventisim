@@ -1,0 +1,420 @@
+[
+  {
+    "id": "long-terme-01",
+    "cours": "long-terme",
+    "theme": "Mortalité tardive",
+    "niveau": 3,
+    "question": "Dans une cohorte de patients atteints de SDRA, 24 % décèdent à l'hôpital. Parmi ceux qui sortent vivants, 22 % décèdent dans l'année. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "La mortalité totale à un an est de 46 %.",
+        "v": false,
+        "e": "On ne peut pas additionner les deux pourcentages, car ils n'ont pas le même dénominateur. Les 22 % s'appliquent aux seuls survivants, soit 76 % de la cohorte."
+      },
+      {
+        "t": "La mortalité totale à un an est d'environ 41 %.",
+        "v": true,
+        "e": "La probabilité d'être vivant à un an est de 0,76 × 0,78 = 0,59. La mortalité est donc de 1 − 0,59 = 0,41, soit 41 %."
+      },
+      {
+        "t": "Environ 4 décès sur 10 surviennent après la sortie de l'hôpital.",
+        "v": true,
+        "e": "Pour 100 patients, 24 décès ont lieu à l'hôpital et 0,22 × 76 = 17 après la sortie. La part tardive est de 17 / 41, soit 41 %. La mortalité hospitalière sous-estime donc le poids de la maladie."
+      },
+      {
+        "t": "Chez les survivants, la gravité initiale du SDRA est le principal déterminant du décès tardif.",
+        "v": false,
+        "e": "La mortalité tardive dépend surtout de l'âge et des comorbidités : cancer, hémopathie maligne, infection par le VIH, insuffisance rénale chronique. Le PaO2/FiO2 initial n'est pas un facteur indépendant dans cette population."
+      },
+      {
+        "t": "La première cause de décès dans l'année qui suit est le cancer, avant l'insuffisance respiratoire.",
+        "v": true,
+        "e": "Le cancer explique environ un tiers des décès tardifs, et les causes respiratoires une minorité. Le SDRA révèle souvent un terrain fragile dont le pronostic propre domine ensuite."
+      }
+    ],
+    "explication": "La sortie de l'hôpital n'est pas la fin du risque : environ un survivant sur cinq décède dans l'année. Le pronostic change alors de déterminants. À la phase aiguë, le poumon et les défaillances d'organes dominent. Ensuite, ce sont l'âge et les maladies associées. Le lieu de sortie renseigne aussi : la survie est meilleure après un retour à domicile ou un séjour en rééducation qu'après une admission en maison de retraite médicalisée.",
+    "exemple": "Pour 1 000 patients : 240 décès à l'hôpital et 760 sortants. Parmi eux, 0,22 × 760 = 167 décès dans l'année. Total = 407 décès, soit 40,7 %. Part des décès tardifs = 167 / 407 = 41 %.",
+    "source": "Cours SDRA à long terme, p. 05-09, 39",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-02",
+    "cours": "long-terme",
+    "theme": "Fonction respiratoire",
+    "niveau": 1,
+    "question": "Quelle est l'évolution habituelle de la fonction respiratoire dans l'année qui suit un SDRA ?",
+    "propositions": [
+      {
+        "t": "La capacité de diffusion du CO (DLCO) est le paramètre qui reste le plus abaissé à un an.",
+        "v": true,
+        "e": "Sa médiane était de 72 % de la valeur théorique à 12 mois dans une cohorte de référence, contre 85 % pour la capacité vitale forcée. La membrane alvéolocapillaire et le lit capillaire récupèrent plus lentement que les volumes."
+      },
+      {
+        "t": "La majorité des survivants garde un syndrome restrictif sévère.",
+        "v": false,
+        "e": "La capacité pulmonaire totale médiane atteint 95 % de la théorique à un an. Les formes sévères existent, mais elles concernent une minorité de patients."
+      },
+      {
+        "t": "La capacité pulmonaire totale est le plus souvent proche de la normale à un an.",
+        "v": true,
+        "e": "La médiane passe de 92 % à 3 mois à 95 % à 12 mois. La perte de volume initiale est donc en grande partie réversible."
+      },
+      {
+        "t": "L'essentiel de la récupération se fait pendant la première année.",
+        "v": true,
+        "e": "Capacité vitale, volume expiratoire maximal par seconde (VEMS) et DLCO progressent surtout entre 3 et 12 mois. Une amélioration plus tardive reste possible, y compris chez des patients très atteints."
+      },
+      {
+        "t": "La plupart des patients ont besoin d'une oxygénothérapie de longue durée à un an.",
+        "v": false,
+        "e": "C'est l'exception. Une hypoxémie persistante au repos doit faire rechercher une complication : fibrose étendue, hypertension pulmonaire, maladie thromboembolique, atteinte diaphragmatique."
+      }
+    ],
+    "explication": "Le poumon récupère mieux qu'on ne le craint. À un an, les volumes sont normaux ou peu réduits et la diffusion reste légèrement à modérément abaissée. Ce profil explique qu'une simple spirométrie puisse paraître rassurante chez un patient gêné : il faut mesurer la DLCO et tester l'effort. Une évolution moins favorable que ce schéma impose de chercher une séquelle particulière.",
+    "exemple": "Bilan à 12 mois : capacité vitale 86 %, capacité pulmonaire totale 94 %, DLCO 70 %. Ce résultat correspond au profil habituel. À l'inverse, une capacité vitale à 45 % à un an sort du cadre attendu et conduit à un scanner, une échocardiographie et une évaluation du diaphragme.",
+    "source": "Cours SDRA à long terme, p. 12, 14, 39",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-03",
+    "cours": "long-terme",
+    "theme": "Intolérance à l'effort",
+    "niveau": 2,
+    "question": "Un an après un SDRA, un patient de 46 ans reste limité dans la montée des escaliers. Capacité pulmonaire totale 95 %, capacité de diffusion du CO (DLCO) 74 %, distance au test de marche de 6 minutes 66 % de la théorique, SpO2 stable à l'effort. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "La limitation est probablement surtout d'origine extrarespiratoire.",
+        "v": true,
+        "e": "L'atteinte respiratoire est modeste et la SpO2 ne baisse pas. La faiblesse musculaire et le déconditionnement expliquent mieux une réduction d'un tiers de la distance de marche."
+      },
+      {
+        "t": "Un test de marche anormal prouve une fibrose pulmonaire évolutive.",
+        "v": false,
+        "e": "Le test de marche est global : il dépend du cœur, des poumons, des muscles, des articulations, de la douleur et de la motivation. Il ne désigne pas l'organe en cause."
+      },
+      {
+        "t": "Il faut rechercher une neuromyopathie, une dénutrition, des raideurs articulaires et des douleurs.",
+        "v": true,
+        "e": "Ces atteintes sont fréquentes et accessibles à un traitement. Les patients perdent en moyenne près d'un cinquième de leur poids pendant la réanimation, surtout du muscle."
+      },
+      {
+        "t": "L'âge de ce patient rend une séquelle physique durable improbable.",
+        "v": false,
+        "e": "Les sujets jeunes ne sont pas épargnés. Dans la cohorte de référence, l'âge médian était de 45 ans et la dimension physique de la qualité de vie restait abaissée des années après."
+      },
+      {
+        "t": "Un programme de réentraînement à l'effort est logique, même si le bénéfice des filières dédiées reste à démontrer.",
+        "v": true,
+        "e": "La cause principale est musculaire, donc la rééducation vise la bonne cible. Les preuves sur l'organisation de filières spécifiques après la réanimation sont encore insuffisantes."
+      }
+    ],
+    "explication": "Après un SDRA, l'intolérance à l'effort est disproportionnée par rapport aux épreuves fonctionnelles respiratoires. La cause est surtout périphérique : fonte musculaire, neuromyopathie de réanimation, raideurs, douleurs, anémie, désadaptation à l'effort. Répéter les explorations respiratoires ne suffit pas. L'examen doit tester la force, l'état nutritionnel et les articulations. Les patients qui ont eu une neuromyopathie récupèrent moins bien jusqu'à deux ans.",
+    "exemple": "Distance théorique 640 m, distance parcourue 422 m : 422 / 640 = 66 %. La force de préhension est à 60 % de la théorique et le patient pèse 9 kg de moins qu'avant. Le programme associe renforcement musculaire, endurance et apports protéiques.",
+    "source": "Cours SDRA à long terme, p. 11-12, 23-26, 39",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-04",
+    "cours": "long-terme",
+    "theme": "Imagerie tardive",
+    "niveau": 2,
+    "question": "Quatre mois après un SDRA, un scanner thoracique montre du verre dépoli et des réticulations. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Ces lésions prédominent en général dans les régions postérieures, là où se trouvaient les condensations de la phase aiguë.",
+        "v": false,
+        "e": "Les séquelles prédominent au contraire dans les régions antérieures. Le poumon postérieur, condensé à la phase aiguë, a été moins exposé à la surdistension."
+      },
+      {
+        "t": "Leur topographie suggère un rôle de la ventilation mécanique dans les zones restées aérées.",
+        "v": true,
+        "e": "Les régions non déclives ont reçu l'essentiel du volume courant, de la pression et de l'oxygène. Cette distribution soutient l'hypothèse de lésions induites par la ventilation, sans la prouver à elle seule."
+      },
+      {
+        "t": "Elles peuvent s'améliorer pendant la première année.",
+        "v": true,
+        "e": "Le terme « d'allure fibreuse » décrit une image, pas une fibrose définitive. Une partie du verre dépoli et des réticulations régresse, ce qui justifie de contrôler le scanner à distance."
+      },
+      {
+        "t": "La présence de réticulations à quatre mois signe une fibrose irréversible.",
+        "v": false,
+        "e": "À ce stade, l'image ne permet pas de conclure. On s'appuie sur l'évolution des images et de la capacité de diffusion du CO (DLCO) pendant plusieurs mois avant de parler de fibrose constituée."
+      },
+      {
+        "t": "La fibrose est la seule cause de séquelle respiratoire sévère après un SDRA.",
+        "v": false,
+        "e": "D'autres causes existent : sténose trachéale, paralysie phrénique, hypertension pulmonaire, pneumatocèles, fistule bronchopleurale. Certaines ont un traitement spécifique."
+      }
+    ],
+    "explication": "L'imagerie est souvent plus anormale que la fonction. Les anomalies résiduelles siègent surtout en avant, ce qui rappelle que le poumon aéré est aussi celui que le ventilateur agresse. La plupart s'atténuent pendant la première année. Le scanner doit être interprété avec la clinique, la DLCO et l'évolution. Si la gêne est importante alors que les images sont discrètes, il faut chercher une autre cause.",
+    "exemple": "Scanner à 4 mois : réticulations antérieures bilatérales, quelques bronchectasies de traction, DLCO 58 %. À 12 mois : nette régression du verre dépoli, DLCO 71 %. L'évolution parallèle des images et de la diffusion plaide contre une fibrose progressive.",
+    "source": "Cours SDRA à long terme, p. 13-20, 42",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-05",
+    "cours": "long-terme",
+    "theme": "Complication trachéale",
+    "niveau": 3,
+    "question": "Une femme de 72 ans a été ventilée 5 semaines pour un SDRA, avec un sevrage difficile et une trachéotomie. Trois mois après, elle a une dyspnée d'effort croissante et un bruit aigu à l'inspiration et à l'expiration. La courbe débit-volume montre un plateau sur les deux phases. Le scanner du parenchyme est presque normal. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Le diagnostic à évoquer en premier est une sténose trachéale.",
+        "v": true,
+        "e": "Un plateau inspiratoire et expiratoire traduit un obstacle fixe des grosses voies aériennes. L'intubation prolongée puis la trachéotomie en sont les causes habituelles après une réanimation."
+      },
+      {
+        "t": "Un essai de plusieurs mois de corticoïdes inhalés est la première étape raisonnable.",
+        "v": false,
+        "e": "Il retarderait le diagnostic d'un obstacle mécanique, qui peut s'aggraver jusqu'à l'asphyxie. Un stridor après intubation doit être exploré rapidement."
+      },
+      {
+        "t": "Des volumes pulmonaires normaux éliminent une complication de la ventilation.",
+        "v": false,
+        "e": "La sténose trachéale limite les débits, pas les volumes. La capacité pulmonaire totale et la capacité de diffusion du CO peuvent être normales alors que l'obstacle est serré."
+      },
+      {
+        "t": "Une endoscopie bronchique et un scanner centré sur la trachée doivent être demandés sans délai.",
+        "v": true,
+        "e": "Ils confirment l'obstacle et précisent son siège, sa longueur et son degré. Ces éléments guident le choix entre dilatation, prothèse et chirurgie. L'examen se fait dans un centre capable de traiter une obstruction."
+      },
+      {
+        "t": "La courbe débit-volume est plus informative que le seul rapport VEMS/CVF (volume expiratoire maximal par seconde sur capacité vitale forcée) dans cette situation.",
+        "v": true,
+        "e": "L'aspect en plateau localise l'obstacle sur les grosses voies aériennes. Le rapport VEMS/CVF peut être peu modifié ou faire croire, à tort, à une maladie bronchique."
+      }
+    ],
+    "explication": "Toute dyspnée qui s'aggrave dans les mois suivant une intubation doit faire penser à la trachée. La cicatrisation d'une lésion du ballonnet ou de l'orifice de trachéotomie se fait en quelques semaines à quelques mois, d'où l'intervalle libre. Un plateau sur les deux phases évoque un obstacle fixe. Un plateau seulement inspiratoire évoque un obstacle variable extrathoracique, par exemple laryngé. Un scanner du parenchyme rassurant ne doit pas clore l'enquête.",
+    "exemple": "Pour un écoulement laminaire, la résistance varie comme l'inverse du rayon à la puissance 4. Si le diamètre trachéal passe de 16 à 8 mm, la résistance est multipliée par 2 puissance 4, soit 16. En régime turbulent, l'effet est encore plus grand. Cela explique une dyspnée d'effort qui apparaît tard, puis s'aggrave vite.",
+    "source": "Cours SDRA à long terme, p. 20 ; courbe débit-volume et résistance : compléments hors cours",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-06",
+    "cours": "long-terme",
+    "theme": "Atteinte diaphragmatique",
+    "niveau": 3,
+    "question": "Quatre mois après un SDRA traité par plusieurs séances de décubitus ventral, un homme de 58 ans ne peut pas dormir à plat. Sa capacité vitale est de 1,80 L assis et de 1,20 L couché. PaCO2 51 mmHg. Il a aussi une faiblesse de l'épaule droite. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Le décubitus ventral est la cause certaine de cette atteinte.",
+        "v": false,
+        "e": "Son rôle a été évoqué, par étirement ou compression nerveuse, mais il n'est pas établi. D'autres causes sont possibles : neuropathie de réanimation, atteinte virale ou inflammatoire, lésion lors d'un abord vasculaire du cou."
+      },
+      {
+        "t": "L'oxygénothérapie nocturne seule est le traitement adapté.",
+        "v": false,
+        "e": "Le problème est une hypoventilation. L'oxygène seul corrige la SpO2, masque la gravité et peut aggraver l'hypercapnie. Le traitement est une ventilation non invasive nocturne, avec de l'oxygène si nécessaire."
+      },
+      {
+        "t": "Le tableau évoque une paralysie phrénique bilatérale.",
+        "v": true,
+        "e": "Orthopnée, hypercapnie et chute de la capacité vitale en position couchée sont très évocatrices. Couché, l'abdomen repousse un diaphragme qui ne peut plus se contracter."
+      },
+      {
+        "t": "Une exploration électrophysiologique des nerfs phréniques et des racines cervicales est utile.",
+        "v": true,
+        "e": "Elle confirme l'atteinte phrénique et cherche une lésion des racines C5 et C6, suggérée par la faiblesse de l'épaule. L'échographie du diaphragme complète le bilan."
+      },
+      {
+        "t": "Une amélioration peut survenir au-delà de six mois.",
+        "v": true,
+        "e": "La régénération nerveuse est lente. Dans le cas présenté au cours, la capacité vitale et la distance de marche ont nettement progressé entre 9 et 15 mois. Il faut donc refaire le bilan avant de conclure à une séquelle définitive."
+      }
+    ],
+    "explication": "Une capacité vitale basse après un SDRA n'est pas toujours une fibrose. La mesurer assis puis couché est un test simple. Une baisse supérieure à 25 % environ en position couchée oriente vers un diaphragme paralysé ou très faible. Le diagnostic change le traitement : ventilation non invasive nocturne plutôt qu'oxygène seul, et suivi prolongé, car la récupération peut être tardive.",
+    "exemple": "Chute de la capacité vitale = (1,80 − 1,20) / 1,80 = 33 %. Chez le sujet sain, elle reste en général inférieure à 10 %. Une chute de 33 % avec une PaCO2 à 51 mmHg justifie une exploration du diaphragme et la mise en route d'une ventilation non invasive nocturne.",
+    "source": "Cours SDRA à long terme, p. 18-19 ; épreuve assis-couché : complément hors cours",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-07",
+    "cours": "long-terme",
+    "theme": "Réglages et devenir tardif",
+    "niveau": 2,
+    "question": "Que sait-on du lien entre la ventilation à la phase aiguë du SDRA et le devenir respiratoire tardif ?",
+    "propositions": [
+      {
+        "t": "Une pression motrice supérieure à 13 cmH2O a été associée à de moins bons résultats respiratoires tardifs.",
+        "v": true,
+        "e": "L'association portait sur la capacité vitale, le scanner et la qualité de vie. Pour la capacité vitale, elle persistait après ajustement sur la compliance. L'étude est observationnelle et petite (22 survivants), et 13 cmH2O y était simplement la médiane : ce n'est pas un seuil de sécurité validé."
+      },
+      {
+        "t": "Le petit volume courant est inutile, puisque les fonctions respiratoires tardives sont semblables quel que soit le volume courant.",
+        "v": false,
+        "e": "Les études qui comparent les séquelles ne portent que sur les survivants. Le bénéfice démontré du petit volume courant est la baisse de la mortalité, et il suffit à le justifier."
+      },
+      {
+        "t": "Les patients traités par décubitus ventral ont plus de séquelles respiratoires que les autres.",
+        "v": false,
+        "e": "Aucune différence n'a été montrée entre décubitus ventral et dorsal. L'effectif réévalué à un an était petit, donc une différence modeste ne peut pas être exclue."
+      },
+      {
+        "t": "La pression de plateau est corrélée aux anomalies fonctionnelles et scannographiques à six mois.",
+        "v": true,
+        "e": "Une pression de plateau plus haute accompagne des scores scannographiques et fonctionnels moins bons. Elle peut refléter à la fois l'agression mécanique et la gravité initiale du poumon."
+      },
+      {
+        "t": "Ces données prouvent qu'une baisse de la pression motrice réduit la fibrose.",
+        "v": false,
+        "e": "Une association ne prouve pas une causalité. Les patients dont la pression motrice est haute ont aussi un poumon plus atteint. Limiter la pression motrice reste raisonnable, sans promettre un effet démontré sur les séquelles."
+      }
+    ],
+    "explication": "Deux types de preuves se complètent. Les essais randomisés montrent que la ventilation protectrice et le décubitus ventral améliorent la survie. Les études de suivi suggèrent que les pressions élevées laissent plus de séquelles, sans pouvoir l'affirmer. Il faut aussi penser au biais des survivants : une stratégie qui sauve des patients très graves peut sembler neutre sur les séquelles, alors qu'elle est bénéfique.",
+    "exemple": "VT 420 mL, plateau 26 cmH2O, PEP totale 10 cmH2O. Pression motrice = 16 cmH2O, compliance = 420 / 16 = 26 mL/cmH2O. Pour une pression motrice de 13 cmH2O à compliance constante, le volume courant devient 26,25 × 13 = 341 mL. On vérifie ensuite le pH et la PaCO2.",
+    "source": "Cours SDRA à long terme, p. 43",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-08",
+    "cours": "long-terme",
+    "theme": "Syndrome post-réanimation",
+    "niveau": 1,
+    "question": "Quelles propositions décrivent correctement le syndrome post-réanimation (PICS) après un SDRA ?",
+    "propositions": [
+      {
+        "t": "Il associe des atteintes physiques, cognitives et psychiques, isolées ou combinées.",
+        "v": true,
+        "e": "Ces trois domaines doivent être examinés un par un en consultation. Un patient qui marche bien peut avoir des troubles de la mémoire ou un stress post-traumatique non exprimés."
+      },
+      {
+        "t": "Il concerne aussi les sujets jeunes.",
+        "v": true,
+        "e": "L'âge et les comorbidités aggravent les séquelles, mais les patients jeunes gardent eux aussi une altération durable de la dimension physique de la qualité de vie."
+      },
+      {
+        "t": "Il est propre au SDRA et ne s'observe pas après une autre maladie de réanimation.",
+        "v": false,
+        "e": "La qualité de vie est altérée de façon semblable chez les autres survivants de réanimation. Les causes communes sont l'immobilité, l'inflammation, la sédation et la durée de séjour."
+      },
+      {
+        "t": "Après un SDRA lié au COVID-19 et ventilé, il touche plus de la moitié des patients évalués.",
+        "v": true,
+        "e": "Les fréquences étaient de 56 % et de 75 % dans deux cohortes. L'écart vient des tests, des seuils et du délai d'évaluation, qui diffèrent d'une étude à l'autre."
+      },
+      {
+        "t": "L'entourage peut lui aussi présenter des troubles psychiques.",
+        "v": true,
+        "e": "Anxiété, dépression et stress post-traumatique touchent aussi les proches aidants. L'information pendant le séjour et l'écoute en consultation font partie du suivi."
+      }
+    ],
+    "explication": "Le PICS désigne les atteintes nouvelles ou aggravées qui persistent après une réanimation. Il faut le chercher de façon structurée : force et autonomie, attention et mémoire, anxiété, dépression et stress post-traumatique. Dans une cohorte de patients ventilés pour COVID-19, une ventilation de plus de 14 jours, l'usage du midazolam et les infections acquises en réanimation y étaient associés. Ces associations ne prouvent pas une causalité, mais elles suggèrent où agir dès la phase aiguë.",
+    "exemple": "Consultation à 3 mois. Force correcte et autonomie complète, mais MoCA (Montreal Cognitive Assessment, test cognitif court) à 22 sur 30 et score d'anxiété à 12 sur 21 à l'échelle HADS (Hospital Anxiety and Depression Scale). Les seuils utilisés sont inférieur à 26 et supérieur à 7. Le patient a un PICS cognitif et psychique, qu'un simple examen physique aurait manqué.",
+    "source": "Cours SDRA à long terme, p. 22, 25, 30-32, 44",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-09",
+    "cours": "long-terme",
+    "theme": "Troubles cognitifs et psychiques",
+    "niveau": 2,
+    "question": "Tu organises le dépistage des troubles cognitifs et psychiques après un SDRA. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Des tests plus complets que le MMSE (Mini-Mental State Examination) détectent davantage de troubles cognitifs.",
+        "v": true,
+        "e": "Chez des survivants de réanimation évalués à 12 mois, la fréquence des troubles était d'environ 18 % avec le MMSE et de plus de 40 % avec des batteries complètes. Le MMSE explore mal l'attention et les fonctions exécutives, les plus touchées ici."
+      },
+      {
+        "t": "Un MMSE normal à la sortie permet d'arrêter la surveillance cognitive.",
+        "v": false,
+        "e": "Il manque une grande partie des atteintes. Il faut interroger le patient et ses proches sur la concentration, la mémoire et l'organisation, puis utiliser un test plus sensible."
+      },
+      {
+        "t": "Les troubles cognitifs disparaissent chez presque tous les patients avant un an.",
+        "v": false,
+        "e": "Ils s'améliorent surtout pendant les premiers mois, puis persistent chez une part importante des patients à un an et au-delà. Leur retentissement sur le travail peut être majeur."
+      },
+      {
+        "t": "Dans une cohorte de patients ventilés pour COVID-19, la curarisation était le principal facteur associé au syndrome post-réanimation.",
+        "v": false,
+        "e": "Les curares n'étaient pas associés de façon significative, ni les corticoïdes. Les facteurs retrouvés étaient une ventilation de plus de 14 jours, le midazolam et l'infection acquise en réanimation."
+      },
+      {
+        "t": "Anxiété, dépression et stress post-traumatique restent fréquents un an après.",
+        "v": true,
+        "e": "Selon les études, l'anxiété touche de 25 à 70 % des patients, la dépression de 25 à 35 % et le stress post-traumatique jusqu'à 45 %. Ils se dépistent avec des questionnaires simples et peuvent durer des années."
+      }
+    ],
+    "explication": "Un trouble cognitif après réanimation porte surtout sur l'attention, la mémoire et les fonctions exécutives. Il passe inaperçu dans une conversation courte. Le dépistage doit donc utiliser un outil adapté et être répété. Les troubles psychiques et cognitifs se renforcent : une dépression aggrave les plaintes de mémoire. À la phase aiguë, une sédation légère, la limitation des benzodiazépines et une mobilisation précoce sont les leviers les plus accessibles.",
+    "exemple": "Pour 100 survivants évalués à un an, le MMSE signale environ 18 patients et une batterie complète environ 43. Environ 25 patients gênés seraient donc rassurés à tort si l'on utilisait seulement le MMSE. C'est un ordre de grandeur, car les deux taux viennent d'études différentes.",
+    "source": "Cours SDRA à long terme, p. 30, 32, 36-38",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-10",
+    "cours": "long-terme",
+    "theme": "Complication biliaire",
+    "niveau": 2,
+    "question": "Un patient sort d'un SDRA très prolongé, avec état de choc et fortes doses de vasopresseurs. Depuis plusieurs semaines, la gamma-glutamyl-transférase (GGT) et les phosphatases alcalines augmentent régulièrement, et un ictère apparaît. L'échographie ne montre pas de calcul. Quelles propositions sont exactes ?",
+    "propositions": [
+      {
+        "t": "Une cholangite ischémique après réanimation doit être évoquée.",
+        "v": true,
+        "e": "Les voies biliaires ne sont irriguées que par l'artère hépatique. Le choc, l'hypoxémie et les vasopresseurs peuvent les léser, puis entraîner des sténoses et une cholestase progressive."
+      },
+      {
+        "t": "La cholestase s'explique forcément par la nutrition parentérale et ne demande pas d'exploration.",
+        "v": false,
+        "e": "La nutrition parentérale et les médicaments sont des causes possibles. Mais une cholestase qui progresse après l'arrêt de ces facteurs, avec un ictère, impose une imagerie des voies biliaires."
+      },
+      {
+        "t": "Une hépatite ischémique est plus probable à ce stade.",
+        "v": false,
+        "e": "L'hépatite ischémique donne une cytolyse massive dans les 24 à 72 heures qui suivent le choc, puis régresse en quelques jours. Ici, la cholestase s'installe sur plusieurs semaines."
+      },
+      {
+        "t": "Une IRM des voies biliaires est l'examen non invasif adapté.",
+        "v": true,
+        "e": "Elle montre les sténoses et les irrégularités des voies biliaires intrahépatiques. Une endoscopie biliaire peut être nécessaire ensuite, pour prouver la lésion et évacuer des moules biliaires."
+      },
+      {
+        "t": "L'évolution peut se faire vers une cirrhose et conduire à discuter une transplantation hépatique.",
+        "v": true,
+        "e": "Les lésions peuvent progresser malgré la guérison du poumon. Un avis hépatologique précoce est donc nécessaire. Le pronostic est sombre dans les formes évoluées."
+      }
+    ],
+    "explication": "Toutes les séquelles d'un SDRA ne sont pas respiratoires. La cholangite sclérosante secondaire du patient de réanimation est rare, grave et souvent reconnue tard. Le signal d'alerte est une GGT qui continue de monter alors que le patient va mieux. Il faut distinguer la cholestase banale de réanimation, qui diminue avec la guérison, de celle qui progresse. D'autres atteintes sont à chercher au même moment : dysphagie, dénutrition, escarres, compressions nerveuses.",
+    "exemple": "GGT à 3 fois la normale à la sortie de réanimation, 9 fois à un mois, 16 fois à deux mois. Bilirubine 65 µmol/L, transaminases à 2 fois la normale. La cinétique et l'ictère conduisent à une IRM biliaire, qui montre des sténoses multiples des voies biliaires intrahépatiques.",
+    "source": "Cours SDRA à long terme, p. 26-28, 33-35 ; diagnostic différentiel et imagerie : compléments hors cours",
+    "horsCours": false
+  },
+  {
+    "id": "long-terme-11",
+    "cours": "long-terme",
+    "theme": "Retour au travail",
+    "niveau": 1,
+    "question": "Un patient de 42 ans, qui travaillait avant son SDRA, demande quand il pourra reprendre. Quelle information est exacte ?",
+    "propositions": [
+      {
+        "t": "Plus de 90 % des patients ont repris leur activité à un an.",
+        "v": false,
+        "e": "Le retour est lent : 16 % à 3 mois, 32 % à 6 mois et 49 % à 12 mois dans une cohorte de référence. Annoncer une reprise rapide expose à une déception et à un arrêt mal préparé."
+      },
+      {
+        "t": "La reprise suit de près la normalisation des épreuves fonctionnelles respiratoires.",
+        "v": false,
+        "e": "Les volumes pulmonaires se normalisent souvent bien avant la reprise. La fatigue, la faiblesse musculaire et les troubles cognitifs et psychiques sont les principaux freins."
+      },
+      {
+        "t": "L'âge est le facteur le plus fortement associé à l'absence de reprise.",
+        "v": false,
+        "e": "Dans une étude de suivi de 5 ans, l'âge n'était pas associé à la reprise. Les comorbidités, les premiers jours de ventilation et une sortie vers une structure de soins l'étaient."
+      },
+      {
+        "t": "Environ un patient sur deux a repris le travail un an après la sortie de réanimation.",
+        "v": true,
+        "e": "40 patients sur 82 avaient repris à 12 mois, soit 49 %. La plupart avaient retrouvé leur poste antérieur, parfois avec un aménagement du temps de travail."
+      },
+      {
+        "t": "Un patient qui n'a pas repris à 6 mois ne reprendra pas.",
+        "v": false,
+        "e": "La proportion passe de 32 à 49 % entre 6 et 12 mois. Des reprises plus tardives existent. Près d'un tiers des patients ne reprennent toutefois jamais dans le suivi à 5 ans."
+      }
+    ],
+    "explication": "Il faut environ un an pour se remettre d'un SDRA, et la récupération est souvent incomplète. Le retour au travail résume le retentissement physique, cognitif et psychique. Il se prépare : information précoce, contact avec le médecin du travail, reprise progressive, aménagement du poste. Le terrain et le parcours de soins comptent plus que les seules épreuves respiratoires.",
+    "exemple": "Taux de reprise : 13 / 83 = 16 % à 3 mois, 26 / 82 = 32 % à 6 mois, 40 / 82 = 49 % à 12 mois. À 12 mois, 31 des 40 patients ayant repris occupaient leur poste antérieur, soit 78 %.",
+    "source": "Cours SDRA à long terme, p. 11, 29, 39",
+    "horsCours": false
+  }
+]

@@ -1,0 +1,419 @@
+[
+  {
+    "id": "pression-oeso-01",
+    "cours": "pression-oeso",
+    "theme": "Pression transpulmonaire",
+    "niveau": 1,
+    "question": "Quelles sont les propositions exactes concernant la pression transpulmonaire (PL) ?",
+    "propositions": [
+      {
+        "t": "À débit nul, elle est égale à la différence entre la pression des voies aériennes (Paw) et la pression pleurale.",
+        "v": true,
+        "e": "C’est la pression qui distend réellement le poumon. Quand du gaz circule, cette différence contient aussi la pression résistive, d’où l’intérêt de mesurer pendant une occlusion."
+      },
+      {
+        "t": "Une pression de plateau de 35 cmH2O signifie toujours que le poumon est surdistendu.",
+        "v": false,
+        "e": "Cela dépend de la part absorbée par la paroi thoracique. Avec une pression pleurale de fin d’inspiration à 20 cmH2O, la PL n’est que de 15 cmH2O."
+      },
+      {
+        "t": "Une pression alvéolaire de 150 cmH2O peut être bien tolérée si la pression pleurale est de 140 cmH2O.",
+        "v": true,
+        "e": "La PL vaut alors 150 − 140 = 10 cmH2O. C’est la situation d’un trompettiste, dont les muscles expiratoires élèvent la pression pleurale en même temps que la pression alvéolaire."
+      },
+      {
+        "t": "Chez un patient passif, la pression pleurale diminue pendant l’insufflation.",
+        "v": false,
+        "e": "Elle augmente, car le poumon qui se gonfle repousse la paroi. Elle ne diminue que si le patient fait un effort inspiratoire."
+      },
+      {
+        "t": "Elle peut augmenter alors que la Paw ne change pas.",
+        "v": true,
+        "e": "Il suffit que la pression pleurale baisse. C’est ce qui se produit quand un patient assisté augmente son effort inspiratoire."
+      }
+    ],
+    "explication": "La Paw est la pression appliquée à l’ensemble formé par le poumon et la paroi. La PL est la part appliquée au poumon seul. Une Paw élevée peut être peu dangereuse si la paroi est rigide ou la pression pleurale élevée. Une Paw modeste peut l’être beaucoup si le patient fait de grands efforts. La pression œsophagienne permet d’approcher la pression pleurale au lit du malade.",
+    "exemple": "Deux patients avec un plateau de 30 cmH2O. Pression œsophagienne de fin d’inspiration à 10 : PL = 20 cmH2O. Pression œsophagienne à 20 : PL = 10 cmH2O. Le même plateau correspond à une distension du poumon deux fois moindre chez le second.",
+    "source": "Cours Pression œsophagienne, p. 3-6",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-02",
+    "cours": "pression-oeso",
+    "theme": "Effort inspiratoire et P-SILI",
+    "niveau": 2,
+    "question": "SDRA intubé, en aide inspiratoire 12 cmH2O avec une PEP de 8 cmH2O. FR 34/min, VT 9 mL/kg de poids prédit, creusement marqué de la pression œsophagienne à chaque inspiration. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La Paw ne dépassant pas 20 cmH2O, la pression transpulmonaire (PL) ne peut pas dépasser 20 cmH2O.",
+        "v": false,
+        "e": "La pression pleurale devient négative pendant l’effort. Avec une pression œsophagienne à −6 cmH2O en fin d’inspiration, la PL atteint 20 − (−6) = 26 cmH2O."
+      },
+      {
+        "t": "De grands efforts prolongés peuvent aggraver les lésions pulmonaires.",
+        "v": true,
+        "e": "C’est le concept de P-SILI. L’effort augmente le VT, la PL, le flux de gaz entre régions (pendelluft) et la pression transmurale des capillaires, ce qui favorise l’œdème."
+      },
+      {
+        "t": "À VT et débit identiques, la PL serait la même si le patient était passif et entièrement ventilé par la machine.",
+        "v": true,
+        "e": "La PL dépend du volume, du débit et des propriétés du poumon. L’effort ne l’augmente que parce qu’il augmente le volume ou s’ajoute à une Paw donnée. Cela vaut pour le poumon pris dans son ensemble : la répartition entre régions peut différer."
+      },
+      {
+        "t": "Augmenter l’aide inspiratoire réduit à coup sûr la PL.",
+        "v": false,
+        "e": "L’aide peut réduire l’effort, mais elle augmente aussi la Paw et souvent le VT. La PL peut rester stable ou monter. Il faut contrôler le VT et l’effort après chaque changement."
+      },
+      {
+        "t": "Les patients curarisés sont les plus exposés au P-SILI (lésions pulmonaires auto-infligées par le patient).",
+        "v": false,
+        "e": "Par définition, le P-SILI est lié aux efforts spontanés. Un patient curarisé reste exposé aux lésions induites par le ventilateur, qui relèvent des réglages."
+      }
+    ],
+    "explication": "Un cercle vicieux s’installe : la lésion altère les échanges et la mécanique, la commande ventilatoire augmente, les efforts s’amplifient et aggravent la lésion. La Paw affichée ne montre pas cette contrainte. Les signes d’alerte sont un VT élevé, une FR rapide, le creusement de la pression œsophagienne et une P0.1 élevée (chute de Paw dans les 100 premières ms d’un effort occlus). On corrige d’abord douleur, fièvre, acidose et hypoxémie, puis on discute la sédation, voire la curarisation.",
+    "exemple": "Paw 20 cmH2O dans les deux cas. Effort faible, pression œsophagienne de fin d’inspiration à +6 : PL = 14 cmH2O. Effort intense, pression œsophagienne à −6 : PL = 26 cmH2O. L’écran du ventilateur affiche la même pression maximale.",
+    "source": "Cours Pression œsophagienne, p. 4, 15-17",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-03",
+    "cours": "pression-oeso",
+    "theme": "Pose du cathéter",
+    "niveau": 1,
+    "question": "On pose un cathéter œsophagien chez un patient en aide inspiratoire. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le ballonnet doit se trouver dans le tiers inférieur de l’œsophage.",
+        "v": true,
+        "e": "À ce niveau, l’œsophage est au contact de la plèvre et transmet le mieux les variations de pression pleurale."
+      },
+      {
+        "t": "L’apparition d’oscillations cardiaques sur le tracé suffit à valider la mesure, sans manœuvre d’occlusion.",
+        "v": false,
+        "e": "Elles montrent que le ballonnet est proche du cœur, donc dans le thorax. Elles ne garantissent ni la bonne hauteur ni le bon gonflage. Seule une occlusion, avec des variations proches de Paw et de pression œsophagienne, valide la mesure."
+      },
+      {
+        "t": "Pendant un effort inspiratoire, des déflexions négatives indiquent que le ballonnet est encore dans l’estomac.",
+        "v": false,
+        "e": "C’est l’inverse. Lors d’un effort inspiratoire, la pression pleurale baisse et la pression abdominale monte. Des déflexions négatives signent la position intrathoracique."
+      },
+      {
+        "t": "Pendant un effort inspiratoire, des déflexions positives doivent faire retirer le cathéter de quelques centimètres.",
+        "v": true,
+        "e": "Le diaphragme qui descend comprime l’abdomen : la pression gastrique monte. Le ballonnet est donc sous le diaphragme et doit être remonté."
+      },
+      {
+        "t": "Le volume de gonflage du ballonnet n’influence pas la valeur mesurée.",
+        "v": false,
+        "e": "Un ballonnet trop gonflé ajoute la pression de sa paroi et de l’œsophage. Trop peu gonflé, il transmet mal. Il faut respecter le volume recommandé et le contrôler régulièrement."
+      }
+    ],
+    "explication": "La méthode décrite ici suit trois étapes : descendre dans l’estomac, retirer jusqu’à l’inversion des déflexions, puis placer le ballonnet dans le tiers inférieur de l’œsophage. La position définitive se vérifie par une manœuvre d’occlusion. Aucune valeur ne doit être utilisée avant cette vérification et avant le contrôle du gonflage.",
+    "exemple": "Pendant la pose, la pression monte de 5 cmH2O à chaque inspiration : le ballonnet est gastrique. Après un retrait de 8 cm environ, elle baisse de 6 cmH2O à chaque inspiration et de petites oscillations apparaissent au rythme du pouls : il est œsophagien.",
+    "source": "Cours Pression œsophagienne, p. 7-13",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-04",
+    "cours": "pression-oeso",
+    "theme": "Manœuvre de Baydur",
+    "niveau": 2,
+    "question": "Patient curarisé, cathéter œsophagien en place. Pendant une occlusion télé-expiratoire, des pressions manuelles douces sur le thorax élèvent la pression des voies aériennes (Paw) de 13,5 cmH2O et la pression œsophagienne de 11,5 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Cette manœuvre mesure la compliance de la paroi thoracique.",
+        "v": false,
+        "e": "Elle vérifie seulement la position et le gonflage du ballonnet. La compliance de paroi se calcule avec le VT et la variation de pression œsophagienne entre les deux occlusions."
+      },
+      {
+        "t": "Le rapport des variations est de 0,85, compatible avec une position correcte.",
+        "v": true,
+        "e": "11,5 / 13,5 = 0,85. L’intervalle habituellement accepté dans la littérature va de 0,8 à 1,2."
+      },
+      {
+        "t": "Il aurait fallu comparer des déflexions négatives, comme chez tout patient.",
+        "v": false,
+        "e": "Les déflexions sont négatives quand le patient fait lui-même un effort inspiratoire. Chez un patient passif, on comprime le thorax et les deux pressions montent."
+      },
+      {
+        "t": "Un rapport de 0,4 imposerait de repositionner le ballonnet ou de corriger son gonflage avant toute mesure.",
+        "v": true,
+        "e": "La pression œsophagienne sous-estimerait nettement les variations de pression pleurale. La pression transpulmonaire (PL) et les compliances calculées seraient fausses."
+      },
+      {
+        "t": "L’occlusion est indispensable, car elle supprime le débit et maintient le volume pulmonaire presque constant.",
+        "v": true,
+        "e": "Sans variation de volume, la PL ne change pas. Les variations de Paw et de pression pleurale doivent alors être égales, ce qui permet de tester le ballonnet."
+      }
+    ],
+    "explication": "Voies aériennes occluses, le volume du poumon ne change presque pas. Toute variation de pression pleurale se transmet donc intégralement à la Paw. Si la pression œsophagienne suit la Paw avec un rapport proche de 1, le ballonnet est bien placé. Chez le patient actif, on utilise ses propres efforts. Chez le patient passif, on comprime le thorax.",
+    "exemple": "Patient actif, occlusion en fin d’expiration : la Paw baisse de 11 cmH2O, la pression œsophagienne de 10. Rapport 10 / 11 = 0,91, position acceptée. Si la pression œsophagienne ne baissait que de 4, le rapport serait de 0,36 : cathéter à repositionner.",
+    "source": "Cours Pression œsophagienne, p. 10-13",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-05",
+    "cours": "pression-oeso",
+    "theme": "Calculs avec la pression œsophagienne",
+    "niveau": 3,
+    "question": "Patient passif en SDRA, VT 420 mL. Occlusion télé-inspiratoire : Paw 30, pression œsophagienne 17 cmH2O. Occlusion télé-expiratoire : Paw 10, pression œsophagienne 12 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression transpulmonaire (PL) de fin d’expiration est de −2 cmH2O.",
+        "v": true,
+        "e": "10 − 12 = −2 cmH2O. Une valeur négative suggère que des territoires proches de l’œsophage tendent à se fermer en fin d’expiration."
+      },
+      {
+        "t": "La PL de fin d’inspiration mesurée directement est de 13 cmH2O.",
+        "v": true,
+        "e": "30 − 17 = 13 cmH2O. Cette valeur repose sur la valeur absolue de la pression œsophagienne."
+      },
+      {
+        "t": "La PL de fin d’inspiration calculée par le ratio d’élastance est de 22,5 cmH2O.",
+        "v": true,
+        "e": "Le ratio EL/Ers (élastance du poumon sur élastance totale) vaut ΔPL/ΔPaw = (13 − (−2)) / (30 − 10) = 15/20 = 0,75. PL = plateau × 0,75 = 30 × 0,75 = 22,5 cmH2O."
+      },
+      {
+        "t": "L’écart entre 13 et 22,5 cmH2O prouve une erreur de mesure.",
+        "v": false,
+        "e": "Les deux méthodes ne décrivent pas la même région du poumon. La mesure directe reflète la zone proche de l’œsophage, le ratio d’élastance se rapproche des régions non dépendantes, plus distendues."
+      },
+      {
+        "t": "La compliance du poumon est de 28 mL/cmH2O et celle de la paroi de 84 mL/cmH2O.",
+        "v": true,
+        "e": "CL = 420 / 15 = 28. Ccw = 420 / (17 − 12) = 84. La compliance totale est de 420 / 20 = 21 mL/cmH2O : c’est surtout le poumon qui est en cause."
+      }
+    ],
+    "explication": "Deux occlusions donnent quatre pressions, et ces quatre pressions donnent tout le reste. La PL de fin d’expiration oriente le choix de la PEP. La PL de fin d’inspiration évalue la surdistension. Il faut préciser la méthode utilisée, car la mesure directe et le ratio d’élastance donnent des chiffres différents chez le même patient.",
+    "exemple": "Vérification : 1/28 + 1/84 = 0,0357 + 0,0119 = 0,0476, dont l’inverse est 21 mL/cmH2O. Avec une cible de 20 à 22 cmH2O pour la PL calculée, ce patient est juste au-dessus : on discute d’abord une baisse du VT, car la PL de fin d’expiration, déjà négative, n’incite pas à baisser la PEP.",
+    "source": "Cours Pression œsophagienne, p. 14, 28-29",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-06",
+    "cours": "pression-oeso",
+    "theme": "Titration de la PEP",
+    "niveau": 2,
+    "question": "Patient passif en SDRA : PEP totale 13 cmH2O, pression œsophagienne de fin d’expiration 16 cmH2O. On veut utiliser la pression transpulmonaire (PL) de fin d’expiration, notée PLe, pour régler la PEP. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La PLe est de +3 cmH2O : la PEP est suffisante.",
+        "v": false,
+        "e": "PLe = 13 − 16 = −3 cmH2O. La pression autour du poumon dépasse la pression dans les alvéoles, ce qui favorise leur fermeture."
+      },
+      {
+        "t": "Une PLe négative indique une surdistension et doit faire baisser la PEP.",
+        "v": false,
+        "e": "Une PLe négative oriente vers un collapsus de fin d’expiration et vers des ouvertures et fermetures répétées. La surdistension s’évalue avec la PL de fin d’inspiration."
+      },
+      {
+        "t": "Il faut viser une PEP totale proche de 16 cmH2O, puis refaire la mesure.",
+        "v": true,
+        "e": "Une PEP totale égale à la pression œsophagienne annule la PLe. La pression œsophagienne peut monter un peu avec la PEP, donc la valeur finale doit être mesurée et non supposée."
+      },
+      {
+        "t": "Viser d’emblée une PLe de +8 cmH2O est plus sûr que de viser zéro.",
+        "v": false,
+        "e": "Dans l’analyse secondaire du deuxième essai randomisé, la survie était meilleure quand la PLe restait proche de 0. Elle était moins bonne au-delà de +2 comme en deçà de −2 cmH2O."
+      },
+      {
+        "t": "Pendant la montée de la PEP, il faut suivre aussi le plateau, la pression motrice et la pression artérielle.",
+        "v": true,
+        "e": "La PEP peut distendre les régions déjà ouvertes et réduire le débit cardiaque. Une PLe corrigée ne compense pas une pression motrice qui augmente ou une hypotension."
+      }
+    ],
+    "explication": "Le principe est de compenser la pression qui pèse sur le poumon en fin d’expiration. Si la PLe est négative, on monte la PEP jusqu’à une valeur nulle ou légèrement positive, puis on remesure. Cette stratégie est physiologiquement logique, surtout quand la pression pleurale est élevée. Elle doit rester limitée par la surdistension et par la tolérance hémodynamique.",
+    "exemple": "PEP totale 13, pression œsophagienne 16 : PLe = −3. PEP portée à 16 : la pression œsophagienne monte à 17 et la PLe est encore à −1. PEP totale 18, pression œsophagienne 17,5 : PLe = +0,5 cmH2O. Le plateau et la pression motrice sont contrôlés à chaque palier.",
+    "source": "Cours Pression œsophagienne, p. 19-21, 25",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-07",
+    "cours": "pression-oeso",
+    "theme": "Essais cliniques",
+    "niveau": 2,
+    "question": "Quelles sont les propositions exactes concernant les essais de réglage de la PEP par la pression œsophagienne dans le SDRA ?",
+    "propositions": [
+      {
+        "t": "Le premier essai (61 patients) a montré une meilleure oxygénation et une meilleure compliance dans le groupe guidé.",
+        "v": true,
+        "e": "À 72 h, le rapport PaO2/FiO2 était supérieur de 88 mmHg. L’oxygénation était le critère principal, et l’essai a été arrêté tôt pour cette raison."
+      },
+      {
+        "t": "Ce premier essai a démontré une réduction de la mortalité à J28.",
+        "v": false,
+        "e": "La mortalité brute était de 17 contre 39 %, différence non significative (p = 0,055) dans un petit effectif. Après ajustement sur la gravité initiale, p était de 0,049. C’était un critère secondaire : l’essai ne permet pas de conclure sur la mortalité."
+      },
+      {
+        "t": "Le deuxième essai (200 patients) n’a pas montré de différence de survie avec une stratégie à PEP haute guidée par une table.",
+        "v": true,
+        "e": "Les courbes de survie à J60 se superposent. Les deux groupes recevaient des niveaux de PEP proches, ce qui a pu réduire l’écart entre les stratégies."
+      },
+      {
+        "t": "Une analyse secondaire associe une pression transpulmonaire de fin d’expiration (PLe) proche de zéro (± 2 cmH2O) à une meilleure survie.",
+        "v": true,
+        "e": "Cette association était observée quel que soit le groupe de randomisation. Elle suggère que viser zéro est plus pertinent que viser une valeur très positive."
+      },
+      {
+        "t": "Ces résultats imposent de mesurer la pression œsophagienne chez tout patient en SDRA.",
+        "v": false,
+        "e": "Aucun bénéfice de survie n’est démontré en utilisation systématique. La mesure se discute dans des cas choisis : obésité, hyperpression abdominale, SDRA sévère, doute sur le plateau."
+      }
+    ],
+    "explication": "Un petit essai positif sur l’oxygénation n’a pas été confirmé sur des critères cliniques par un essai plus grand. Le groupe contrôle avait changé : PEP basse dans le premier, PEP haute dans le second. Les analyses secondaires suggèrent un intérêt à viser une PLe proche de zéro, mais elles ne prouvent pas de causalité. La pression œsophagienne reste un outil d’individualisation.",
+    "exemple": "Mortalité à J28 dans le premier essai : 5 patients sur 30 contre 12 sur 31. Un seul décès de moins dans le groupe guidé, ou de plus dans le groupe contrôle, aurait fait passer p sous 0,05. C’est la fragilité habituelle des petits effectifs.",
+    "source": "Cours Pression œsophagienne, p. 21-26",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-08",
+    "cours": "pression-oeso",
+    "theme": "Valeur absolue et régions du poumon",
+    "niveau": 3,
+    "question": "Patient en décubitus dorsal. Quelles sont les propositions exactes concernant l’interprétation régionale de la pression œsophagienne ?",
+    "propositions": [
+      {
+        "t": "Sa valeur absolue peut être modifiée par le poids du médiastin et par la pression abdominale.",
+        "v": true,
+        "e": "Le ballonnet subit aussi l’élastance de l’œsophage et la sienne. La pression œsophagienne n’est donc pas une mesure exacte de la pression pleurale moyenne."
+      },
+      {
+        "t": "La pression transpulmonaire (PL) calculée avec cette valeur absolue reflète surtout les régions antérieures, sous le sternum.",
+        "v": false,
+        "e": "Elle reflète la zone proche de l’œsophage, située vers le milieu ou la partie dépendante du thorax en décubitus dorsal. Les régions antérieures ont une PL plus élevée."
+      },
+      {
+        "t": "La méthode du ratio d’élastance estime la PL des régions postérieures, les plus exposées au collapsus.",
+        "v": false,
+        "e": "Elle se rapproche de la PL mesurée dans les régions non dépendantes, donc antérieures en décubitus dorsal. C’est pourquoi on l’utilise pour évaluer la surdistension."
+      },
+      {
+        "t": "La PL est plus basse dans les régions dépendantes que dans les régions non dépendantes.",
+        "v": true,
+        "e": "Le poids du poumon et du médiastin augmente la pression pleurale vers le bas. Dans une étude sur des cadavres humains, l’écart entre les deux régions était d’environ 10 cmH2O."
+      },
+      {
+        "t": "Une seule valeur de PL suffit, car elle est uniforme dans le poumon.",
+        "v": false,
+        "e": "Un même réglage peut laisser des alvéoles se fermer en arrière et en distendre d’autres en avant. Il faut donc raisonner avec deux valeurs, chacune adaptée à une question."
+      }
+    ],
+    "explication": "En décubitus dorsal, la pression pleurale augmente d’avant en arrière. La mesure directe renseigne sur la région voisine de l’œsophage et sert surtout en fin d’expiration, pour le collapsus. Le ratio d’élastance n’utilise que des variations de pression et renseigne sur les régions antérieures, pour la surdistension. Ces données viennent de très petits effectifs et restent physiologiques.",
+    "exemple": "Ordre de grandeur à PEP 5 cmH2O dans cette étude : PL de fin d’expiration d’environ +3 en avant, −2 au niveau de l’œsophage et −8 en arrière. En fin d’inspiration, la PL mesurée en avant (environ 10) était proche de celle du ratio d’élastance (environ 9,5).",
+    "source": "Cours Pression œsophagienne, p. 27, 31-34",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-09",
+    "cours": "pression-oeso",
+    "theme": "Ratio d’élastance",
+    "niveau": 3,
+    "question": "Deux patients passifs ont le même plateau (30 cmH2O), la même PEP totale (10 cmH2O) et le même VT. Pendant l’insufflation, la pression œsophagienne monte de 4 cmH2O chez le patient 1 et de 10 cmH2O chez le patient 2. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "Le ratio d’élastance (EL/Ers) du patient 1 est de 0,20.",
+        "v": false,
+        "e": "ΔPL = 20 − 4 = 16 cmH2O, donc EL/Ers = 16 / 20 = 0,80. La valeur de 0,20 est la part de la paroi, soit Ecw/Ers."
+      },
+      {
+        "t": "Chez le patient 2, la pression transpulmonaire (PL) de fin d’inspiration calculée est d’environ 15 cmH2O.",
+        "v": true,
+        "e": "ΔPL = 20 − 10 = 10, EL/Ers = 0,50 et PL = 30 × 0,50 = 15 cmH2O. La moitié de la pression sert à déplacer une paroi rigide."
+      },
+      {
+        "t": "Ce calcul exige une valeur absolue exacte de la pression œsophagienne.",
+        "v": false,
+        "e": "Il n’utilise que ses variations entre expiration et inspiration. Une erreur constante sur la valeur de base ne change pas le résultat. C’est l’avantage de cette méthode."
+      },
+      {
+        "t": "La cible d’une PL calculée inférieure à 20-22 cmH2O a démontré une réduction de mortalité dans un essai randomisé.",
+        "v": false,
+        "e": "C’est un repère physiologique et un avis d’experts. Aucun essai n’a montré à ce jour que la respecter améliore la survie."
+      },
+      {
+        "t": "À plateau égal, le poumon du patient 1 subit une contrainte plus élevée que celui du patient 2.",
+        "v": true,
+        "e": "PL calculée de 30 × 0,80 = 24 cmH2O contre 15 cmH2O. Le patient 1 dépasse le repère de 20 à 22 cmH2O, alors que son plateau est identique."
+      }
+    ],
+    "explication": "Le ratio d’élastance indique quelle part de la pression appliquée est supportée par le poumon. Dans le SDRA, il est le plus souvent compris entre 0,6 et 0,8. Il diminue quand la paroi est rigide ou l’abdomen tendu. Multiplié par le plateau, il donne une estimation de la PL des régions les plus exposées à la surdistension.",
+    "exemple": "Patient 1, pneumonie : on réduit d’abord le VT ou la PEP pour abaisser la PL. Patient 2, hyperpression abdominale : un plateau à 30 cmH2O est mieux toléré par le poumon, et la priorité est de traiter l’abdomen. La tolérance du ventricule droit reste à surveiller chez les deux.",
+    "source": "Cours Pression œsophagienne, p. 28-30, 40",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-10",
+    "cours": "pression-oeso",
+    "theme": "Obésité",
+    "niveau": 2,
+    "question": "Patient obèse (indice de masse corporelle 45 kg/m²) en SDRA, passif. PEP totale 10 cmH2O, pression œsophagienne de fin d’expiration 15 cmH2O. Quelles sont les propositions exactes ?",
+    "propositions": [
+      {
+        "t": "La pression transpulmonaire (PL) de fin d’expiration est négative, ce qui expose au collapsus.",
+        "v": true,
+        "e": "10 − 15 = −5 cmH2O. Le poids de la paroi et de l’abdomen comprime le poumon, surtout à ses bases et en arrière."
+      },
+      {
+        "t": "L’anomalie principale est une compliance de paroi thoracique effondrée.",
+        "v": false,
+        "e": "Dans la cohorte présentée, la compliance de paroi des patients obèses n’était pas différente de celle des non obèses. C’est la pression œsophagienne de fin d’expiration qui était plus élevée."
+      },
+      {
+        "t": "À plateau égal, la PL de fin d’inspiration mesurée directement est plus élevée que chez un patient mince.",
+        "v": false,
+        "e": "La pression pleurale part de plus haut, donc la PL est plus basse à plateau égal. Un plateau un peu supérieur à 30 cmH2O peut ainsi être acceptable après mesure de la pression œsophagienne."
+      },
+      {
+        "t": "Une PEP plus élevée que chez un patient non obèse est souvent nécessaire.",
+        "v": true,
+        "e": "Il faut compenser une pression pleurale élevée pour garder le poumon ouvert en fin d’expiration. La PEP se règle par paliers, en contrôlant compliance, oxygénation et pression artérielle."
+      },
+      {
+        "t": "Dans un registre de SDRA, une PL de fin d’expiration positive ou nulle était associée à une meilleure survie chez les patients obèses.",
+        "v": true,
+        "e": "Il s’agit d’une analyse faite après coup sur 123 patients obèses (p = 0,004), et l’association n’existait pas dans l’ensemble du registre. Elle ne prouve pas la causalité : les patients qui atteignent cette valeur peuvent différer des autres."
+      }
+    ],
+    "explication": "Chez l’obèse, la courbe pression-volume de la paroi est décalée vers des pressions plus élevées, sans que sa pente change beaucoup. Le problème se situe donc en fin d’expiration : la PEP usuelle laisse souvent le poumon comprimé. C’est la population où la mesure de la PL de fin d’expiration paraît la plus utile. Le proclive réduit aussi la pression exercée par l’abdomen.",
+    "exemple": "PEP totale portée de 10 à 16 cmH2O, pression œsophagienne de 15 à 16 : la PL de fin d’expiration passe de −5 à 0 cmH2O. Si le plateau ne monte que de 24 à 28 cmH2O pour le même VT, la pression motrice baisse de 14 à 12 cmH2O. Ce résultat est en faveur d’un recrutement.",
+    "source": "Cours Pression œsophagienne, p. 26, 36-39",
+    "horsCours": false
+  },
+  {
+    "id": "pression-oeso-11",
+    "cours": "pression-oeso",
+    "theme": "Choisir la bonne mesure",
+    "niveau": 1,
+    "question": "En pratique, quelle mesure répond à quelle question ? Quelle est la proposition exacte ?",
+    "propositions": [
+      {
+        "t": "La pression transpulmonaire (PL) de fin d’expiration mesurée sert surtout à dépister la surdistension des régions antérieures.",
+        "v": false,
+        "e": "Elle sert à dépister le collapsus et les ouvertures et fermetures répétées. La surdistension s’évalue en fin d’inspiration."
+      },
+      {
+        "t": "La PL de fin d’inspiration calculée sert surtout à choisir une PEP qui évite le collapsus.",
+        "v": false,
+        "e": "Elle évalue la contrainte maximale sur le poumon, donc la surdistension. Pour le collapsus, on utilise la PL de fin d’expiration."
+      },
+      {
+        "t": "Viser une PL de fin d’expiration positive ou nulle est surtout pertinent chez les patients obèses.",
+        "v": true,
+        "e": "Leur pression pleurale de fin d’expiration est élevée, ce qui rend la PEP usuelle insuffisante. C’est aussi dans cette population que l’association avec la survie a été observée."
+      },
+      {
+        "t": "La PL de fin d’inspiration calculée est surtout utile quand la pression motrice est inférieure à 10 cmH2O.",
+        "v": false,
+        "e": "Elle est surtout utile chez les patients les plus sévères, avec une pression motrice supérieure à 14 cmH2O environ. C’est là que le risque de surdistension est le plus élevé."
+      },
+      {
+        "t": "Les deux mesures se lisent pendant l’insufflation, sans interrompre le débit.",
+        "v": false,
+        "e": "Elles se font à débit nul, pendant une occlusion télé-inspiratoire puis télé-expiratoire. Sinon, la pression résistive s’ajoute à la valeur lue."
+      }
+    ],
+    "explication": "Chaque mesure répond à une question. Le poumon se ferme-t-il en fin d’expiration ? On mesure la PL de fin d’expiration et on règle la PEP pour qu’elle soit positive ou nulle, surtout chez l’obèse. Le poumon est-il trop distendu en fin d’inspiration ? On calcule la PL de fin d’inspiration par le ratio d’élastance et on vise moins de 20 à 22 cmH2O, surtout quand la pression motrice est élevée. Ces repères sont physiologiques et restent discutés.",
+    "source": "Cours Pression œsophagienne, p. 14, 19, 39-40",
+    "horsCours": false
+  }
+]
